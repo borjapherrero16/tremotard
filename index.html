@@ -103,7 +103,7 @@ body.is-home.scrolled .topbar{background:rgba(1,35,29,.82);-webkit-backdrop-filt
 /* ---------------- PÁGINAS ---------------- */
 .page{display:none}
 .page.on{display:block}
-#home.on{display:flex}
+#home.on{display:block}
 .page-pad{padding-top:calc(var(--top) + 40px);padding-bottom:90px;min-height:100vh;min-height:100svh}
 .page-head{margin-bottom:28px}
 .page-title{font-size:clamp(36px,5.6vw,60px);font-family:var(--display);font-style:italic;font-weight:700;letter-spacing:-.02em;line-height:1;color:var(--ink);margin-top:8px}
@@ -116,13 +116,13 @@ body.is-home.scrolled .topbar{background:rgba(1,35,29,.82);-webkit-backdrop-filt
 @keyframes vt-in{from{opacity:0;transform:translateY(10px)}}
 
 /* ---------------- PORTADA ---------------- */
-#home{position:relative;min-height:100vh;min-height:100svh;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden;
+.hband{position:relative;display:flex;min-height:100vh;min-height:100svh;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden;
   padding:calc(var(--top) + 30px) 22px 70px;
   background:linear-gradient(112deg,rgba(255,255,255,0) 28%,rgba(200,235,222,.07) 44%,rgba(255,255,255,.02) 50%,rgba(255,255,255,0) 62%),
              radial-gradient(1200px 700px at 50% -12%,#11594B 0%,rgba(17,89,75,0) 62%),
              radial-gradient(900px 600px at 8% 112%,#0A4237 0%,rgba(10,66,55,0) 55%),
              var(--metal)}
-#home::before{content:"";position:absolute;left:50%;top:50%;width:170vmax;height:170vmax;margin:-85vmax 0 0 -85vmax;pointer-events:none;
+.hband::before{content:"";position:absolute;left:50%;top:50%;width:170vmax;height:170vmax;margin:-85vmax 0 0 -85vmax;pointer-events:none;
   background:conic-gradient(from 0deg,transparent 0deg,rgba(170,220,200,.09) 28deg,transparent 70deg,transparent 180deg,rgba(170,220,200,.06) 208deg,transparent 250deg);
   animation:spin 40s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -331,7 +331,7 @@ body.is-home.scrolled .topbar{background:rgba(1,35,29,.82);-webkit-backdrop-filt
 .flinks button,.flinks a{color:var(--ink-2);text-decoration:none;padding:4px 0;transition:color .2s}
 .copy{width:100%;font-size:12.5px;color:var(--ink-3)}
 @media(hover:hover) and (pointer:fine){ .flinks button:hover,.flinks a:hover{color:var(--green)} }
-body.is-home .foot{display:none}
+
 
 /* ---------------- MENÚ INFERIOR (móvil) ---------------- */
 .tabbar{display:none}
@@ -383,6 +383,75 @@ body.is-home .foot{display:none}
   ::view-transition-old(root),::view-transition-new(root){animation:none}
 }
 
+/* ---------------- PORTADA EDITORIAL ---------------- */
+#home{position:relative;color:#fff;background:#011A16}
+.hband{overflow:hidden}
+.marq{background:var(--paper);color:var(--green);overflow:hidden;border-block:1px solid rgba(0,48,42,.12);padding:14px 0}
+.marq-t{display:flex;width:max-content;animation:marq 38s linear infinite;font-family:var(--display);font-style:italic;font-weight:700;font-size:clamp(20px,3vw,30px);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.marq-t span{padding:0 22px} .marq-t span.st{color:var(--accent)}
+@keyframes marq{to{transform:translateX(-50%)}}
+.hs{padding:clamp(56px,8vw,96px) 0;background:var(--metal);position:relative}
+.hs-light{background:var(--paper);color:var(--ink)}
+.hs-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:18px;position:relative}
+.hs-light .hs-head{border-color:var(--line)}
+.hs-head::after{content:"";position:absolute;left:0;bottom:-2px;width:110px;height:3px;border-radius:3px;background:var(--metal-line)}
+.hs-k{display:block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
+.hs-light .hs-k{color:var(--accent)}
+.hs-t{font-family:var(--display);font-style:italic;font-weight:700;font-size:clamp(34px,5.4vw,62px);line-height:.98;letter-spacing:-.02em;margin-top:6px}
+.hs-more{flex:none;font-weight:700;font-size:14.5px;padding:10px 0;border-bottom:2px solid currentColor;color:inherit}
+.hs-more i{font-style:normal;display:inline-block;transition:transform .3s var(--ease)}
+@media(hover:hover) and (pointer:fine){ .hs-more:hover i{transform:translateX(4px)} }
+/* raíl de la línea */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(170px,calc((100% - 90px) / 6));gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.rcard2{scroll-snap-align:start;text-align:left;color:var(--ink)}
+.rcard2 .ph{display:block;overflow:hidden;border-radius:16px;background:var(--pearl-2)}
+.rcard2 img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .8s var(--ease)}
+.rcard2 .n{display:block;margin-top:12px;font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--accent)}
+.rcard2 .t{display:block;font-family:var(--display);font-style:italic;font-weight:700;font-size:21px;line-height:1.1;margin-top:2px}
+@media(hover:hover) and (pointer:fine){ .rcard2:hover img{transform:scale(1.05)} }
+/* bloques de explorar */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.16)}
+.tile{position:relative;text-align:left;color:#fff;padding:26px 24px 30px 0;border-right:1px solid rgba(255,255,255,.16)}
+.tile+.tile{padding-left:24px} .tile:last-child{border-right:0}
+.tile b{display:block;font-family:var(--display);font-style:italic;font-weight:700;font-size:clamp(56px,8vw,96px);line-height:.9;letter-spacing:-.03em;background:linear-gradient(100deg,#fff,#CFEDE1 45%,#8FD3BA 70%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tile .tl{display:block;font-family:var(--display);font-style:italic;font-weight:700;font-size:22px;margin-top:10px}
+.tile .ts{display:block;font-size:14px;color:rgba(255,255,255,.7);margin-top:4px;max-width:260px}
+.tile i{position:absolute;right:24px;top:28px;font-style:normal;font-size:22px;color:var(--mint);transition:transform .3s var(--ease)}
+@media(hover:hover) and (pointer:fine){ .tile:hover i{transform:translate(4px,-4px)} .tile:hover .tl{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px} }
+/* noticias en la portada */
+.hnews{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,4vw,48px)}
+.hn-lead{text-align:left;color:var(--ink)}
+.hn-k{display:flex;gap:10px;align-items:center;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--garnet)}
+.hn-k time{color:var(--ink-3);font-weight:600}
+.hn-lead h3{font-family:var(--display);font-style:italic;font-weight:700;font-size:clamp(30px,4.2vw,48px);line-height:1.02;letter-spacing:-.02em;margin-top:10px;text-wrap:balance}
+.hn-lead p{font-size:17px;color:var(--ink-2);margin-top:14px;max-width:560px}
+.hn-list{list-style:none;border-top:3px solid var(--ink)}
+.hn-list li{border-bottom:1px solid var(--line)}
+.hn-list button{display:block;width:100%;text-align:left;padding:16px 0;color:var(--ink)}
+.hn-list h4{font-family:var(--display);font-style:italic;font-weight:700;font-size:19px;line-height:1.15;margin-top:4px}
+@media(hover:hover) and (pointer:fine){ .hn-list button:hover h4,.hn-lead:hover h3{color:var(--accent)} }
+/* top rutas */
+.toprutas{list-style:none}
+.toprutas li{border-bottom:1px solid rgba(255,255,255,.16)}
+.toprutas button{display:grid;grid-template-columns:72px 1fr auto;align-items:center;gap:18px;width:100%;text-align:left;color:#fff;padding:20px 0}
+.toprutas .rk{font-family:var(--display);font-style:italic;font-weight:700;font-size:44px;line-height:1;color:var(--mint)}
+.toprutas .nm{font-family:var(--display);font-style:italic;font-weight:700;font-size:clamp(22px,3vw,30px);line-height:1.1}
+.toprutas .rg{display:block;font-size:13.5px;color:rgba(255,255,255,.65);margin-top:2px}
+.toprutas .sc{font-family:var(--display);font-style:italic;font-weight:700;font-size:28px;padding:8px 14px;border-radius:12px;background:var(--paper);color:var(--green)}
+.toprutas .sc small{font-size:13px;opacity:.6}
+@media(hover:hover) and (pointer:fine){ .toprutas button:hover .nm{color:var(--mint)} }
+/* banda de instagram */
+.ig{display:block;text-align:center;text-decoration:none;color:var(--green);background:var(--paper);padding:clamp(56px,9vw,110px) 22px;border-top:1px solid var(--line)}
+.ig b{display:block;font-family:var(--display);font-style:italic;font-weight:700;font-size:clamp(48px,11vw,140px);line-height:.95;letter-spacing:-.03em;margin-top:8px;background:linear-gradient(100deg,#0A4A3E,#1D6E5B 40%,#2A8A72 55%,#0A4A3E);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ig .ig-s{display:block;margin-top:14px;color:var(--ink-2);font-size:16px}
+.ig .hs-k{color:var(--accent)}
+@media(max-width:760px){
+  .rail{grid-auto-columns:56%}
+  .tiles{grid-template-columns:1fr} .tile,.tile+.tile{padding:22px 0;border-right:0;border-bottom:1px solid rgba(255,255,255,.16)} .tile i{right:0}
+  .hnews{grid-template-columns:1fr}
+  .toprutas button{grid-template-columns:48px 1fr auto;gap:12px} .toprutas .rk{font-size:34px} .toprutas .sc{font-size:22px}
+  .hs-head{flex-wrap:wrap}
+}
 /* ---------------- TIENDA COMO PROTAGONISTA ---------------- */
 .nav .nav-shop{color:#fff;background:var(--metal);box-shadow:var(--metal-sheen);font-weight:600;margin-right:8px}
 .nav .nav-shop[aria-current="page"]{color:#fff}
@@ -476,6 +545,7 @@ body.is-home .topbar::after{opacity:0}
 <main>
 <!-- ================= PORTADA ================= -->
 <section id="home" class="page on" aria-label="Portada">
+ <div class="hband">
   <div class="hero">
     <h1 class="sr">TREMOTARD</h1>
     <img class="hero-logo reveal" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEyMCAxMjAgMTMwNyAzMDAiPjxwYXRoIGQ9Ik0zMDAuNywyNTkuOCBMMzAxLjcsMjU5LjcgTDMwMi43LDI1OS42IEwzMDMuNiwyNTkuMyBMMzA0LjYsMjU5LjAgTDMwNS41LDI1OC42IEwzMDYuNCwyNTguMSBMMzA3LjIsMjU3LjQgTDMwNy45LDI1Ni44IEwzMDguNiwyNTYuMCBMMzA5LjIsMjU1LjIgTDMwOS43LDI1NC40IEwzMTAuMSwyNTMuNSBMMzEwLjUsMjUyLjUgTDMxMC43LDI1MS41IEwzMTAuOSwyNTAuNiBMMzEwLjksMjQ5LjYgTDMxMC45LDEzMC4yIEwzMTAuOSwxMjkuMiBMMzEwLjcsMTI4LjIgTDMxMC41LDEyNy4yIEwzMTAuMSwxMjYuMyBMMzA5LjcsMTI1LjQgTDMwOS4xLDEyNC41IEwzMDguNSwxMjMuNyBMMzA3LjksMTIyLjkgTDMwNy4xLDEyMi4zIEwzMDYuMywxMjEuNyBMMzA1LjQsMTIxLjIgTDMwNC41LDEyMC43IEwzMDMuNSwxMjAuNCBMMzAyLjUsMTIwLjIgTDMwMS41LDEyMC4wIEwzMDAuNSwxMjAuMCBMMjk5LjUsMTIwLjEgTDI5OC41LDEyMC4yIEwyOTcuNSwxMjAuNSBMMjk2LjYsMTIwLjkgTDI5NS43LDEyMS4zIEwyOTQuOCwxMjEuOCBMMTI0LjQsMjQxLjIgTDEyMy42LDI0MS44IEwxMjIuOCwyNDIuNSBMMTIyLjIsMjQzLjIgTDEyMS42LDI0NC4wIEwxMjEuMSwyNDQuOSBMMTIwLjcsMjQ1LjggTDEyMC40LDI0Ni43IEwxMjAuMiwyNDcuNyBMMTIwLjAsMjQ4LjcgTDEyMC4wLDI0OS43IEwxMjAuMSwyNTAuNyBMMTIwLjIsMjUxLjcgTDEyMC41LDI1Mi42IEwxMjAuOCwyNTMuNiBMMTIxLjIsMjU0LjQgTDEyMS44LDI1NS4zIEwxMjIuNCwyNTYuMSBMMTIzLjAsMjU2LjggTDEyMy44LDI1Ny41IEwxMjQuNiwyNTguMSBMMTI1LjQsMjU4LjYgTDEyNi4zLDI1OS4wIEwxMjcuMywyNTkuMyBMMTI4LjIsMjU5LjYgTDEyOS4yLDI1OS43IEwxMzAuMiwyNTkuOCBaIE0yOTAuNSw0MDkuOCBMMjkwLjUsNDEwLjggTDI5MC43LDQxMS44IEwyOTAuOSw0MTIuOCBMMjkxLjIsNDEzLjcgTDI5MS43LDQxNC42IEwyOTIuMiw0MTUuNSBMMjkyLjgsNDE2LjMgTDI5My41LDQxNy4xIEwyOTQuMyw0MTcuNyBMMjk1LjEsNDE4LjMgTDI5Ni4wLDQxOC45IEwyOTYuOSw0MTkuMyBMMjk3LjgsNDE5LjYgTDI5OC44LDQxOS44IEwyOTkuOCw0MjAuMCBMMzAwLjgsNDIwLjAgTDMwMS45LDQxOS45IEwzMDIuOSw0MTkuOCBMMzAzLjgsNDE5LjUgTDMwNC44LDQxOS4xIEwzMDUuNyw0MTguNyBMMzA2LjYsNDE4LjEgTDQ3Ny4wLDI5OC44IEw0NzcuOCwyOTguMiBMNDc4LjUsMjk3LjUgTDQ3OS4yLDI5Ni44IEw0NzkuNywyOTYuMCBMNDgwLjIsMjk1LjEgTDQ4MC42LDI5NC4yIEw0ODEuMCwyOTMuMyBMNDgxLjIsMjkyLjMgTDQ4MS4zLDI5MS4zIEw0ODEuNCwyOTAuMyBMNDgxLjMsMjg5LjMgTDQ4MS4xLDI4OC4zIEw0ODAuOSwyODcuNCBMNDgwLjYsMjg2LjQgTDQ4MC4xLDI4NS42IEw0NzkuNiwyODQuNyBMNDc5LjAsMjgzLjkgTDQ3OC4zLDI4My4yIEw0NzcuNiwyODIuNSBMNDc2LjgsMjgxLjkgTDQ3NS45LDI4MS40IEw0NzUuMCwyODEuMCBMNDc0LjEsMjgwLjcgTDQ3My4xLDI4MC40IEw0NzIuMSwyODAuMyBMNDcxLjEsMjgwLjIgTDMwMC43LDI4MC4yIEwyOTkuNywyODAuMyBMMjk4LjcsMjgwLjQgTDI5Ny43LDI4MC43IEwyOTYuOCwyODEuMCBMMjk1LjksMjgxLjQgTDI5NS4wLDI4MS45IEwyOTQuMiwyODIuNiBMMjkzLjQsMjgzLjIgTDI5Mi44LDI4NC4wIEwyOTIuMiwyODQuOCBMMjkxLjcsMjg1LjYgTDI5MS4yLDI4Ni41IEwyOTAuOSwyODcuNSBMMjkwLjYsMjg4LjUgTDI5MC41LDI4OS40IEwyOTAuNSwyOTAuNCBaIiBmaWxsPSIjRkZGRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNTg3LjMgMzE1LjAgNjAyLjcgMjQzLjFINTc3LjRMNTgxLjMgMjI1LjBINjU0LjhMNjUwLjkgMjQzLjFINjI1LjVMNjEwLjIgMzE1LjBaTTY1My42IDMxNS4wIDY3Mi45IDIyNS4wSDcxNi4wUTcyNi4wIDIyNS4wIDczMS4zIDIyNy4xUTczNi43IDIyOS4yIDczOC45IDIzMy4xUTc0MS4xIDIzNy4wIDc0MS4xIDI0Mi44UTc0MS4xIDI0NC41IDc0MC45IDI0Ni41UTc0MC44IDI0OC41IDc0MC40IDI1MC44UTc0MC4wIDI1My4wIDczOS40IDI1NS4zUTczOC40IDI2MC4xIDczNy4wIDI2NC4wUTczNS42IDI2Ny45IDczMy44IDI3MC45UTczMi4wIDI3My45IDcyOS4xIDI3Ni4yUTcyNi4yIDI3OC41IDcyMS45IDI3OS45TDcyOC4yIDMxNS4wSDcwNS4wTDcwMC42IDI4Mi43SDY4My41TDY3Ni41IDMxNS4wWk02ODYuOSAyNjYuNUg3MDEuMVE3MDUuNiAyNjYuNSA3MDguMiAyNjUuOVE3MTAuOSAyNjUuMyA3MTIuNSAyNjQuMFE3MTQuMSAyNjIuNyA3MTUuMCAyNjAuM1E3MTUuOSAyNTcuOCA3MTYuNyAyNTQuMlE3MTcuMSAyNTIuMSA3MTcuMyAyNTAuNFE3MTcuNiAyNDguNyA3MTcuNiAyNDcuNFE3MTcuNiAyNDUuNCA3MTYuNyAyNDQuMlE3MTUuOCAyNDIuOSA3MTMuMyAyNDIuM1E3MTAuOSAyNDEuNyA3MDYuNiAyNDEuN0g2OTIuMVpNNzQ5LjAgMzE1LjAgNzY4LjIgMjI1LjBIODMyLjZMODI4LjkgMjQyLjFINzg3LjNMNzgzLjMgMjYxLjJIODE4LjVMODE0LjkgMjc4LjBINzc5LjdMNzc1LjQgMjk3LjlIODE3LjBMODEzLjQgMzE1LjBaTTgzNS41IDMxNS4wIDg1NC43IDIyNS4wSDg4NS40TDg5My4zIDI3OC4xSDg5NC4zTDkyNC43IDIyNS4wSDk1NS44TDkzNi42IDMxNS4wSDkxNC43TDkyNy4yIDI1Ni43SDkyNi4xTDg5My4zIDMxNS4wSDg3OC4xTDg3MC4zIDI1Ni43SDg2OS4yTDg1Ni44IDMxNS4wWk0xMDAxLjEgMzE2LjBROTg3LjMgMzE2LjAgOTc5LjUgMzE0LjJROTcxLjYgMzEyLjQgOTY4LjQgMzA3LjlROTY1LjEgMzAzLjUgOTY1LjEgMjk1LjZROTY1LjEgMjkwLjggOTY2LjMgMjg0LjNROTY3LjUgMjc3LjcgOTY5LjIgMjY5LjJROTcxLjUgMjU4LjEgOTczLjUgMjUwLjJROTc1LjQgMjQyLjMgOTc4LjMgMjM3LjJROTgxLjIgMjMyLjEgOTg1LjggMjI5LjFROTkwLjUgMjI2LjIgOTk3LjkgMjI1LjFRMTAwNS4zIDIyNC4wIDEwMTYuMiAyMjQuMFExMDMwLjAgMjI0LjAgMTAzNy43IDIyNS44UTEwNDUuNCAyMjcuNiAxMDQ4LjcgMjMyLjFRMTA1Mi4wIDIzNi41IDEwNTIuMCAyNDQuNVExMDUyLjAgMjQ5LjUgMTA1MC45IDI1NS45UTEwNDkuOSAyNjIuMyAxMDQ4LjAgMjcwLjhRMTA0NS41IDI4Mi4wIDEwNDMuMyAyODkuOVExMDQxLjEgMjk3LjkgMTAzOC4zIDMwMy4wUTEwMzUuNSAzMDguMSAxMDMxLjAgMzEwLjlRMTAyNi40IDMxMy44IDEwMTkuMyAzMTQuOVExMDEyLjEgMzE2LjAgMTAwMS4xIDMxNi4wWk0xMDAyLjQgMjk4LjlRMTAwNy4xIDI5OC45IDEwMTAuMiAyOTguNlExMDEzLjQgMjk4LjMgMTAxNS41IDI5Ni45UTEwMTcuNiAyOTUuNSAxMDE5LjAgMjkyLjRRMTAyMC40IDI4OS40IDEwMjEuOSAyODMuOVExMDIzLjMgMjc4LjUgMTAyNS4xIDI3MC4wUTEwMjYuOCAyNjIuMyAxMDI3LjcgMjU3LjBRMTAyOC41IDI1MS44IDEwMjguNSAyNDguN1ExMDI4LjUgMjQ1LjAgMTAyNy4yIDI0My40UTEwMjUuOCAyNDEuOSAxMDIyLjcgMjQxLjVRMTAxOS42IDI0MS4xIDEwMTQuNyAyNDEuMVExMDA5LjggMjQxLjEgMTAwNi43IDI0MS40UTEwMDMuNiAyNDEuNyAxMDAxLjUgMjQzLjFROTk5LjQgMjQ0LjUgOTk3LjkgMjQ3LjZROTk2LjUgMjUwLjYgOTk1LjEgMjU2LjFROTkzLjcgMjYxLjUgOTkyLjAgMjcwLjBROTkwLjkgMjc1LjIgOTkwLjAgMjc5LjRROTg5LjIgMjgzLjUgOTg4LjggMjg2LjRROTg4LjQgMjg5LjQgOTg4LjQgMjkxLjVROTg4LjQgMjk1LjAgOTg5LjggMjk2LjZROTkxLjEgMjk4LjEgOTk0LjIgMjk4LjVROTk3LjMgMjk4LjkgMTAwMi40IDI5OC45Wk0xMDgwLjIgMzE1LjAgMTA5NS42IDI0My4xSDEwNzAuM0wxMDc0LjIgMjI1LjBIMTE0Ny43TDExNDMuOCAyNDMuMUgxMTE4LjRMMTEwMy4xIDMxNS4wWk0xMTM4LjMgMzE1LjAgMTE4Ny4wIDIyNS4wSDEyMTguMEwxMjI4LjMgMzE1LjBIMTIwNi4xTDEyMDQuMCAyOTcuMkgxMTcwLjlMMTE2MS4yIDMxNS4wWk0xMTc4LjggMjgwLjVIMTIwMi44TDExOTkuMCAyNDQuNkgxMTk4LjFaTTEyNDUuNCAzMTUuMCAxMjY0LjcgMjI1LjBIMTMwNy44UTEzMTcuOCAyMjUuMCAxMzIzLjEgMjI3LjFRMTMyOC41IDIyOS4yIDEzMzAuNyAyMzMuMVExMzMyLjkgMjM3LjAgMTMzMi45IDI0Mi44UTEzMzIuOSAyNDQuNSAxMzMyLjggMjQ2LjVRMTMzMi42IDI0OC41IDEzMzIuMiAyNTAuOFExMzMxLjggMjUzLjAgMTMzMS4yIDI1NS4zUTEzMzAuMiAyNjAuMSAxMzI4LjggMjY0LjBRMTMyNy41IDI2Ny45IDEzMjUuNiAyNzAuOVExMzIzLjggMjczLjkgMTMyMC45IDI3Ni4yUTEzMTguMCAyNzguNSAxMzEzLjcgMjc5LjlMMTMyMC4wIDMxNS4wSDEyOTYuOEwxMjkyLjQgMjgyLjdIMTI3NS4zTDEyNjguMyAzMTUuMFpNMTI3OC43IDI2Ni41SDEyOTIuOVExMjk3LjQgMjY2LjUgMTMwMC4wIDI2NS45UTEzMDIuNyAyNjUuMyAxMzA0LjMgMjY0LjBRMTMwNS45IDI2Mi43IDEzMDYuOCAyNjAuM1ExMzA3LjcgMjU3LjggMTMwOC41IDI1NC4yUTEzMDguOSAyNTIuMSAxMzA5LjEgMjUwLjRRMTMwOS40IDI0OC43IDEzMDkuNCAyNDcuNFExMzA5LjQgMjQ1LjQgMTMwOC41IDI0NC4yUTEzMDcuNiAyNDIuOSAxMzA1LjEgMjQyLjNRMTMwMi43IDI0MS43IDEyOTguNCAyNDEuN0gxMjgzLjlaTTEzNDAuOCAzMTUuMCAxMzYwLjAgMjI1LjBIMTM5MC45UTE0MDQuOSAyMjUuMCAxNDEyLjkgMjI2LjhRMTQyMC45IDIyOC41IDE0MjQuMSAyMzIuOFExNDI3LjQgMjM3LjIgMTQyNy40IDI0NS4xUTE0MjcuNCAyNDkuOSAxNDI2LjQgMjU2LjJRMTQyNS40IDI2Mi41IDE0MjMuNyAyNzAuOFExNDIxLjQgMjgxLjggMTQxOS4zIDI4OS42UTE0MTcuMyAyOTcuMyAxNDE0LjQgMzAyLjNRMTQxMS40IDMwNy4zIDE0MDYuOCAzMTAuMVExNDAyLjEgMzEyLjkgMTM5NC44IDMxNC4wUTEzODcuNSAzMTUuMCAxMzc2LjIgMzE1LjBaTTEzNjcuNCAyOTcuOUgxMzc1LjlRMTM4MS41IDI5Ny45IDEzODUuMSAyOTcuNVExMzg4LjcgMjk3LjIgMTM5MS4wIDI5NS44UTEzOTMuMyAyOTQuNSAxMzk0LjggMjkxLjVRMTM5Ni40IDI4OC42IDEzOTcuOCAyODMuNFExMzk5LjEgMjc4LjIgMTQwMC44IDI3MC4wUTE0MDIuNCAyNjIuOSAxNDAzLjMgMjU4LjFRMTQwNC4xIDI1My4zIDE0MDQuMSAyNTAuMVExNDA0LjEgMjQ3LjIgMTQwMy4zIDI0NS42UTE0MDIuNCAyNDQuMCAxNDAwLjQgMjQzLjJRMTM5OC41IDI0Mi41IDEzOTUuMyAyNDIuM1ExMzkyLjIgMjQyLjEgMTM4Ny42IDI0Mi4xSDEzNzkuM1oiIGZpbGw9IiNGRkZGRkYiLz48L3N2Zz4=" alt="" />
@@ -498,13 +568,44 @@ body.is-home .topbar::after{opacity:0}
     </div>
     <p class="hints reveal" style="--i:3">Prueba con <button data-try="Tiger 900 Rally Pro">Tiger 900 Rally Pro</button>, <button data-try="Africa Twin">Africa Twin</button> o <button data-try="MT-07">MT-07</button></p>
     <div class="hchips reveal" style="--i:4" id="hchips"></div>
-    <div class="stats reveal" style="--i:5"><div><b id="stMotos">188</b>motos analizadas</div><div><b id="stRutas">12</b>rutas</div><div><b id="stPaises">9</b>países</div></div>
-    <div class="entries reveal" style="--i:6">
-      <button class="entry" data-go="rutas"><b>Rutas en moto</b><span>Las carreteras que merecen un viaje</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <button class="entry" data-go="paises"><b>Mejores países</b><span>Dónde rodar, y cuándo</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <button class="entry" data-go="noticias"><b>Noticias</b><span>MotoGP, motocross y mercado</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-    </div>
   </div>
+ </div>
+
+ <div class="marq" aria-hidden="true"><div class="marq-t" id="marq"></div></div>
+
+ <section class="hs hs-light" aria-labelledby="hLinea">
+  <div class="wrap">
+   <div class="hs-head"><div><span class="hs-k">01 — La línea</span><h2 id="hLinea" class="hs-t">Primer drop</h2></div><button class="hs-more" data-go="tienda">Ver toda la línea <i>→</i></button></div>
+   <div class="rail" id="hRail"></div>
+  </div>
+ </section>
+
+ <section class="hs" aria-labelledby="hExp">
+  <div class="wrap">
+   <div class="hs-head"><div><span class="hs-k">02 — Explora</span><h2 id="hExp" class="hs-t">Toda moto tiene su nota</h2></div></div>
+   <div class="tiles">
+    <button class="tile" data-go="explorar"><b id="stMotos">188</b><span class="tl">Motos analizadas</span><span class="ts">Fiabilidad, comodidad, mantenimiento… nota sobre 10.</span><i>→</i></button>
+    <button class="tile" data-go="rutas"><b id="stRutas">12</b><span class="tl">Rutas con nota</span><span class="ts">Según lo que dicen los moteros.</span><i>→</i></button>
+    <button class="tile" data-go="paises"><b id="stPaises">9</b><span class="tl">Países para rodar</span><span class="ts">Dónde ir, y cuándo.</span><i>→</i></button>
+   </div>
+  </div>
+ </section>
+
+ <section class="hs hs-light" aria-labelledby="hNews">
+  <div class="wrap">
+   <div class="hs-head"><div><span class="hs-k">03 — Lo último</span><h2 id="hNews" class="hs-t">Noticias</h2></div><button class="hs-more" data-go="noticias">Todas las noticias <i>→</i></button></div>
+   <div class="hnews" id="hNewsBody"></div>
+  </div>
+ </section>
+
+ <section class="hs" aria-labelledby="hRutas">
+  <div class="wrap">
+   <div class="hs-head"><div><span class="hs-k">04 — Rutas</span><h2 id="hRutas" class="hs-t">Las que más gustan</h2></div><button class="hs-more" data-go="rutas">Ver las 12 rutas <i>→</i></button></div>
+   <ol class="toprutas" id="hTop"></ol>
+  </div>
+ </section>
+
+ <a class="ig" href="https://www.instagram.com/tremotard/" target="_blank" rel="noopener"><span class="hs-k">Síguenos</span><b>@tremotard</b><span class="ig-s">Drops, rutas y lo que rueda, primero en Instagram.</span></a>
 </section>
 
 <!-- ================= EXPLORAR ================= -->
@@ -904,6 +1005,7 @@ function render(r){
   if(r.page==='paises') renderPaises();
   if(r.page==='noticias') renderNoticias();
   if(r.page==='tienda') renderTienda();
+  if(r.page==='home') renderHome();
   document.title = r.page==='moto' ? fullName(MOTOS[r.arg])+' · Nota TREMOTARD' : TITLES[r.page];
   onScroll();
 }
@@ -1136,6 +1238,20 @@ function renderNoticias(){
   $('#agSrc').innerHTML = 'Fuentes: ' + AGENDA_FUENTES.map(link).join(' · ');
 }
 
+/* ================= PORTADA ================= */
+let homeDone = false;
+function renderHome(){
+  if(homeDone) return; homeDone = true;
+  const words = ['Nos va todo lo que rueda','Línea TREMOTARD','Primer drop','188 motos con nota','Rutas · Países · Noticias'];
+  const row = words.map((w,i)=>`<span>${w}</span><span class="st">✦</span>`).join('');
+  $('#marq').innerHTML = row + row;
+  $('#hRail').innerHTML = PRODUCTOS.map((p,i)=>`<button class="rcard2" data-go="tienda"><span class="ph"><img src="${p.foto}" alt="${p.nombre}" loading="lazy" /></span><span class="n">Nº ${String(i+1).padStart(2,'0')}</span><span class="t">${p.nombre}</span></button>`).join('');
+  const [lead, ...rest] = NOTICIAS;
+  $('#hNewsBody').innerHTML = `<button class="hn-lead" data-go="noticias"><div class="hn-k"><span>${lead.cat}</span><time>${lead.fecha}</time></div><h3>${lead.titulo}</h3><p>${lead.texto}</p></button>
+    <ol class="hn-list">${rest.slice(0,4).map(n=>`<li><button data-go="noticias"><div class="hn-k"><span>${n.cat}</span><time>${n.fecha}</time></div><h4>${n.titulo}</h4></button></li>`).join('')}</ol>`;
+  const top = RUTAS.filter(r=>RUTA_OP[r.nombre]).map(r=>({r, n:rutaNota(RUTA_OP[r.nombre])})).sort((a,b)=>b.n-a.n).slice(0,3);
+  $('#hTop').innerHTML = top.map(({r,n},i)=>`<li><button data-go="rutas"><span class="rk">0${i+1}</span><span><span class="nm">${r.nombre}</span><span class="rg">${r.zona} · ${r.region}</span></span><span class="sc">${fmt(n)}<small>/10</small></span></button></li>`).join('');
+}
 /* ================= TIENDA =================
    Para añadir o quitar productos, edita esta lista. Las fotos van en tienda/img/.
    Las camisas se añaden igual, con tipo:'camisa'. */
