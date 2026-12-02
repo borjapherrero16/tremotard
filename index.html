@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>TREMOTARD — toda moto tiene su nota</title>
+<meta name="description" content="Busca una moto y descubre su nota en fiabilidad, comodidad, comportamiento, mantenimiento, prestaciones y calidad-precio. Rutas en moto, los mejores países para rodar y noticias." />
+<meta property="og:title" content="TREMOTARD" />
+<meta property="og:description" content="188 motos analizadas, rutas en moto, los mejores países para rodar y noticias del mundo de la moto." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#00302A" id="themeColor" />
+<link rel="manifest" href="manifest.webmanifest" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="TREMOTARD" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9Ijk2IiBmaWxsPSIjMDAzRDMzIi8+PHBhdGggZmlsbD0iI0ZGRkZGRiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMjU2LjAsMjQ2LjIgTDI1Ny4wLDI0Ni4xIEwyNTcuOSwyNDYuMCBMMjU4LjksMjQ1LjcgTDI1OS44LDI0NS40IEwyNjAuNiwyNDUuMCBMMjYxLjUsMjQ0LjUgTDI2Mi4yLDI0My45IEwyNjMuMCwyNDMuMyBMMjYzLjYsMjQyLjUgTDI2NC4yLDI0MS44IEwyNjQuNywyNDAuOSBMMjY1LjEsMjQwLjEgTDI2NS40LDIzOS4yIEwyNjUuNywyMzguMiBMMjY1LjgsMjM3LjMgTDI2NS45LDIzNi4zIEwyNjUuOSwxMjEuMyBMMjY1LjgsMTIwLjQgTDI2NS43LDExOS40IEwyNjUuNCwxMTguNSBMMjY1LjEsMTE3LjUgTDI2NC43LDExNi43IEwyNjQuMiwxMTUuOCBMMjYzLjYsMTE1LjAgTDI2Mi45LDExNC4zIEwyNjIuMiwxMTMuNyBMMjYxLjQsMTEzLjEgTDI2MC42LDExMi42IEwyNTkuNywxMTIuMiBMMjU4LjcsMTExLjkgTDI1Ny44LDExMS42IEwyNTYuOCwxMTEuNSBMMjU1LjgsMTExLjUgTDI1NC45LDExMS41IEwyNTMuOSwxMTEuNyBMMjUzLjAsMTEyLjAgTDI1Mi4xLDExMi4zIEwyNTEuMiwxMTIuNyBMMjUwLjMsMTEzLjMgTDg2LjEsMjI4LjIgTDg1LjQsMjI4LjggTDg0LjcsMjI5LjUgTDg0LjAsMjMwLjIgTDgzLjUsMjMxLjAgTDgzLjAsMjMxLjggTDgyLjYsMjMyLjcgTDgyLjMsMjMzLjYgTDgyLjEsMjM0LjUgTDgyLjAsMjM1LjUgTDgxLjksMjM2LjQgTDgyLjAsMjM3LjQgTDgyLjEsMjM4LjMgTDgyLjQsMjM5LjMgTDgyLjcsMjQwLjIgTDgzLjEsMjQxLjAgTDgzLjYsMjQxLjggTDg0LjIsMjQyLjYgTDg0LjgsMjQzLjMgTDg1LjYsMjQzLjkgTDg2LjMsMjQ0LjUgTDg3LjIsMjQ1LjAgTDg4LjAsMjQ1LjQgTDg4LjksMjQ1LjcgTDg5LjksMjQ2LjAgTDkwLjgsMjQ2LjEgTDkxLjgsMjQ2LjIgWiBNMjQ2LjIsMzkwLjcgTDI0Ni4yLDM5MS42IEwyNDYuMywzOTIuNiBMMjQ2LjYsMzkzLjYgTDI0Ni45LDM5NC41IEwyNDcuMywzOTUuNCBMMjQ3LjgsMzk2LjIgTDI0OC40LDM5Ny4wIEwyNDkuMSwzOTcuNyBMMjQ5LjgsMzk4LjMgTDI1MC42LDM5OC45IEwyNTEuNCwzOTkuNCBMMjUyLjMsMzk5LjggTDI1My4zLDQwMC4xIEwyNTQuMiw0MDAuNCBMMjU1LjIsNDAwLjUgTDI1Ni4yLDQwMC41IEwyNTcuMSw0MDAuNCBMMjU4LjEsNDAwLjMgTDI1OS4wLDQwMC4wIEwyNTkuOSwzOTkuNyBMMjYwLjgsMzk5LjMgTDI2MS42LDM5OC43IEw0MjUuOSwyODMuOCBMNDI2LjYsMjgzLjIgTDQyNy4zLDI4Mi41IEw0MjguMCwyODEuOCBMNDI4LjUsMjgxLjAgTDQyOS4wLDI4MC4yIEw0MjkuNCwyNzkuMyBMNDI5LjcsMjc4LjQgTDQyOS45LDI3Ny41IEw0MzAuMSwyNzYuNSBMNDMwLjEsMjc1LjYgTDQzMC4wLDI3NC42IEw0MjkuOSwyNzMuNyBMNDI5LjYsMjcyLjcgTDQyOS4zLDI3MS45IEw0MjguOSwyNzEuMCBMNDI4LjQsMjcwLjIgTDQyNy44LDI2OS40IEw0MjcuMSwyNjguNyBMNDI2LjQsMjY4LjEgTDQyNS43LDI2Ny41IEw0MjQuOCwyNjcuMCBMNDI0LjAsMjY2LjYgTDQyMy4xLDI2Ni4zIEw0MjIuMSwyNjYuMCBMNDIxLjIsMjY1LjkgTDQyMC4yLDI2NS45IEwyNTYuMCwyNjUuOSBMMjU1LjAsMjY1LjkgTDI1NC4xLDI2Ni4wIEwyNTMuMSwyNjYuMyBMMjUyLjIsMjY2LjYgTDI1MS40LDI2Ny4wIEwyNTAuNSwyNjcuNSBMMjQ5LjgsMjY4LjEgTDI0OS4wLDI2OC43IEwyNDguNCwyNjkuNSBMMjQ3LjgsMjcwLjIgTDI0Ny4zLDI3MS4xIEwyNDYuOSwyNzEuOSBMMjQ2LjYsMjcyLjkgTDI0Ni4zLDI3My44IEwyNDYuMiwyNzQuNyBMMjQ2LjIsMjc1LjcgWiIvPjwvc3ZnPg==" />
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAACO0lEQVRYhcWWXUhTYRyHn/dsINhqGtGFVlYsMPsYNSn7cBB0kWRKuylKlFgsWhGCFFSLKJKEpMjqomE3SaWUVxEVDYKExDr4QcyKophURoFMN7BZ7HQRXpiuzs452/ldvu///T8Ph/N+CCZT4cghZj+AYA+wEpiFsRlFoRchrtEld04OCgA2OAuxWh8AToOhKSI6sEXrePg+IVHhyMkuHEDZRdx+A0Cw2XUEweXswaekUkKw1yQ4IA5LQIl5AkqZBNjMEyBP0rqyeNFiXgZv0nyoXpdB2gJCCHxVHuTWNkqLS8i3zdElYE2neH7+XFqPBdixya0Lqklgp3sLwaMnmWfPMwyuSmB2bi7N/np8VR5DwaoEylasoi1wFkfhwozAUwpYLRYCtV4CdfuxSJo3inaB+02X2LZ+o6oGCoouAUG5a1qHraXrWFqwQFWDroE+Xkc+GiugNsuLllDuXKOq9sOXT4TkF9PG0zoH/k7D7hq826tV1T7qeT6jQGb/MCCZTNJyr53qEw0zzuv6Av9L5OswtY2neTbQm7ImYwJ3n4bwXWgkGo/9s85wgWg8hv9iE3dCj1XVGyrwRO5h3/kzfP7+TfUaQwTGEwmOX79KS2c7ipLertYlEI3HkN8MUnPuFG+HIpp66DqIjIgEjJnIH5OAbtPwgkEJuGKagCJuWRgafkdRwTJgdVbhgn5Gfhz8cxfYRr0gOrIK//mrknB4QkyZcK/1oEh+UFyAsa9PiIN4BdxmZDxIODwB8BsvAJgCP0hEYAAAAABJRU5ErkJggg==" />
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAABmJLR0QA/wD/AP+gvaeTAAAGE0lEQVR4nO3ce2iVdRzH8d85zjmd8wLeyDCzG9jyWhILrciEov4QEQ03NaW0ZKLlpWzzMufQWpFmmdeak7IsBQWjqIxgSyjUXRzkZS51tc1LbTqbu5ynP4yQ8Pu4zXN+l3Perz+H8HyRt63P4fAE1OiRCriRoOkDYC/igIg4ICIOiIgDIuKAiDggIg6IiAMi4oCIOCAiDoiIAyLigIg4ICIOiIgDIuKAiDggIg6IiAMi4oCIOCAiDoiIAyLigIg4ICIOiIgDIuKAiDggIg6IiAMi4oCIOCAiDoiIAyLigIg4ICIOiIgDIuKAKM70AbZIiI8fM3RESyhUUHKkobHR9DlWIA6llBr30MNbX1t6e+8+Sqmz52qeWTyv6MQx00eZF4jxF+N37tRp9az09AmTAoHAfz8sqyhPnjbJ8zyDh9kgpv/LMfye+3Zkrhw8cND/fj544KABffv9VvWHkavsEaNxBAKBuRMmr3kpvVPH+Bv+gcSEzppPslAsxjGgb7/tb2Q9OmyE6UNsF3NxTHx87MYFS3omdTN9iANiKI4eXZPWz1805cmnTB/ijFiJY+yDoz56ffm1sYpWiv44EuLjlz8/a+FzacEgHwe3TZTHkXznXTsyVw69+17ThzgpauO46VjFTUVnHAP69stbsuKx4TH94e+ti8I4GKvhElVxdE/s+v4rixmr4RI9cTBWwy4a4mCsRojzcTBWI8fhOBirkeZqHIxVDZyMg7Gqh2NxMFZ1cikOxqpmbsTBWDXCgTgYq6ZYHQdj1Sx742CsGmdpHIxVG1gXB2PVHnbF8cTIUR8vYazawpY4GKsWsiIOxqqdDMfBWLWZyTgYq5YzFgdj1X4G4mCsukJ3HIxVh+iLg7HqHE1x9EzqdmDth4xVt2j6R5wxdSZlOEdTHCnJQ/Q8KFxCoZDpE8zTFEfl+XN6HhQWTc3NledrTF9hnqY4cnfmX21y5rXA63d/funKFdNXmKfvJbUpyUMWT5l+/8BB178O1jbna//a8c3+D/bsauHXCm8whg8+coCIOCAiDoiIAyLigMiKrwkaFwwG54yfmDru6V7de5i+ReR5XllF+ZpP8gpKivQ8kSmrlFK5c+a9OinV9BWt0tTcPCb9hYNHSzQ8i18rKqlLl7kTJpu+orU6xsUtmJym51nEofr36tMxzqVfr/179dbzIOJQzn35qLC0WM+DHPt7QdGJY9nbt+p5FnE4w/O8TXt3p7w8489LdXqe6NLv2lhWdfHCzNVZ+w8W6HwocTjgix++m52bc6GuVvNzicNqdfX1Czes3bR3t5GnE4e9fjpanJa99GTlWVMHEIeNmpqbc/K3rczbYvYLacRhnbKK8tSVmYeP/2r6EOKwied5m/ftmb/+nSsNDaZvUYo47GFkrPojDiuYGqv+iMMws2PVH3GYVFhaPHWVybHqjzjMsGSs+iMOA+wZq/6IQyvbxqo/4tCn6uKFGatXfHWw0PQhrUUcmuw68O3st3Mu1mn6KkZYEEfE2TxW/RFHZBWWFqdlZ5b/Xmn6kPYgjki5Nlaz8ra4+wYp4ogIV8aqP+IIM7fGqj/iCCfnxqo/4ggbF8eqP+IIg9r6y4s2rHNxrPojjlv1/aGfp+csP1NTbfqQ8COO9rva1Lhs28a3Ps13d6z6I452OnqqPDU748jxY6YPiSDiaDPP89778rNFG9Y59E7m9iGOtjlTUz1t1bIDh38xfYgOxNEG0TdW/RFHq9TWX05/9838r/ebPkQr4ri5KB6r/ojDT9SPVX/Eoeob/r7hz4tPHp+SlVF66qTme+zBa5/U6eqqsory638SCoVyd+aPenFaLJehlOqg7rjN9A3mFZQUPZsyultiolLqdHXV+IwFm/ftaQm1mL7LMN5g/K+E+PhHHhjWIRj8sehQQ2OUf7rVSsQBEf/PARFxQEQcEBEHRMQBEXFARBwQEQdExAERcUBEHBARB0TEARFxQEQcEBEHRMQBEXFARBwQEQdExAERcUBEHBARB0TEARFxQEQcEBEHRMQBEXFARBwQEQdExAERcUBEHBARB0TEARFxQEQcEBEHRMQBEXFA9A/uMeN+413P2AAAAABJRU5ErkJggg==" />
+<link rel="stylesheet" href="fonts/fonts.css" />
+<style>
+/* TREMOTARD · verde Aston + blanco · tipografía del logo (Saira) en toda la web */
+:root{
+  --green:#00302A; --green-2:#083B32; --green-3:#0A4A3E; --green-deep:#011A16;
+  --mint:#9ED6C1; --mint-soft:#E5ECE6;
+  --ink:#0E241F; --ink-2:#3B544D; --ink-3:#6A847D;
+  --paper:#F4F2ED; --white:#FCFBF8; --pearl-2:#ECE9E2;
+  --metal:linear-gradient(155deg,#0E4238 0%,#00302A 30%,#011F1A 58%,#06352D 78%,#011A16 100%);
+  --metal-sheen:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -1px 0 rgba(0,0,0,.25);
+  --line:rgba(40,46,38,.10); --line-2:rgba(40,46,38,.20);
+  --garnet:#7A1A2C;
+  --s-a:#0E8F63; --s-b:#2F5BD3; --s-c:#B87300; --s-d:#C8323F; --track:rgba(0,48,42,.09);
+  --radius:18px;
+  --shadow:0 1px 2px rgba(20,28,22,.05),0 14px 34px -20px rgba(20,28,22,.30);
+  --shadow-hover:0 2px 4px rgba(20,28,22,.06),0 26px 50px -22px rgba(20,28,22,.40);
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --font:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --display:'Saira',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --top:calc(64px + env(safe-area-inset-top,0px));
+}
+.dark{--s-a:#5BE6B5;--s-b:#8FAEFF;--s-c:#FFC75A;--s-d:#FF8590;--track:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:var(--font);font-size:16px;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden;font-variant-numeric:tabular-nums}
+body.is-home{background:var(--green-deep)}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:inherit;-webkit-tap-highlight-color:transparent}
+a{color:inherit;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--green-3);outline-offset:3px;border-radius:10px}
+.dark :focus-visible,#home :focus-visible{outline-color:var(--mint)}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding-inline:22px}
+.it{font-family:var(--display);font-style:italic;font-weight:700;letter-spacing:-.01em}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--green-3)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------------- BARRA SUPERIOR ---------------- */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);
+  background:rgba(250,248,244,.86);-webkit-backdrop-filter:saturate(1.5) blur(14px);backdrop-filter:saturate(1.5) blur(14px);
+  border-bottom:1px solid var(--line);transition:background .45s var(--ease),border-color .45s var(--ease);view-transition-name:topbar}
+.topbar .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{flex:none;display:flex;align-items:center;padding:6px 0}
+.brand img{height:24px;width:auto}
+.brand .lw{display:none}
+.nav{position:relative;display:flex;gap:2px}
+.nav button{position:relative;padding:8px 12px;border-radius:10px;font-weight:500;font-size:15px;color:var(--ink-2);transition:color .25s,background .25s}
+.nav button[aria-current="page"]{color:var(--green);font-weight:600}
+.nav .ind{position:absolute;left:0;bottom:-12px;height:2px;width:0;background:var(--green);border-radius:2px;opacity:0;transition:transform .45s var(--ease),width .45s var(--ease),opacity .3s}
+.tsearch{margin-left:auto;position:relative;width:min(330px,34vw);transition:opacity .3s,transform .3s var(--ease)}
+body.is-home .topbar{background:transparent;border-color:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+body.is-home .brand .lw{display:block} body.is-home .brand .lg{display:none}
+body.is-home .nav button{color:rgba(255,255,255,.78)}
+body.is-home .nav .ind{opacity:0!important}
+body.is-home .tsearch{opacity:0;pointer-events:none;transform:translateY(-6px)}
+body.is-home.scrolled .topbar{background:rgba(1,35,29,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:rgba(255,255,255,.06)}
+@media(hover:hover) and (pointer:fine){
+  .nav button:hover{color:var(--ink);background:rgba(0,48,42,.06)}
+  body.is-home .nav button:hover{color:#fff;background:rgba(255,255,255,.08)}
+}
+
+/* ---------------- BUSCADOR ---------------- */
+.field{display:flex;align-items:center;gap:10px;height:44px;padding:0 14px;border-radius:13px;background:var(--pearl-2);border:1px solid transparent;
+  transition:border-color .25s,background .25s,box-shadow .25s}
+.field:focus-within{background:var(--white);border-color:var(--line-2);box-shadow:0 0 0 4px rgba(0,48,42,.08)}
+.field svg{flex:none;width:18px;height:18px;color:var(--ink-3)}
+.field input{flex:1;min-width:0;border:0;outline:0;background:none;font:inherit;font-size:15px;color:var(--ink);-webkit-appearance:none;appearance:none;border-radius:0}
+.field input::placeholder{color:#7F978F}
+.field input::-webkit-search-cancel-button{display:none}
+.suggest{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:60;background:var(--white);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 30px 60px -24px rgba(0,30,24,.40);overflow:auto;max-height:min(390px,58vh);text-align:left;animation:pop .2s var(--ease)}
+.suggest[hidden]{display:none}
+@keyframes pop{from{opacity:0;transform:translateY(-6px) scale(.985)}to{opacity:1;transform:none}}
+.s-item{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:12px 16px;border-bottom:1px solid rgba(0,48,42,.07);transition:background .15s}
+.s-item:last-child{border-bottom:0}
+.s-item[aria-selected="true"]{background:var(--mint-soft)}
+.s-name{font-weight:600;color:var(--ink);line-height:1.25}
+.s-seg{font-size:12.5px;color:var(--ink-3)}
+.s-score{font-family:var(--display);font-style:italic;font-weight:700;font-size:18px}
+.s-empty{padding:16px;color:var(--ink-3);font-size:14px}
+@media(hover:hover) and (pointer:fine){ .s-item:hover{background:var(--mint-soft)} }
+
+/* ---------------- PÁGINAS ---------------- */
+.page{display:none}
+.page.on{display:block}
+#home.on{display:flex}
+.page-pad{padding-top:calc(var(--top) + 40px);padding-bottom:90px;min-height:100vh;min-height:100svh}
+.page-head{margin-bottom:28px}
+.page-title{font-size:clamp(36px,5.6vw,60px);font-family:var(--display);font-style:italic;font-weight:700;letter-spacing:-.02em;line-height:1;color:var(--ink);margin-top:8px}
+.page-intro{margin-top:14px;font-size:17px;color:var(--ink-2);max-width:640px}
+.reveal{animation:up .6s var(--ease) both;animation-delay:calc(var(--i,0) * 45ms)}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+::view-transition-old(root){animation:vt-out .22s var(--ease) both}
+::view-transition-new(root){animation:vt-in .42s var(--ease) both}
+@keyframes vt-out{to{opacity:0;transform:translateY(-6px)}}
+@keyframes vt-in{from{opacity:0;transform:translateY(10px)}}
+
+/* ---------------- PORTADA ---------------- */
+#home{position:relative;min-height:100vh;min-height:100svh;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden;
+  padding:calc(var(--top) + 30px) 22px 70px;
+  background:linear-gradient(112deg,rgba(255,255,255,0) 28%,rgba(200,235,222,.07) 44%,rgba(255,255,255,.02) 50%,rgba(255,255,255,0) 62%),
+             radial-gradient(1200px 700px at 50% -12%,#11594B 0%,rgba(17,89,75,0) 62%),
+             radial-gradient(900px 600px at 8% 112%,#0A4237 0%,rgba(10,66,55,0) 55%),
+             var(--metal)}
+#home::before{content:"";position:absolute;left:50%;top:50%;width:170vmax;height:170vmax;margin:-85vmax 0 0 -85vmax;pointer-events:none;
+  background:conic-gradient(from 0deg,transparent 0deg,rgba(170,220,200,.09) 28deg,transparent 70deg,transparent 180deg,rgba(170,220,200,.06) 208deg,transparent 250deg);
+  animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero{position:relative;width:100%;max-width:760px}
+.hero-logo{width:clamp(250px,58vw,500px);margin:0 auto 26px;filter:drop-shadow(0 10px 30px rgba(0,0,0,.25))}
+.tagline{font-family:var(--display);font-style:italic;font-weight:600;letter-spacing:.2em;font-size:clamp(13px,2.2vw,16px);text-transform:uppercase;color:rgba(255,255,255,.86);margin-bottom:30px}
+.tagline span{color:var(--mint)}
+.hsearch{position:relative;max-width:600px;margin:0 auto}
+.hsearch .field{height:62px;border-radius:18px;background:rgba(252,251,248,.97);box-shadow:0 22px 60px -22px rgba(0,0,0,.55);padding:0 18px}
+.hsearch .field:focus-within{box-shadow:0 0 0 5px rgba(170,220,200,.25),0 22px 60px -22px rgba(0,0,0,.55)}
+.hsearch .field input{font-size:17px}
+.hints{margin-top:14px;font-size:14px;color:rgba(255,255,255,.7)}
+.hints button{color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:3px;transition:text-decoration-color .2s}
+.hchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:24px}
+.hchip{padding:9px 17px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.9);font-size:14px;font-weight:500;transition:background .25s,border-color .25s,transform .15s}
+.hchip:active{transform:scale(.96)}
+.stats{display:flex;justify-content:center;gap:clamp(22px,5vw,46px);margin-top:34px;font-size:13px;color:rgba(255,255,255,.7)}
+.stats b{display:block;font-size:30px;font-family:var(--display);font-style:italic;font-weight:700;color:#fff;line-height:1.1}
+.entries{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;text-align:left}
+.entry{position:relative;background:var(--white);color:var(--ink);border-radius:16px;padding:16px 46px 16px 18px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.entry b{display:block;font-family:var(--display);font-style:italic;font-weight:700;font-size:19px;color:var(--green);line-height:1.2}
+.entry span{display:block;font-size:13px;color:var(--ink-3);margin-top:2px}
+.entry svg{position:absolute;right:16px;top:50%;width:20px;height:20px;margin-top:-10px;color:var(--green);transition:transform .35s var(--ease)}
+@media(hover:hover) and (pointer:fine){
+  .hints button:hover{text-decoration-color:#fff}
+  .hchip:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4)}
+  .entry:hover{transform:translateY(-4px);box-shadow:0 22px 44px -20px rgba(0,0,0,.55)}
+  .entry:hover svg{transform:translateX(4px)}
+}
+
+/* ---------------- FILTROS ---------------- */
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:24px}
+.fchips{display:flex;flex-wrap:wrap;gap:8px}
+.fchip{padding:8px 16px;border-radius:999px;background:var(--white);border:1px solid var(--line);font-size:14px;font-weight:500;color:var(--ink-2);
+  transition:background .3s var(--ease),color .3s,border-color .3s,transform .15s}
+.fchip[aria-pressed="true"]{background:var(--metal);box-shadow:var(--metal-sheen);border-color:var(--green);color:#fff}
+.fchip:active{transform:scale(.96)}
+.sortbox{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-3)}
+.sortbox select{appearance:none;-webkit-appearance:none;font:inherit;font-size:14px;font-weight:500;color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:12px;padding:8px 34px 8px 14px;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233B544D' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:16px}
+.count{font-size:14px;color:var(--ink-3);margin-bottom:14px}
+@media(hover:hover) and (pointer:fine){ .fchip:hover{border-color:var(--line-2);color:var(--ink)} .fchip[aria-pressed="true"]:hover{color:#fff} }
+
+/* ---------------- TARJETAS DE MOTO ---------------- */
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.mcard{display:flex;flex-direction:column;gap:10px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:18px;min-height:156px;box-shadow:var(--shadow);
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.mc-name{font-family:var(--display);font-style:italic;font-weight:700;font-size:18.5px;line-height:1.15;color:var(--ink);overflow-wrap:anywhere}
+.mc-foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+.mc-price{font-size:13.5px;color:var(--ink-3)}
+.mc-score{font-family:var(--display);font-style:italic;font-weight:700;font-size:26px;line-height:1}
+.mc-bar{height:4px;border-radius:4px;background:var(--track);overflow:hidden}
+.mc-bar i{display:block;height:100%;border-radius:4px}
+@media(hover:hover) and (pointer:fine){ .mcard:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--line-2)} }
+.mcard:active{transform:scale(.985)}
+
+/* ---------------- FICHA DE MOTO ---------------- */
+.mhead{position:relative;color:#fff;padding:calc(var(--top) + 26px) 0 64px;overflow:hidden;
+  background:radial-gradient(900px 500px at 85% -20%,#0A4A3E 0%,rgba(19,105,90,0) 60%),linear-gradient(160deg,#00302A 0%,#011A16 100%)}
+.back{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:rgba(255,255,255,.8);padding:6px 10px 6px 4px;border-radius:10px;margin-bottom:18px;transition:color .2s,gap .3s var(--ease)}
+.back svg{width:18px;height:18px}
+.mh-grid{display:grid;grid-template-columns:1fr auto;gap:34px;align-items:center}
+.mh-name{font-size:clamp(34px,6vw,64px);font-family:var(--display);font-style:italic;font-weight:700;letter-spacing:-.02em;line-height:1;margin:10px 0 12px;overflow-wrap:anywhere}
+.mh-meta{color:rgba(255,255,255,.72);font-size:15px}
+.mhead .eyebrow{color:var(--mint)}
+.verdict{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:500;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.pill i{width:8px;height:8px;border-radius:50%}
+.ring{position:relative;width:176px;height:176px}
+.ring svg{transform:rotate(-90deg)}
+.ring-c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring-num{font-family:var(--display);font-style:italic;font-weight:700;font-size:54px;line-height:1}
+.ring-max{font-size:13px;color:rgba(255,255,255,.65);margin-top:2px}
+.ring-lab{text-align:center;font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.65);margin-top:8px}
+.msheet{position:relative;margin-top:-30px;background:var(--paper);border-radius:28px 28px 0 0;padding-top:38px;padding-bottom:90px}
+.block-title{font-family:var(--display);font-style:italic;font-weight:700;font-size:24px;margin:0 0 16px;color:var(--ink)}
+.aspects{display:grid;gap:16px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.asp{display:grid;grid-template-columns:160px 1fr 52px;align-items:center;gap:16px}
+.asp-l{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:500}
+.asp-l svg{flex:none}
+.track{height:10px;border-radius:999px;background:var(--track);overflow:hidden}
+.fill{height:100%;width:0;border-radius:999px;transition:width 1.1s var(--ease)}
+.asp-s{font-family:var(--display);font-style:italic;font-weight:700;font-size:18px;text-align:right}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.spec{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+.spec-k{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
+.spec-v{font-family:var(--display);font-style:italic;font-weight:700;font-size:21px;color:var(--ink)}
+.similar{margin-top:44px}
+.note{margin:40px auto 0;text-align:center;font-size:13px;color:var(--ink-3);max-width:560px}
+
+/* ---------------- RUTAS ---------------- */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;min-width:0;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+@media(hover:hover) and (pointer:fine){ .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)} }
+.road{background:linear-gradient(180deg,#E8ECE6,#F8F6F2);border-bottom:1px solid var(--line);padding:8px 10px 4px}
+.road .base{stroke:rgba(0,48,42,.10);stroke-width:9;fill:none;stroke-linecap:round}
+.road .draw{stroke:var(--green);stroke-width:2.4;fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s var(--ease) forwards;animation-delay:calc(var(--i,0) * 70ms + .2s)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.road .dot{fill:var(--green)} .road .dot2{fill:#fff;stroke:var(--green);stroke-width:2.4}
+.card-b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-t{font-family:var(--display);font-style:italic;font-weight:700;font-size:22px;line-height:1.1;color:var(--ink)}
+.card-p{font-size:15px;line-height:1.6;color:var(--ink-2)}
+.facts{display:flex;flex-wrap:wrap;gap:6px}
+.fact{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:8px;background:var(--mint-soft);color:var(--green)}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;margin-top:2px}
+.meta dt{color:var(--ink-3)} .meta dd{color:var(--ink);font-weight:500}
+.src{margin-top:auto;padding-top:6px;font-size:12.5px;color:var(--ink-3)}
+.rcard{padding:20px 20px 18px;gap:12px}
+.rc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.rc-id{min-width:0} .rc-id .eyebrow{font-size:11px;margin-bottom:4px}
+.rc-score{flex:none;display:flex;align-items:baseline;gap:2px;padding:8px 12px;border-radius:14px;background:var(--metal);box-shadow:var(--metal-sheen);color:#fff}
+.rc-score b{font-family:var(--display);font-style:italic;font-weight:700;font-size:26px;line-height:1}
+.rc-score small{font-size:12px;opacity:.7}
+.rc-verdict{font-size:15.5px;font-weight:600;line-height:1.4;color:var(--ink)}
+.rc-bars{display:grid;gap:7px}
+.rc-bar{display:grid;grid-template-columns:96px 1fr 20px;align-items:center;gap:10px;font-size:13px;color:var(--ink-2)}
+.rc-bar .track{height:6px;border-radius:999px;background:var(--track);overflow:hidden}
+.rc-bar b{font-weight:700;color:var(--ink);text-align:right}
+.rc-pc{list-style:none;display:grid;gap:6px;font-size:14px;line-height:1.45;color:var(--ink-2)}
+.rc-pc li{position:relative;padding-left:20px}
+.rc-pc li::before{position:absolute;left:0;top:0;font-weight:700}
+.rc-pc .pro::before{content:"+";color:var(--s-a)} .rc-pc .con::before{content:"–";color:var(--s-d)}
+.rc-meta{font-size:13px;color:var(--ink-3)}
+.src a{color:var(--green-3);font-weight:500;text-decoration:none}
+@media(hover:hover) and (pointer:fine){ .src a:hover{text-decoration:underline} }
+
+/* ---------------- PAÍSES ---------------- */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.pcard{padding:22px}
+.pcard .rank{font-family:var(--display);font-style:italic;font-weight:700;font-size:44px;line-height:.9;color:var(--green-3);opacity:.9}
+.pcard .pname{font-family:var(--display);font-style:italic;font-weight:700;font-size:26px;line-height:1.1;margin:10px 0 8px}
+.pcard.first{grid-column:1/-1;background:var(--metal);box-shadow:var(--metal-sheen),var(--shadow);color:#fff;border-color:transparent;display:grid;grid-template-columns:auto 1fr;gap:6px 26px;align-items:start;padding:28px}
+.pcard.first .rank{color:var(--mint);font-size:72px;grid-row:span 3}
+.pcard.first .pname{font-size:34px;margin:0}
+.pcard.first .card-p{color:rgba(255,255,255,.82);font-size:16px;max-width:680px}
+.pcard.first .meta dt{color:rgba(255,255,255,.6)} .pcard.first .meta dd{color:#fff}
+
+/* ---------------- NOTICIAS (estilo periódico) ---------------- */
+#noticias{background:#fff}
+.masthead{text-align:center}
+.mh-top{display:flex;justify-content:space-between;gap:12px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mh-brand{font-family:var(--display);font-style:italic;font-weight:700;letter-spacing:.08em;font-size:14px;color:var(--green);margin-top:20px}
+.mh-title{font-family:var(--display);font-style:italic;font-weight:700;font-size:clamp(56px,11vw,120px);line-height:.9;letter-spacing:-.03em;color:var(--ink);margin:6px 0 16px}
+.mh-rule{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);height:6px}
+.mh-sub{font-family:var(--display);font-style:italic;font-weight:500;font-size:16px;color:var(--ink-2);padding:12px 0}
+.ticker{display:flex;align-items:stretch;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);overflow:hidden;margin-bottom:34px}
+.tk-l{flex:none;display:flex;align-items:center;gap:8px;background:var(--garnet);color:#fff;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px}
+.tk-l i{width:7px;height:7px;border-radius:50%;background:var(--white);animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.tk-t{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.tk-m{display:inline-flex;white-space:nowrap;animation:tk 42s linear infinite;padding:10px 0}
+.tk-m span{font-weight:600;font-size:15px;color:var(--ink);padding:0 28px;position:relative}
+.tk-m span::after{content:"";position:absolute;right:-3px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--garnet)}
+@keyframes tk{to{transform:translateX(-50%)}}
+.ngrid{display:grid;grid-template-columns:1.55fr 1fr}
+.lead{padding-right:32px;border-right:1px solid rgba(14,36,31,.16)}
+.side{padding-left:32px}
+.story{padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid rgba(14,36,31,.16)}
+.story:last-child{border-bottom:0;margin-bottom:0}
+.kicker{display:flex;gap:10px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--garnet);margin-bottom:10px}
+.kicker time{color:var(--ink-3);font-weight:500}
+.lead h2{font-family:var(--display);font-style:italic;font-weight:700;font-size:clamp(34px,4.8vw,54px);line-height:1.02;letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
+.lead .dek{font-size:19px;line-height:1.55;color:var(--ink-2);margin-top:16px}
+.figs{display:flex;margin-top:24px;border:1px solid rgba(14,36,31,.16);border-radius:14px;overflow:hidden}
+.figs div{flex:1;padding:14px 16px;border-right:1px solid rgba(14,36,31,.16)}
+.figs div:last-child{border-right:0}
+.figs b{display:block;font-family:var(--display);font-style:italic;font-weight:700;font-size:28px;color:var(--green);line-height:1.1}
+.figs span{font-size:12.5px;color:var(--ink-3)}
+.story h3{font-family:var(--display);font-style:italic;font-weight:700;font-size:24px;line-height:1.12;color:var(--ink);text-wrap:balance}
+.story p{font-size:16px;line-height:1.6;color:var(--ink-2);margin-top:8px}
+.by{font-size:13px;color:var(--ink-3);margin-top:12px}
+.by a{color:var(--green-3);font-weight:500;text-decoration:none}
+@media(hover:hover) and (pointer:fine){ .by a:hover{text-decoration:underline} }
+.agenda{margin-top:44px;border-top:3px solid var(--ink);padding-top:14px}
+.agenda h3{font-family:var(--display);font-style:italic;font-weight:700;font-size:30px;margin-bottom:14px}
+.ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));border-top:1px solid rgba(14,36,31,.16)}
+.ag div{padding:14px 14px 14px 0;border-bottom:1px solid rgba(14,36,31,.16)}
+.ag b{display:block;font-family:var(--display);font-style:italic;font-weight:700;font-size:18px;color:var(--green);margin-bottom:2px}
+.ag span{font-size:14px;line-height:1.45;color:var(--ink-2)}
+
+/* ---------------- TIENDA ---------------- */
+.tgroup{margin-top:34px}
+.tgroup h3{font-family:var(--display);font-style:italic;font-weight:700;font-size:28px;line-height:1.1;color:var(--ink)}
+.tgroup>p{font-size:15px;color:var(--ink-2);margin:4px 0 16px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px}
+.pimg{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top;background:var(--pearl-2)}
+.price{font-family:var(--display);font-style:italic;font-weight:700;font-size:24px;color:var(--green)}
+.sizes{display:flex;flex-wrap:wrap;gap:6px}
+.sizes button{min-width:44px;min-height:40px;padding:0 10px;border:1px solid var(--line-2);border-radius:10px;font-weight:600;font-size:14px;color:var(--ink)}
+.sizes button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.buy{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:12px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;margin-top:4px;transition:background .25s}
+@media(hover:hover) and (pointer:fine){ .buy:hover{background:var(--green-3)} }
+.soon{border:1px dashed var(--line-2);border-radius:var(--radius);padding:26px 22px;text-align:center;color:var(--ink-2)}
+.soon b{display:block;font-family:var(--display);font-style:italic;font-weight:700;font-size:22px;color:var(--ink);margin-bottom:4px}
+.thow{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.thow div{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px}
+.thow b{display:block;font-family:var(--display);font-style:italic;font-weight:700;font-size:18px;color:var(--green)}
+.thow span{font-size:14px;color:var(--ink-2)}
+
+/* ---------------- PIE ---------------- */
+.foot{background:var(--white);border-top:1px solid var(--line);padding:36px 0 40px}
+.foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.foot img{height:24px;width:auto}
+.flinks{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14.5px}
+.flinks button,.flinks a{color:var(--ink-2);text-decoration:none;padding:4px 0;transition:color .2s}
+.copy{width:100%;font-size:12.5px;color:var(--ink-3)}
+@media(hover:hover) and (pointer:fine){ .flinks button:hover,.flinks a:hover{color:var(--green)} }
+body.is-home .foot{display:none}
+
+/* ---------------- MENÚ INFERIOR (móvil) ---------------- */
+.tabbar{display:none}
+@media(max-width:760px){
+  .wrap{padding-inline:18px}
+  .nav{display:none}
+  .topbar .wrap{gap:14px;height:60px}
+  :root{--top:calc(60px + env(safe-area-inset-top,0px))}
+  .tsearch{width:auto;flex:1}
+  .field input{font-size:16px}
+  body.is-home .topbar{opacity:0;pointer-events:none}
+  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;justify-content:space-around;
+    padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.94);
+    -webkit-backdrop-filter:saturate(1.5) blur(14px);backdrop-filter:saturate(1.5) blur(14px);border-top:1px solid var(--line);
+    transition:background .45s var(--ease),border-color .45s;view-transition-name:tabbar}
+  .tab{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:58px;padding:6px 4px;border-radius:12px;font-size:11px;font-weight:500;color:var(--ink-3);transition:color .25s}
+  .tab svg{width:23px;height:23px;transition:transform .35s var(--ease)}
+  .tab[aria-current="page"]{color:var(--green);font-weight:600}
+  .tab[aria-current="page"] svg{transform:translateY(-2px)}
+  body.is-home .tabbar{background:rgba(1,35,29,.88);border-color:rgba(255,255,255,.08)}
+  body.is-home .tab{color:rgba(255,255,255,.6)}
+  body.is-home .tab[aria-current="page"]{color:#fff}
+  .page-pad,.msheet{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
+  .foot{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+  #home{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
+  .entries{grid-template-columns:1fr}
+  .mh-grid{grid-template-columns:1fr;justify-items:start}
+  .ring{width:150px;height:150px;justify-self:center}
+  .ring svg{width:150px;height:150px}
+  .ring-num{font-size:46px}
+  .asp{grid-template-columns:118px 1fr 40px;gap:10px}
+  .asp-l{font-size:13.5px;gap:7px}
+  .specs{grid-template-columns:repeat(2,1fr)}
+  .cgrid,.pgrid{grid-template-columns:1fr}
+  .pcard.first{grid-template-columns:1fr}
+  .pcard.first .rank{grid-row:auto;font-size:54px}
+  .ngrid{grid-template-columns:1fr}
+  .lead{padding-right:0;border-right:0;padding-bottom:26px;margin-bottom:26px;border-bottom:1px solid rgba(14,36,31,.16)}
+  .side{padding-left:0}
+  .mh-top span:first-child{display:none}
+  .mh-top{justify-content:center}
+  .lead .dek{font-size:17.5px}
+  .toolbar{align-items:flex-start}
+}
+@media(max-width:380px){ .mgrid{grid-template-columns:1fr} .tab{min-width:52px} }
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .road .draw{stroke-dashoffset:0}
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+}
+
+/* ---------------- ACENTOS VERDE METÁLICO EN PÁGINAS CLARAS ---------------- */
+:root{
+  --metal:linear-gradient(135deg,#0C3D34 0%,#1D6E5B 17%,#0F4A3F 33%,#062E28 54%,#155848 72%,#2A7D68 84%,#0B3B32 100%);
+  --metal-line:linear-gradient(90deg,#0A4A3E 0%,#1D6E5B 35%,#8FD3BA 50%,#1D6E5B 65%,#0A4A3E 100%);
+  --metal-sheen:inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(0,0,0,.25),0 6px 18px -8px rgba(6,46,40,.55);
+  --accent:#1D6E5B;
+}
+/* fondo perla con un velo verde muy suave arriba */
+.page-pad{background:radial-gradient(900px 380px at 100% 0,rgba(29,110,91,.09),transparent 70%),radial-gradient(700px 300px at 0 0,rgba(143,211,186,.10),transparent 70%)}
+/* línea metálica bajo la barra superior (fuera de la portada) */
+.topbar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--metal-line);opacity:.85;transition:opacity .45s var(--ease)}
+body.is-home .topbar::after{opacity:0}
+/* cabecera de cada página: rayita antes del rótulo y línea verde debajo */
+.page-head{position:relative;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.page-head::after{content:"";position:absolute;left:0;bottom:-2px;width:120px;height:3px;border-radius:3px;background:var(--metal-line)}
+.page-head .eyebrow{display:flex;align-items:center;gap:10px}
+.page-head .eyebrow::before{content:"";width:26px;height:3px;border-radius:3px;background:var(--metal)}
+.eyebrow{color:var(--accent)}
+/* títulos de bloque con marca verde */
+.block-title{display:flex;align-items:center;gap:10px}
+.block-title::before{content:"";flex:none;width:5px;height:.95em;border-radius:3px;background:var(--metal)}
+/* tarjetas: filo verde metálico arriba */
+.mcard,.card,.spec{box-shadow:inset 0 3px 0 var(--accent),var(--shadow)}
+@media(hover:hover) and (pointer:fine){ .mcard:hover,.card:hover{box-shadow:inset 0 3px 0 var(--accent),var(--shadow-hover)} }
+.pcard.first{box-shadow:var(--metal-sheen),var(--shadow)}
+/* líneas de noticias en verde */
+.lead{border-right-color:rgba(29,110,91,.28)}
+.story,.ag,.ag div{border-color:rgba(29,110,91,.22)}
+.figs,.figs div{border-color:rgba(29,110,91,.25)}
+.agenda{border-top:3px solid transparent;border-image:var(--metal-line) 1}
+/* pie con línea metálica */
+.foot{position:relative;border-top:0}
+.foot::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--metal-line)}
+</style>
+</head>
+<body class="is-home">
+
+<!-- ================= BARRA SUPERIOR ================= -->
+<header class="topbar">
+  <div class="wrap">
+    <button class="brand" data-go="" aria-label="TREMOTARD, ir a la portada">
+      <img class="lg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEyMCAxMjAgMTMwNyAzMDAiPjxwYXRoIGQ9Ik0zMDAuNywyNTkuOCBMMzAxLjcsMjU5LjcgTDMwMi43LDI1OS42IEwzMDMuNiwyNTkuMyBMMzA0LjYsMjU5LjAgTDMwNS41LDI1OC42IEwzMDYuNCwyNTguMSBMMzA3LjIsMjU3LjQgTDMwNy45LDI1Ni44IEwzMDguNiwyNTYuMCBMMzA5LjIsMjU1LjIgTDMwOS43LDI1NC40IEwzMTAuMSwyNTMuNSBMMzEwLjUsMjUyLjUgTDMxMC43LDI1MS41IEwzMTAuOSwyNTAuNiBMMzEwLjksMjQ5LjYgTDMxMC45LDEzMC4yIEwzMTAuOSwxMjkuMiBMMzEwLjcsMTI4LjIgTDMxMC41LDEyNy4yIEwzMTAuMSwxMjYuMyBMMzA5LjcsMTI1LjQgTDMwOS4xLDEyNC41IEwzMDguNSwxMjMuNyBMMzA3LjksMTIyLjkgTDMwNy4xLDEyMi4zIEwzMDYuMywxMjEuNyBMMzA1LjQsMTIxLjIgTDMwNC41LDEyMC43IEwzMDMuNSwxMjAuNCBMMzAyLjUsMTIwLjIgTDMwMS41LDEyMC4wIEwzMDAuNSwxMjAuMCBMMjk5LjUsMTIwLjEgTDI5OC41LDEyMC4yIEwyOTcuNSwxMjAuNSBMMjk2LjYsMTIwLjkgTDI5NS43LDEyMS4zIEwyOTQuOCwxMjEuOCBMMTI0LjQsMjQxLjIgTDEyMy42LDI0MS44IEwxMjIuOCwyNDIuNSBMMTIyLjIsMjQzLjIgTDEyMS42LDI0NC4wIEwxMjEuMSwyNDQuOSBMMTIwLjcsMjQ1LjggTDEyMC40LDI0Ni43IEwxMjAuMiwyNDcuNyBMMTIwLjAsMjQ4LjcgTDEyMC4wLDI0OS43IEwxMjAuMSwyNTAuNyBMMTIwLjIsMjUxLjcgTDEyMC41LDI1Mi42IEwxMjAuOCwyNTMuNiBMMTIxLjIsMjU0LjQgTDEyMS44LDI1NS4zIEwxMjIuNCwyNTYuMSBMMTIzLjAsMjU2LjggTDEyMy44LDI1Ny41IEwxMjQuNiwyNTguMSBMMTI1LjQsMjU4LjYgTDEyNi4zLDI1OS4wIEwxMjcuMywyNTkuMyBMMTI4LjIsMjU5LjYgTDEyOS4yLDI1OS43IEwxMzAuMiwyNTkuOCBaIE0yOTAuNSw0MDkuOCBMMjkwLjUsNDEwLjggTDI5MC43LDQxMS44IEwyOTAuOSw0MTIuOCBMMjkxLjIsNDEzLjcgTDI5MS43LDQxNC42IEwyOTIuMiw0MTUuNSBMMjkyLjgsNDE2LjMgTDI5My41LDQxNy4xIEwyOTQuMyw0MTcuNyBMMjk1LjEsNDE4LjMgTDI5Ni4wLDQxOC45IEwyOTYuOSw0MTkuMyBMMjk3LjgsNDE5LjYgTDI5OC44LDQxOS44IEwyOTkuOCw0MjAuMCBMMzAwLjgsNDIwLjAgTDMwMS45LDQxOS45IEwzMDIuOSw0MTkuOCBMMzAzLjgsNDE5LjUgTDMwNC44LDQxOS4xIEwzMDUuNyw0MTguNyBMMzA2LjYsNDE4LjEgTDQ3Ny4wLDI5OC44IEw0NzcuOCwyOTguMiBMNDc4LjUsMjk3LjUgTDQ3OS4yLDI5Ni44IEw0NzkuNywyOTYuMCBMNDgwLjIsMjk1LjEgTDQ4MC42LDI5NC4yIEw0ODEuMCwyOTMuMyBMNDgxLjIsMjkyLjMgTDQ4MS4zLDI5MS4zIEw0ODEuNCwyOTAuMyBMNDgxLjMsMjg5LjMgTDQ4MS4xLDI4OC4zIEw0ODAuOSwyODcuNCBMNDgwLjYsMjg2LjQgTDQ4MC4xLDI4NS42IEw0NzkuNiwyODQuNyBMNDc5LjAsMjgzLjkgTDQ3OC4zLDI4My4yIEw0NzcuNiwyODIuNSBMNDc2LjgsMjgxLjkgTDQ3NS45LDI4MS40IEw0NzUuMCwyODEuMCBMNDc0LjEsMjgwLjcgTDQ3My4xLDI4MC40IEw0NzIuMSwyODAuMyBMNDcxLjEsMjgwLjIgTDMwMC43LDI4MC4yIEwyOTkuNywyODAuMyBMMjk4LjcsMjgwLjQgTDI5Ny43LDI4MC43IEwyOTYuOCwyODEuMCBMMjk1LjksMjgxLjQgTDI5NS4wLDI4MS45IEwyOTQuMiwyODIuNiBMMjkzLjQsMjgzLjIgTDI5Mi44LDI4NC4wIEwyOTIuMiwyODQuOCBMMjkxLjcsMjg1LjYgTDI5MS4yLDI4Ni41IEwyOTAuOSwyODcuNSBMMjkwLjYsMjg4LjUgTDI5MC41LDI4OS40IEwyOTAuNSwyOTAuNCBaIiBmaWxsPSIjMDAzRDMzIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNTg3LjMgMzE1LjAgNjAyLjcgMjQzLjFINTc3LjRMNTgxLjMgMjI1LjBINjU0LjhMNjUwLjkgMjQzLjFINjI1LjVMNjEwLjIgMzE1LjBaTTY1My42IDMxNS4wIDY3Mi45IDIyNS4wSDcxNi4wUTcyNi4wIDIyNS4wIDczMS4zIDIyNy4xUTczNi43IDIyOS4yIDczOC45IDIzMy4xUTc0MS4xIDIzNy4wIDc0MS4xIDI0Mi44UTc0MS4xIDI0NC41IDc0MC45IDI0Ni41UTc0MC44IDI0OC41IDc0MC40IDI1MC44UTc0MC4wIDI1My4wIDczOS40IDI1NS4zUTczOC40IDI2MC4xIDczNy4wIDI2NC4wUTczNS42IDI2Ny45IDczMy44IDI3MC45UTczMi4wIDI3My45IDcyOS4xIDI3Ni4yUTcyNi4yIDI3OC41IDcyMS45IDI3OS45TDcyOC4yIDMxNS4wSDcwNS4wTDcwMC42IDI4Mi43SDY4My41TDY3Ni41IDMxNS4wWk02ODYuOSAyNjYuNUg3MDEuMVE3MDUuNiAyNjYuNSA3MDguMiAyNjUuOVE3MTAuOSAyNjUuMyA3MTIuNSAyNjQuMFE3MTQuMSAyNjIuNyA3MTUuMCAyNjAuM1E3MTUuOSAyNTcuOCA3MTYuNyAyNTQuMlE3MTcuMSAyNTIuMSA3MTcuMyAyNTAuNFE3MTcuNiAyNDguNyA3MTcuNiAyNDcuNFE3MTcuNiAyNDUuNCA3MTYuNyAyNDQuMlE3MTUuOCAyNDIuOSA3MTMuMyAyNDIuM1E3MTAuOSAyNDEuNyA3MDYuNiAyNDEuN0g2OTIuMVpNNzQ5LjAgMzE1LjAgNzY4LjIgMjI1LjBIODMyLjZMODI4LjkgMjQyLjFINzg3LjNMNzgzLjMgMjYxLjJIODE4LjVMODE0LjkgMjc4LjBINzc5LjdMNzc1LjQgMjk3LjlIODE3LjBMODEzLjQgMzE1LjBaTTgzNS41IDMxNS4wIDg1NC43IDIyNS4wSDg4NS40TDg5My4zIDI3OC4xSDg5NC4zTDkyNC43IDIyNS4wSDk1NS44TDkzNi42IDMxNS4wSDkxNC43TDkyNy4yIDI1Ni43SDkyNi4xTDg5My4zIDMxNS4wSDg3OC4xTDg3MC4zIDI1Ni43SDg2OS4yTDg1Ni44IDMxNS4wWk0xMDAxLjEgMzE2LjBROTg3LjMgMzE2LjAgOTc5LjUgMzE0LjJROTcxLjYgMzEyLjQgOTY4LjQgMzA3LjlROTY1LjEgMzAzLjUgOTY1LjEgMjk1LjZROTY1LjEgMjkwLjggOTY2LjMgMjg0LjNROTY3LjUgMjc3LjcgOTY5LjIgMjY5LjJROTcxLjUgMjU4LjEgOTczLjUgMjUwLjJROTc1LjQgMjQyLjMgOTc4LjMgMjM3LjJROTgxLjIgMjMyLjEgOTg1LjggMjI5LjFROTkwLjUgMjI2LjIgOTk3LjkgMjI1LjFRMTAwNS4zIDIyNC4wIDEwMTYuMiAyMjQuMFExMDMwLjAgMjI0LjAgMTAzNy43IDIyNS44UTEwNDUuNCAyMjcuNiAxMDQ4LjcgMjMyLjFRMTA1Mi4wIDIzNi41IDEwNTIuMCAyNDQuNVExMDUyLjAgMjQ5LjUgMTA1MC45IDI1NS45UTEwNDkuOSAyNjIuMyAxMDQ4LjAgMjcwLjhRMTA0NS41IDI4Mi4wIDEwNDMuMyAyODkuOVExMDQxLjEgMjk3LjkgMTAzOC4zIDMwMy4wUTEwMzUuNSAzMDguMSAxMDMxLjAgMzEwLjlRMTAyNi40IDMxMy44IDEwMTkuMyAzMTQuOVExMDEyLjEgMzE2LjAgMTAwMS4xIDMxNi4wWk0xMDAyLjQgMjk4LjlRMTAwNy4xIDI5OC45IDEwMTAuMiAyOTguNlExMDEzLjQgMjk4LjMgMTAxNS41IDI5Ni45UTEwMTcuNiAyOTUuNSAxMDE5LjAgMjkyLjRRMTAyMC40IDI4OS40IDEwMjEuOSAyODMuOVExMDIzLjMgMjc4LjUgMTAyNS4xIDI3MC4wUTEwMjYuOCAyNjIuMyAxMDI3LjcgMjU3LjBRMTAyOC41IDI1MS44IDEwMjguNSAyNDguN1ExMDI4LjUgMjQ1LjAgMTAyNy4yIDI0My40UTEwMjUuOCAyNDEuOSAxMDIyLjcgMjQxLjVRMTAxOS42IDI0MS4xIDEwMTQuNyAyNDEuMVExMDA5LjggMjQxLjEgMTAwNi43IDI0MS40UTEwMDMuNiAyNDEuNyAxMDAxLjUgMjQzLjFROTk5LjQgMjQ0LjUgOTk3LjkgMjQ3LjZROTk2LjUgMjUwLjYgOTk1LjEgMjU2LjFROTkzLjcgMjYxLjUgOTkyLjAgMjcwLjBROTkwLjkgMjc1LjIgOTkwLjAgMjc5LjRROTg5LjIgMjgzLjUgOTg4LjggMjg2LjRROTg4LjQgMjg5LjQgOTg4LjQgMjkxLjVROTg4LjQgMjk1LjAgOTg5LjggMjk2LjZROTkxLjEgMjk4LjEgOTk0LjIgMjk4LjVROTk3LjMgMjk4LjkgMTAwMi40IDI5OC45Wk0xMDgwLjIgMzE1LjAgMTA5NS42IDI0My4xSDEwNzAuM0wxMDc0LjIgMjI1LjBIMTE0Ny43TDExNDMuOCAyNDMuMUgxMTE4LjRMMTEwMy4xIDMxNS4wWk0xMTM4LjMgMzE1LjAgMTE4Ny4wIDIyNS4wSDEyMTguMEwxMjI4LjMgMzE1LjBIMTIwNi4xTDEyMDQuMCAyOTcuMkgxMTcwLjlMMTE2MS4yIDMxNS4wWk0xMTc4LjggMjgwLjVIMTIwMi44TDExOTkuMCAyNDQuNkgxMTk4LjFaTTEyNDUuNCAzMTUuMCAxMjY0LjcgMjI1LjBIMTMwNy44UTEzMTcuOCAyMjUuMCAxMzIzLjEgMjI3LjFRMTMyOC41IDIyOS4yIDEzMzAuNyAyMzMuMVExMzMyLjkgMjM3LjAgMTMzMi45IDI0Mi44UTEzMzIuOSAyNDQuNSAxMzMyLjggMjQ2LjVRMTMzMi42IDI0OC41IDEzMzIuMiAyNTAuOFExMzMxLjggMjUzLjAgMTMzMS4yIDI1NS4zUTEzMzAuMiAyNjAuMSAxMzI4LjggMjY0LjBRMTMyNy41IDI2Ny45IDEzMjUuNiAyNzAuOVExMzIzLjggMjczLjkgMTMyMC45IDI3Ni4yUTEzMTguMCAyNzguNSAxMzEzLjcgMjc5LjlMMTMyMC4wIDMxNS4wSDEyOTYuOEwxMjkyLjQgMjgyLjdIMTI3NS4zTDEyNjguMyAzMTUuMFpNMTI3OC43IDI2Ni41SDEyOTIuOVExMjk3LjQgMjY2LjUgMTMwMC4wIDI2NS45UTEzMDIuNyAyNjUuMyAxMzA0LjMgMjY0LjBRMTMwNS45IDI2Mi43IDEzMDYuOCAyNjAuM1ExMzA3LjcgMjU3LjggMTMwOC41IDI1NC4yUTEzMDguOSAyNTIuMSAxMzA5LjEgMjUwLjRRMTMwOS40IDI0OC43IDEzMDkuNCAyNDcuNFExMzA5LjQgMjQ1LjQgMTMwOC41IDI0NC4yUTEzMDcuNiAyNDIuOSAxMzA1LjEgMjQyLjNRMTMwMi43IDI0MS43IDEyOTguNCAyNDEuN0gxMjgzLjlaTTEzNDAuOCAzMTUuMCAxMzYwLjAgMjI1LjBIMTM5MC45UTE0MDQuOSAyMjUuMCAxNDEyLjkgMjI2LjhRMTQyMC45IDIyOC41IDE0MjQuMSAyMzIuOFExNDI3LjQgMjM3LjIgMTQyNy40IDI0NS4xUTE0MjcuNCAyNDkuOSAxNDI2LjQgMjU2LjJRMTQyNS40IDI2Mi41IDE0MjMuNyAyNzAuOFExNDIxLjQgMjgxLjggMTQxOS4zIDI4OS42UTE0MTcuMyAyOTcuMyAxNDE0LjQgMzAyLjNRMTQxMS40IDMwNy4zIDE0MDYuOCAzMTAuMVExNDAyLjEgMzEyLjkgMTM5NC44IDMxNC4wUTEzODcuNSAzMTUuMCAxMzc2LjIgMzE1LjBaTTEzNjcuNCAyOTcuOUgxMzc1LjlRMTM4MS41IDI5Ny45IDEzODUuMSAyOTcuNVExMzg4LjcgMjk3LjIgMTM5MS4wIDI5NS44UTEzOTMuMyAyOTQuNSAxMzk0LjggMjkxLjVRMTM5Ni40IDI4OC42IDEzOTcuOCAyODMuNFExMzk5LjEgMjc4LjIgMTQwMC44IDI3MC4wUTE0MDIuNCAyNjIuOSAxNDAzLjMgMjU4LjFRMTQwNC4xIDI1My4zIDE0MDQuMSAyNTAuMVExNDA0LjEgMjQ3LjIgMTQwMy4zIDI0NS42UTE0MDIuNCAyNDQuMCAxNDAwLjQgMjQzLjJRMTM5OC41IDI0Mi41IDEzOTUuMyAyNDIuM1ExMzkyLjIgMjQyLjEgMTM4Ny42IDI0Mi4xSDEzNzkuM1oiIGZpbGw9IiMwMDNEMzMiLz48L3N2Zz4=" alt="TREMOTARD" />
+      <img class="lw" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEyMCAxMjAgMTMwNyAzMDAiPjxwYXRoIGQ9Ik0zMDAuNywyNTkuOCBMMzAxLjcsMjU5LjcgTDMwMi43LDI1OS42IEwzMDMuNiwyNTkuMyBMMzA0LjYsMjU5LjAgTDMwNS41LDI1OC42IEwzMDYuNCwyNTguMSBMMzA3LjIsMjU3LjQgTDMwNy45LDI1Ni44IEwzMDguNiwyNTYuMCBMMzA5LjIsMjU1LjIgTDMwOS43LDI1NC40IEwzMTAuMSwyNTMuNSBMMzEwLjUsMjUyLjUgTDMxMC43LDI1MS41IEwzMTAuOSwyNTAuNiBMMzEwLjksMjQ5LjYgTDMxMC45LDEzMC4yIEwzMTAuOSwxMjkuMiBMMzEwLjcsMTI4LjIgTDMxMC41LDEyNy4yIEwzMTAuMSwxMjYuMyBMMzA5LjcsMTI1LjQgTDMwOS4xLDEyNC41IEwzMDguNSwxMjMuNyBMMzA3LjksMTIyLjkgTDMwNy4xLDEyMi4zIEwzMDYuMywxMjEuNyBMMzA1LjQsMTIxLjIgTDMwNC41LDEyMC43IEwzMDMuNSwxMjAuNCBMMzAyLjUsMTIwLjIgTDMwMS41LDEyMC4wIEwzMDAuNSwxMjAuMCBMMjk5LjUsMTIwLjEgTDI5OC41LDEyMC4yIEwyOTcuNSwxMjAuNSBMMjk2LjYsMTIwLjkgTDI5NS43LDEyMS4zIEwyOTQuOCwxMjEuOCBMMTI0LjQsMjQxLjIgTDEyMy42LDI0MS44IEwxMjIuOCwyNDIuNSBMMTIyLjIsMjQzLjIgTDEyMS42LDI0NC4wIEwxMjEuMSwyNDQuOSBMMTIwLjcsMjQ1LjggTDEyMC40LDI0Ni43IEwxMjAuMiwyNDcuNyBMMTIwLjAsMjQ4LjcgTDEyMC4wLDI0OS43IEwxMjAuMSwyNTAuNyBMMTIwLjIsMjUxLjcgTDEyMC41LDI1Mi42IEwxMjAuOCwyNTMuNiBMMTIxLjIsMjU0LjQgTDEyMS44LDI1NS4zIEwxMjIuNCwyNTYuMSBMMTIzLjAsMjU2LjggTDEyMy44LDI1Ny41IEwxMjQuNiwyNTguMSBMMTI1LjQsMjU4LjYgTDEyNi4zLDI1OS4wIEwxMjcuMywyNTkuMyBMMTI4LjIsMjU5LjYgTDEyOS4yLDI1OS43IEwxMzAuMiwyNTkuOCBaIE0yOTAuNSw0MDkuOCBMMjkwLjUsNDEwLjggTDI5MC43LDQxMS44IEwyOTAuOSw0MTIuOCBMMjkxLjIsNDEzLjcgTDI5MS43LDQxNC42IEwyOTIuMiw0MTUuNSBMMjkyLjgsNDE2LjMgTDI5My41LDQxNy4xIEwyOTQuMyw0MTcuNyBMMjk1LjEsNDE4LjMgTDI5Ni4wLDQxOC45IEwyOTYuOSw0MTkuMyBMMjk3LjgsNDE5LjYgTDI5OC44LDQxOS44IEwyOTkuOCw0MjAuMCBMMzAwLjgsNDIwLjAgTDMwMS45LDQxOS45IEwzMDIuOSw0MTkuOCBMMzAzLjgsNDE5LjUgTDMwNC44LDQxOS4xIEwzMDUuNyw0MTguNyBMMzA2LjYsNDE4LjEgTDQ3Ny4wLDI5OC44IEw0NzcuOCwyOTguMiBMNDc4LjUsMjk3LjUgTDQ3OS4yLDI5Ni44IEw0NzkuNywyOTYuMCBMNDgwLjIsMjk1LjEgTDQ4MC42LDI5NC4yIEw0ODEuMCwyOTMuMyBMNDgxLjIsMjkyLjMgTDQ4MS4zLDI5MS4zIEw0ODEuNCwyOTAuMyBMNDgxLjMsMjg5LjMgTDQ4MS4xLDI4OC4zIEw0ODAuOSwyODcuNCBMNDgwLjYsMjg2LjQgTDQ4MC4xLDI4NS42IEw0NzkuNiwyODQuNyBMNDc5LjAsMjgzLjkgTDQ3OC4zLDI4My4yIEw0NzcuNiwyODIuNSBMNDc2LjgsMjgxLjkgTDQ3NS45LDI4MS40IEw0NzUuMCwyODEuMCBMNDc0LjEsMjgwLjcgTDQ3My4xLDI4MC40IEw0NzIuMSwyODAuMyBMNDcxLjEsMjgwLjIgTDMwMC43LDI4MC4yIEwyOTkuNywyODAuMyBMMjk4LjcsMjgwLjQgTDI5Ny43LDI4MC43IEwyOTYuOCwyODEuMCBMMjk1LjksMjgxLjQgTDI5NS4wLDI4MS45IEwyOTQuMiwyODIuNiBMMjkzLjQsMjgzLjIgTDI5Mi44LDI4NC4wIEwyOTIuMiwyODQuOCBMMjkxLjcsMjg1LjYgTDI5MS4yLDI4Ni41IEwyOTAuOSwyODcuNSBMMjkwLjYsMjg4LjUgTDI5MC41LDI4OS40IEwyOTAuNSwyOTAuNCBaIiBmaWxsPSIjRkZGRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNTg3LjMgMzE1LjAgNjAyLjcgMjQzLjFINTc3LjRMNTgxLjMgMjI1LjBINjU0LjhMNjUwLjkgMjQzLjFINjI1LjVMNjEwLjIgMzE1LjBaTTY1My42IDMxNS4wIDY3Mi45IDIyNS4wSDcxNi4wUTcyNi4wIDIyNS4wIDczMS4zIDIyNy4xUTczNi43IDIyOS4yIDczOC45IDIzMy4xUTc0MS4xIDIzNy4wIDc0MS4xIDI0Mi44UTc0MS4xIDI0NC41IDc0MC45IDI0Ni41UTc0MC44IDI0OC41IDc0MC40IDI1MC44UTc0MC4wIDI1My4wIDczOS40IDI1NS4zUTczOC40IDI2MC4xIDczNy4wIDI2NC4wUTczNS42IDI2Ny45IDczMy44IDI3MC45UTczMi4wIDI3My45IDcyOS4xIDI3Ni4yUTcyNi4yIDI3OC41IDcyMS45IDI3OS45TDcyOC4yIDMxNS4wSDcwNS4wTDcwMC42IDI4Mi43SDY4My41TDY3Ni41IDMxNS4wWk02ODYuOSAyNjYuNUg3MDEuMVE3MDUuNiAyNjYuNSA3MDguMiAyNjUuOVE3MTAuOSAyNjUuMyA3MTIuNSAyNjQuMFE3MTQuMSAyNjIuNyA3MTUuMCAyNjAuM1E3MTUuOSAyNTcuOCA3MTYuNyAyNTQuMlE3MTcuMSAyNTIuMSA3MTcuMyAyNTAuNFE3MTcuNiAyNDguNyA3MTcuNiAyNDcuNFE3MTcuNiAyNDUuNCA3MTYuNyAyNDQuMlE3MTUuOCAyNDIuOSA3MTMuMyAyNDIuM1E3MTAuOSAyNDEuNyA3MDYuNiAyNDEuN0g2OTIuMVpNNzQ5LjAgMzE1LjAgNzY4LjIgMjI1LjBIODMyLjZMODI4LjkgMjQyLjFINzg3LjNMNzgzLjMgMjYxLjJIODE4LjVMODE0LjkgMjc4LjBINzc5LjdMNzc1LjQgMjk3LjlIODE3LjBMODEzLjQgMzE1LjBaTTgzNS41IDMxNS4wIDg1NC43IDIyNS4wSDg4NS40TDg5My4zIDI3OC4xSDg5NC4zTDkyNC43IDIyNS4wSDk1NS44TDkzNi42IDMxNS4wSDkxNC43TDkyNy4yIDI1Ni43SDkyNi4xTDg5My4zIDMxNS4wSDg3OC4xTDg3MC4zIDI1Ni43SDg2OS4yTDg1Ni44IDMxNS4wWk0xMDAxLjEgMzE2LjBROTg3LjMgMzE2LjAgOTc5LjUgMzE0LjJROTcxLjYgMzEyLjQgOTY4LjQgMzA3LjlROTY1LjEgMzAzLjUgOTY1LjEgMjk1LjZROTY1LjEgMjkwLjggOTY2LjMgMjg0LjNROTY3LjUgMjc3LjcgOTY5LjIgMjY5LjJROTcxLjUgMjU4LjEgOTczLjUgMjUwLjJROTc1LjQgMjQyLjMgOTc4LjMgMjM3LjJROTgxLjIgMjMyLjEgOTg1LjggMjI5LjFROTkwLjUgMjI2LjIgOTk3LjkgMjI1LjFRMTAwNS4zIDIyNC4wIDEwMTYuMiAyMjQuMFExMDMwLjAgMjI0LjAgMTAzNy43IDIyNS44UTEwNDUuNCAyMjcuNiAxMDQ4LjcgMjMyLjFRMTA1Mi4wIDIzNi41IDEwNTIuMCAyNDQuNVExMDUyLjAgMjQ5LjUgMTA1MC45IDI1NS45UTEwNDkuOSAyNjIuMyAxMDQ4LjAgMjcwLjhRMTA0NS41IDI4Mi4wIDEwNDMuMyAyODkuOVExMDQxLjEgMjk3LjkgMTAzOC4zIDMwMy4wUTEwMzUuNSAzMDguMSAxMDMxLjAgMzEwLjlRMTAyNi40IDMxMy44IDEwMTkuMyAzMTQuOVExMDEyLjEgMzE2LjAgMTAwMS4xIDMxNi4wWk0xMDAyLjQgMjk4LjlRMTAwNy4xIDI5OC45IDEwMTAuMiAyOTguNlExMDEzLjQgMjk4LjMgMTAxNS41IDI5Ni45UTEwMTcuNiAyOTUuNSAxMDE5LjAgMjkyLjRRMTAyMC40IDI4OS40IDEwMjEuOSAyODMuOVExMDIzLjMgMjc4LjUgMTAyNS4xIDI3MC4wUTEwMjYuOCAyNjIuMyAxMDI3LjcgMjU3LjBRMTAyOC41IDI1MS44IDEwMjguNSAyNDguN1ExMDI4LjUgMjQ1LjAgMTAyNy4yIDI0My40UTEwMjUuOCAyNDEuOSAxMDIyLjcgMjQxLjVRMTAxOS42IDI0MS4xIDEwMTQuNyAyNDEuMVExMDA5LjggMjQxLjEgMTAwNi43IDI0MS40UTEwMDMuNiAyNDEuNyAxMDAxLjUgMjQzLjFROTk5LjQgMjQ0LjUgOTk3LjkgMjQ3LjZROTk2LjUgMjUwLjYgOTk1LjEgMjU2LjFROTkzLjcgMjYxLjUgOTkyLjAgMjcwLjBROTkwLjkgMjc1LjIgOTkwLjAgMjc5LjRROTg5LjIgMjgzLjUgOTg4LjggMjg2LjRROTg4LjQgMjg5LjQgOTg4LjQgMjkxLjVROTg4LjQgMjk1LjAgOTg5LjggMjk2LjZROTkxLjEgMjk4LjEgOTk0LjIgMjk4LjVROTk3LjMgMjk4LjkgMTAwMi40IDI5OC45Wk0xMDgwLjIgMzE1LjAgMTA5NS42IDI0My4xSDEwNzAuM0wxMDc0LjIgMjI1LjBIMTE0Ny43TDExNDMuOCAyNDMuMUgxMTE4LjRMMTEwMy4xIDMxNS4wWk0xMTM4LjMgMzE1LjAgMTE4Ny4wIDIyNS4wSDEyMTguMEwxMjI4LjMgMzE1LjBIMTIwNi4xTDEyMDQuMCAyOTcuMkgxMTcwLjlMMTE2MS4yIDMxNS4wWk0xMTc4LjggMjgwLjVIMTIwMi44TDExOTkuMCAyNDQuNkgxMTk4LjFaTTEyNDUuNCAzMTUuMCAxMjY0LjcgMjI1LjBIMTMwNy44UTEzMTcuOCAyMjUuMCAxMzIzLjEgMjI3LjFRMTMyOC41IDIyOS4yIDEzMzAuNyAyMzMuMVExMzMyLjkgMjM3LjAgMTMzMi45IDI0Mi44UTEzMzIuOSAyNDQuNSAxMzMyLjggMjQ2LjVRMTMzMi42IDI0OC41IDEzMzIuMiAyNTAuOFExMzMxLjggMjUzLjAgMTMzMS4yIDI1NS4zUTEzMzAuMiAyNjAuMSAxMzI4LjggMjY0LjBRMTMyNy41IDI2Ny45IDEzMjUuNiAyNzAuOVExMzIzLjggMjczLjkgMTMyMC45IDI3Ni4yUTEzMTguMCAyNzguNSAxMzEzLjcgMjc5LjlMMTMyMC4wIDMxNS4wSDEyOTYuOEwxMjkyLjQgMjgyLjdIMTI3NS4zTDEyNjguMyAzMTUuMFpNMTI3OC43IDI2Ni41SDEyOTIuOVExMjk3LjQgMjY2LjUgMTMwMC4wIDI2NS45UTEzMDIuNyAyNjUuMyAxMzA0LjMgMjY0LjBRMTMwNS45IDI2Mi43IDEzMDYuOCAyNjAuM1ExMzA3LjcgMjU3LjggMTMwOC41IDI1NC4yUTEzMDguOSAyNTIuMSAxMzA5LjEgMjUwLjRRMTMwOS40IDI0OC43IDEzMDkuNCAyNDcuNFExMzA5LjQgMjQ1LjQgMTMwOC41IDI0NC4yUTEzMDcuNiAyNDIuOSAxMzA1LjEgMjQyLjNRMTMwMi43IDI0MS43IDEyOTguNCAyNDEuN0gxMjgzLjlaTTEzNDAuOCAzMTUuMCAxMzYwLjAgMjI1LjBIMTM5MC45UTE0MDQuOSAyMjUuMCAxNDEyLjkgMjI2LjhRMTQyMC45IDIyOC41IDE0MjQuMSAyMzIuOFExNDI3LjQgMjM3LjIgMTQyNy40IDI0NS4xUTE0MjcuNCAyNDkuOSAxNDI2LjQgMjU2LjJRMTQyNS40IDI2Mi41IDE0MjMuNyAyNzAuOFExNDIxLjQgMjgxLjggMTQxOS4zIDI4OS42UTE0MTcuMyAyOTcuMyAxNDE0LjQgMzAyLjNRMTQxMS40IDMwNy4zIDE0MDYuOCAzMTAuMVExNDAyLjEgMzEyLjkgMTM5NC44IDMxNC4wUTEzODcuNSAzMTUuMCAxMzc2LjIgMzE1LjBaTTEzNjcuNCAyOTcuOUgxMzc1LjlRMTM4MS41IDI5Ny45IDEzODUuMSAyOTcuNVExMzg4LjcgMjk3LjIgMTM5MS4wIDI5NS44UTEzOTMuMyAyOTQuNSAxMzk0LjggMjkxLjVRMTM5Ni40IDI4OC42IDEzOTcuOCAyODMuNFExMzk5LjEgMjc4LjIgMTQwMC44IDI3MC4wUTE0MDIuNCAyNjIuOSAxNDAzLjMgMjU4LjFRMTQwNC4xIDI1My4zIDE0MDQuMSAyNTAuMVExNDA0LjEgMjQ3LjIgMTQwMy4zIDI0NS42UTE0MDIuNCAyNDQuMCAxNDAwLjQgMjQzLjJRMTM5OC41IDI0Mi41IDEzOTUuMyAyNDIuM1ExMzkyLjIgMjQyLjEgMTM4Ny42IDI0Mi4xSDEzNzkuM1oiIGZpbGw9IiNGRkZGRkYiLz48L3N2Zz4=" alt="TREMOTARD" />
+    </button>
+    <nav class="nav" aria-label="Secciones">
+      <button data-go="explorar" data-sec="explorar">Explorar</button>
+      <button data-go="rutas" data-sec="rutas">Rutas</button>
+      <button data-go="paises" data-sec="paises">Países</button>
+      <button data-go="noticias" data-sec="noticias">Noticias</button>
+      <button data-go="tienda" data-sec="tienda">Tienda</button>
+      <span class="ind" aria-hidden="true"></span>
+    </nav>
+    <div class="tsearch" role="search">
+      <label class="field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr">Buscar una moto</span>
+        <input id="q2" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar una moto…" aria-controls="s2" />
+      </label>
+      <div class="suggest" id="s2" role="listbox" hidden></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= PORTADA ================= -->
+<section id="home" class="page on" aria-label="Portada">
+  <div class="hero">
+    <h1 class="sr">TREMOTARD</h1>
+    <img class="hero-logo reveal" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEyMCAxMjAgMTMwNyAzMDAiPjxwYXRoIGQ9Ik0zMDAuNywyNTkuOCBMMzAxLjcsMjU5LjcgTDMwMi43LDI1OS42IEwzMDMuNiwyNTkuMyBMMzA0LjYsMjU5LjAgTDMwNS41LDI1OC42IEwzMDYuNCwyNTguMSBMMzA3LjIsMjU3LjQgTDMwNy45LDI1Ni44IEwzMDguNiwyNTYuMCBMMzA5LjIsMjU1LjIgTDMwOS43LDI1NC40IEwzMTAuMSwyNTMuNSBMMzEwLjUsMjUyLjUgTDMxMC43LDI1MS41IEwzMTAuOSwyNTAuNiBMMzEwLjksMjQ5LjYgTDMxMC45LDEzMC4yIEwzMTAuOSwxMjkuMiBMMzEwLjcsMTI4LjIgTDMxMC41LDEyNy4yIEwzMTAuMSwxMjYuMyBMMzA5LjcsMTI1LjQgTDMwOS4xLDEyNC41IEwzMDguNSwxMjMuNyBMMzA3LjksMTIyLjkgTDMwNy4xLDEyMi4zIEwzMDYuMywxMjEuNyBMMzA1LjQsMTIxLjIgTDMwNC41LDEyMC43IEwzMDMuNSwxMjAuNCBMMzAyLjUsMTIwLjIgTDMwMS41LDEyMC4wIEwzMDAuNSwxMjAuMCBMMjk5LjUsMTIwLjEgTDI5OC41LDEyMC4yIEwyOTcuNSwxMjAuNSBMMjk2LjYsMTIwLjkgTDI5NS43LDEyMS4zIEwyOTQuOCwxMjEuOCBMMTI0LjQsMjQxLjIgTDEyMy42LDI0MS44IEwxMjIuOCwyNDIuNSBMMTIyLjIsMjQzLjIgTDEyMS42LDI0NC4wIEwxMjEuMSwyNDQuOSBMMTIwLjcsMjQ1LjggTDEyMC40LDI0Ni43IEwxMjAuMiwyNDcuNyBMMTIwLjAsMjQ4LjcgTDEyMC4wLDI0OS43IEwxMjAuMSwyNTAuNyBMMTIwLjIsMjUxLjcgTDEyMC41LDI1Mi42IEwxMjAuOCwyNTMuNiBMMTIxLjIsMjU0LjQgTDEyMS44LDI1NS4zIEwxMjIuNCwyNTYuMSBMMTIzLjAsMjU2LjggTDEyMy44LDI1Ny41IEwxMjQuNiwyNTguMSBMMTI1LjQsMjU4LjYgTDEyNi4zLDI1OS4wIEwxMjcuMywyNTkuMyBMMTI4LjIsMjU5LjYgTDEyOS4yLDI1OS43IEwxMzAuMiwyNTkuOCBaIE0yOTAuNSw0MDkuOCBMMjkwLjUsNDEwLjggTDI5MC43LDQxMS44IEwyOTAuOSw0MTIuOCBMMjkxLjIsNDEzLjcgTDI5MS43LDQxNC42IEwyOTIuMiw0MTUuNSBMMjkyLjgsNDE2LjMgTDI5My41LDQxNy4xIEwyOTQuMyw0MTcuNyBMMjk1LjEsNDE4LjMgTDI5Ni4wLDQxOC45IEwyOTYuOSw0MTkuMyBMMjk3LjgsNDE5LjYgTDI5OC44LDQxOS44IEwyOTkuOCw0MjAuMCBMMzAwLjgsNDIwLjAgTDMwMS45LDQxOS45IEwzMDIuOSw0MTkuOCBMMzAzLjgsNDE5LjUgTDMwNC44LDQxOS4xIEwzMDUuNyw0MTguNyBMMzA2LjYsNDE4LjEgTDQ3Ny4wLDI5OC44IEw0NzcuOCwyOTguMiBMNDc4LjUsMjk3LjUgTDQ3OS4yLDI5Ni44IEw0NzkuNywyOTYuMCBMNDgwLjIsMjk1LjEgTDQ4MC42LDI5NC4yIEw0ODEuMCwyOTMuMyBMNDgxLjIsMjkyLjMgTDQ4MS4zLDI5MS4zIEw0ODEuNCwyOTAuMyBMNDgxLjMsMjg5LjMgTDQ4MS4xLDI4OC4zIEw0ODAuOSwyODcuNCBMNDgwLjYsMjg2LjQgTDQ4MC4xLDI4NS42IEw0NzkuNiwyODQuNyBMNDc5LjAsMjgzLjkgTDQ3OC4zLDI4My4yIEw0NzcuNiwyODIuNSBMNDc2LjgsMjgxLjkgTDQ3NS45LDI4MS40IEw0NzUuMCwyODEuMCBMNDc0LjEsMjgwLjcgTDQ3My4xLDI4MC40IEw0NzIuMSwyODAuMyBMNDcxLjEsMjgwLjIgTDMwMC43LDI4MC4yIEwyOTkuNywyODAuMyBMMjk4LjcsMjgwLjQgTDI5Ny43LDI4MC43IEwyOTYuOCwyODEuMCBMMjk1LjksMjgxLjQgTDI5NS4wLDI4MS45IEwyOTQuMiwyODIuNiBMMjkzLjQsMjgzLjIgTDI5Mi44LDI4NC4wIEwyOTIuMiwyODQuOCBMMjkxLjcsMjg1LjYgTDI5MS4yLDI4Ni41IEwyOTAuOSwyODcuNSBMMjkwLjYsMjg4LjUgTDI5MC41LDI4OS40IEwyOTAuNSwyOTAuNCBaIiBmaWxsPSIjRkZGRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNTg3LjMgMzE1LjAgNjAyLjcgMjQzLjFINTc3LjRMNTgxLjMgMjI1LjBINjU0LjhMNjUwLjkgMjQzLjFINjI1LjVMNjEwLjIgMzE1LjBaTTY1My42IDMxNS4wIDY3Mi45IDIyNS4wSDcxNi4wUTcyNi4wIDIyNS4wIDczMS4zIDIyNy4xUTczNi43IDIyOS4yIDczOC45IDIzMy4xUTc0MS4xIDIzNy4wIDc0MS4xIDI0Mi44UTc0MS4xIDI0NC41IDc0MC45IDI0Ni41UTc0MC44IDI0OC41IDc0MC40IDI1MC44UTc0MC4wIDI1My4wIDczOS40IDI1NS4zUTczOC40IDI2MC4xIDczNy4wIDI2NC4wUTczNS42IDI2Ny45IDczMy44IDI3MC45UTczMi4wIDI3My45IDcyOS4xIDI3Ni4yUTcyNi4yIDI3OC41IDcyMS45IDI3OS45TDcyOC4yIDMxNS4wSDcwNS4wTDcwMC42IDI4Mi43SDY4My41TDY3Ni41IDMxNS4wWk02ODYuOSAyNjYuNUg3MDEuMVE3MDUuNiAyNjYuNSA3MDguMiAyNjUuOVE3MTAuOSAyNjUuMyA3MTIuNSAyNjQuMFE3MTQuMSAyNjIuNyA3MTUuMCAyNjAuM1E3MTUuOSAyNTcuOCA3MTYuNyAyNTQuMlE3MTcuMSAyNTIuMSA3MTcuMyAyNTAuNFE3MTcuNiAyNDguNyA3MTcuNiAyNDcuNFE3MTcuNiAyNDUuNCA3MTYuNyAyNDQuMlE3MTUuOCAyNDIuOSA3MTMuMyAyNDIuM1E3MTAuOSAyNDEuNyA3MDYuNiAyNDEuN0g2OTIuMVpNNzQ5LjAgMzE1LjAgNzY4LjIgMjI1LjBIODMyLjZMODI4LjkgMjQyLjFINzg3LjNMNzgzLjMgMjYxLjJIODE4LjVMODE0LjkgMjc4LjBINzc5LjdMNzc1LjQgMjk3LjlIODE3LjBMODEzLjQgMzE1LjBaTTgzNS41IDMxNS4wIDg1NC43IDIyNS4wSDg4NS40TDg5My4zIDI3OC4xSDg5NC4zTDkyNC43IDIyNS4wSDk1NS44TDkzNi42IDMxNS4wSDkxNC43TDkyNy4yIDI1Ni43SDkyNi4xTDg5My4zIDMxNS4wSDg3OC4xTDg3MC4zIDI1Ni43SDg2OS4yTDg1Ni44IDMxNS4wWk0xMDAxLjEgMzE2LjBROTg3LjMgMzE2LjAgOTc5LjUgMzE0LjJROTcxLjYgMzEyLjQgOTY4LjQgMzA3LjlROTY1LjEgMzAzLjUgOTY1LjEgMjk1LjZROTY1LjEgMjkwLjggOTY2LjMgMjg0LjNROTY3LjUgMjc3LjcgOTY5LjIgMjY5LjJROTcxLjUgMjU4LjEgOTczLjUgMjUwLjJROTc1LjQgMjQyLjMgOTc4LjMgMjM3LjJROTgxLjIgMjMyLjEgOTg1LjggMjI5LjFROTkwLjUgMjI2LjIgOTk3LjkgMjI1LjFRMTAwNS4zIDIyNC4wIDEwMTYuMiAyMjQuMFExMDMwLjAgMjI0LjAgMTAzNy43IDIyNS44UTEwNDUuNCAyMjcuNiAxMDQ4LjcgMjMyLjFRMTA1Mi4wIDIzNi41IDEwNTIuMCAyNDQuNVExMDUyLjAgMjQ5LjUgMTA1MC45IDI1NS45UTEwNDkuOSAyNjIuMyAxMDQ4LjAgMjcwLjhRMTA0NS41IDI4Mi4wIDEwNDMuMyAyODkuOVExMDQxLjEgMjk3LjkgMTAzOC4zIDMwMy4wUTEwMzUuNSAzMDguMSAxMDMxLjAgMzEwLjlRMTAyNi40IDMxMy44IDEwMTkuMyAzMTQuOVExMDEyLjEgMzE2LjAgMTAwMS4xIDMxNi4wWk0xMDAyLjQgMjk4LjlRMTAwNy4xIDI5OC45IDEwMTAuMiAyOTguNlExMDEzLjQgMjk4LjMgMTAxNS41IDI5Ni45UTEwMTcuNiAyOTUuNSAxMDE5LjAgMjkyLjRRMTAyMC40IDI4OS40IDEwMjEuOSAyODMuOVExMDIzLjMgMjc4LjUgMTAyNS4xIDI3MC4wUTEwMjYuOCAyNjIuMyAxMDI3LjcgMjU3LjBRMTAyOC41IDI1MS44IDEwMjguNSAyNDguN1ExMDI4LjUgMjQ1LjAgMTAyNy4yIDI0My40UTEwMjUuOCAyNDEuOSAxMDIyLjcgMjQxLjVRMTAxOS42IDI0MS4xIDEwMTQuNyAyNDEuMVExMDA5LjggMjQxLjEgMTAwNi43IDI0MS40UTEwMDMuNiAyNDEuNyAxMDAxLjUgMjQzLjFROTk5LjQgMjQ0LjUgOTk3LjkgMjQ3LjZROTk2LjUgMjUwLjYgOTk1LjEgMjU2LjFROTkzLjcgMjYxLjUgOTkyLjAgMjcwLjBROTkwLjkgMjc1LjIgOTkwLjAgMjc5LjRROTg5LjIgMjgzLjUgOTg4LjggMjg2LjRROTg4LjQgMjg5LjQgOTg4LjQgMjkxLjVROTg4LjQgMjk1LjAgOTg5LjggMjk2LjZROTkxLjEgMjk4LjEgOTk0LjIgMjk4LjVROTk3LjMgMjk4LjkgMTAwMi40IDI5OC45Wk0xMDgwLjIgMzE1LjAgMTA5NS42IDI0My4xSDEwNzAuM0wxMDc0LjIgMjI1LjBIMTE0Ny43TDExNDMuOCAyNDMuMUgxMTE4LjRMMTEwMy4xIDMxNS4wWk0xMTM4LjMgMzE1LjAgMTE4Ny4wIDIyNS4wSDEyMTguMEwxMjI4LjMgMzE1LjBIMTIwNi4xTDEyMDQuMCAyOTcuMkgxMTcwLjlMMTE2MS4yIDMxNS4wWk0xMTc4LjggMjgwLjVIMTIwMi44TDExOTkuMCAyNDQuNkgxMTk4LjFaTTEyNDUuNCAzMTUuMCAxMjY0LjcgMjI1LjBIMTMwNy44UTEzMTcuOCAyMjUuMCAxMzIzLjEgMjI3LjFRMTMyOC41IDIyOS4yIDEzMzAuNyAyMzMuMVExMzMyLjkgMjM3LjAgMTMzMi45IDI0Mi44UTEzMzIuOSAyNDQuNSAxMzMyLjggMjQ2LjVRMTMzMi42IDI0OC41IDEzMzIuMiAyNTAuOFExMzMxLjggMjUzLjAgMTMzMS4yIDI1NS4zUTEzMzAuMiAyNjAuMSAxMzI4LjggMjY0LjBRMTMyNy41IDI2Ny45IDEzMjUuNiAyNzAuOVExMzIzLjggMjczLjkgMTMyMC45IDI3Ni4yUTEzMTguMCAyNzguNSAxMzEzLjcgMjc5LjlMMTMyMC4wIDMxNS4wSDEyOTYuOEwxMjkyLjQgMjgyLjdIMTI3NS4zTDEyNjguMyAzMTUuMFpNMTI3OC43IDI2Ni41SDEyOTIuOVExMjk3LjQgMjY2LjUgMTMwMC4wIDI2NS45UTEzMDIuNyAyNjUuMyAxMzA0LjMgMjY0LjBRMTMwNS45IDI2Mi43IDEzMDYuOCAyNjAuM1ExMzA3LjcgMjU3LjggMTMwOC41IDI1NC4yUTEzMDguOSAyNTIuMSAxMzA5LjEgMjUwLjRRMTMwOS40IDI0OC43IDEzMDkuNCAyNDcuNFExMzA5LjQgMjQ1LjQgMTMwOC41IDI0NC4yUTEzMDcuNiAyNDIuOSAxMzA1LjEgMjQyLjNRMTMwMi43IDI0MS43IDEyOTguNCAyNDEuN0gxMjgzLjlaTTEzNDAuOCAzMTUuMCAxMzYwLjAgMjI1LjBIMTM5MC45UTE0MDQuOSAyMjUuMCAxNDEyLjkgMjI2LjhRMTQyMC45IDIyOC41IDE0MjQuMSAyMzIuOFExNDI3LjQgMjM3LjIgMTQyNy40IDI0NS4xUTE0MjcuNCAyNDkuOSAxNDI2LjQgMjU2LjJRMTQyNS40IDI2Mi41IDE0MjMuNyAyNzAuOFExNDIxLjQgMjgxLjggMTQxOS4zIDI4OS42UTE0MTcuMyAyOTcuMyAxNDE0LjQgMzAyLjNRMTQxMS40IDMwNy4zIDE0MDYuOCAzMTAuMVExNDAyLjEgMzEyLjkgMTM5NC44IDMxNC4wUTEzODcuNSAzMTUuMCAxMzc2LjIgMzE1LjBaTTEzNjcuNCAyOTcuOUgxMzc1LjlRMTM4MS41IDI5Ny45IDEzODUuMSAyOTcuNVExMzg4LjcgMjk3LjIgMTM5MS4wIDI5NS44UTEzOTMuMyAyOTQuNSAxMzk0LjggMjkxLjVRMTM5Ni40IDI4OC42IDEzOTcuOCAyODMuNFExMzk5LjEgMjc4LjIgMTQwMC44IDI3MC4wUTE0MDIuNCAyNjIuOSAxNDAzLjMgMjU4LjFRMTQwNC4xIDI1My4zIDE0MDQuMSAyNTAuMVExNDA0LjEgMjQ3LjIgMTQwMy4zIDI0NS42UTE0MDIuNCAyNDQuMCAxNDAwLjQgMjQzLjJRMTM5OC41IDI0Mi41IDEzOTUuMyAyNDIuM1ExMzkyLjIgMjQyLjEgMTM4Ny42IDI0Mi4xSDEzNzkuM1oiIGZpbGw9IiNGRkZGRkYiLz48L3N2Zz4=" alt="" />
+    <p class="tagline reveal" style="--i:1">Find your moto. <span>No filters.</span></p>
+    <div class="hsearch reveal" style="--i:2" role="search">
+      <label class="field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr">Buscar una moto</span>
+        <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Find your baby" aria-controls="s1" />
+      </label>
+      <div class="suggest" id="s1" role="listbox" hidden></div>
+    </div>
+    <p class="hints reveal" style="--i:3">Prueba con <button data-try="Tiger 900 Rally Pro">Tiger 900 Rally Pro</button>, <button data-try="Africa Twin">Africa Twin</button> o <button data-try="MT-07">MT-07</button></p>
+    <div class="hchips reveal" style="--i:4" id="hchips"></div>
+    <div class="stats reveal" style="--i:5"><div><b id="stMotos">188</b>motos analizadas</div><div><b id="stRutas">12</b>rutas</div><div><b id="stPaises">9</b>países</div></div>
+    <div class="entries reveal" style="--i:6">
+      <button class="entry" data-go="rutas"><b>Rutas en moto</b><span>Las carreteras que merecen un viaje</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="entry" data-go="paises"><b>Mejores países</b><span>Dónde rodar, y cuándo</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="entry" data-go="noticias"><b>Noticias</b><span>MotoGP, motocross y mercado</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPLORAR ================= -->
+<section id="explorar" class="page" aria-label="Explorar motos">
+  <div class="wrap page-pad">
+    <div class="page-head reveal"><div class="eyebrow">Explorar</div><h2 class="page-title">Todas las motos</h2>
+      <p class="page-intro">Filtra por categoría y ordena como quieras. Cada nota sale de seis aspectos adaptados a lo que importa en esa categoría.</p></div>
+    <div class="toolbar reveal" style="--i:1">
+      <div class="fchips" id="segChips"></div>
+      <label class="sortbox">Ordenar
+        <select id="sortSel">
+          <option value="nota">Mejor nota</option>
+          <option value="precio-asc">Más baratas</option>
+          <option value="precio-desc">Más caras</option>
+          <option value="potencia">Más potentes</option>
+        </select>
+      </label>
+    </div>
+    <div class="count" id="mCount"></div>
+    <div class="mgrid" id="mGrid"></div>
+  </div>
+</section>
+
+<!-- ================= FICHA DE MOTO ================= -->
+<section id="moto" class="page" aria-label="Ficha de moto">
+  <div class="mhead dark" id="mHead"></div>
+  <div class="msheet"><div class="wrap" id="mBody"></div></div>
+</section>
+
+<!-- ================= RUTAS ================= -->
+<section id="rutas" class="page" aria-label="Rutas en moto">
+  <div class="wrap page-pad">
+    <div class="page-head reveal"><div class="eyebrow">Rutas</div><h2 class="page-title">Rutas en moto</h2>
+      <p class="page-intro">Ordenadas por nota. Cada nota resume lo que dicen los moteros: curvas, paisaje, tráfico y asfalto.</p></div>
+    <div class="toolbar reveal" style="--i:1"><div class="fchips" id="rChips"></div></div>
+    <div class="cgrid" id="rGrid"></div>
+  </div>
+</section>
+
+<!-- ================= PAÍSES ================= -->
+<section id="paises" class="page" aria-label="Mejores países para ir en moto">
+  <div class="wrap page-pad">
+    <div class="page-head reveal"><div class="eyebrow">Países</div><h2 class="page-title">Dónde ir en moto</h2>
+      <p class="page-intro">Nuestro ranking. Es una opinión, pero razonada: carreteras, paisaje y la mejor época para ir.</p></div>
+    <div class="pgrid" id="pGrid"></div>
+  </div>
+</section>
+
+<!-- ================= NOTICIAS ================= -->
+<section id="noticias" class="page" aria-label="Noticias">
+  <div class="wrap page-pad">
+    <header class="masthead reveal">
+      <div class="mh-top"><span>Edición digital</span><span>Actualizado el 2 de diciembre de 2026</span></div>
+      <div class="mh-brand">TREMOTARD</div>
+      <h2 class="mh-title">Noticias</h2>
+      <div class="mh-rule"></div>
+      <p class="mh-sub">MotoGP, motocross, mercado de motos y coches. Solo titulares, con su fuente.</p>
+    </header>
+    <div class="ticker reveal" style="--i:1" aria-label="Última hora"><span class="tk-l"><i></i>Última hora</span><div class="tk-t"><div class="tk-m" id="tk"></div></div></div>
+    <div class="ngrid">
+      <article class="lead reveal" style="--i:2" id="nLead"></article>
+      <div class="side" id="nSide"></div>
+    </div>
+    <section class="agenda reveal" style="--i:6"><h3>Agenda</h3><div class="ag" id="ag"></div><p class="by" id="agSrc"></p></section>
+  </div>
+</section>
+
+<!-- ================= TIENDA ================= -->
+<section id="tienda" class="page" aria-label="Tienda">
+  <div class="wrap page-pad">
+    <div class="page-head reveal"><div class="eyebrow">Tienda</div><h2 class="page-title">Primer drop</h2>
+      <p class="page-intro">Ropa TREMOTARD para los que viven en moto. Elige tu talla y pídela por mensaje directo en Instagram: te respondemos con el pago y el envío.</p></div>
+    <div id="tBody"></div>
+  </div>
+</section>
+</main>
+
+<!-- ================= PIE ================= -->
+<footer class="foot">
+  <div class="wrap">
+    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEyMCAxMjAgMTMwNyAzMDAiPjxwYXRoIGQ9Ik0zMDAuNywyNTkuOCBMMzAxLjcsMjU5LjcgTDMwMi43LDI1OS42IEwzMDMuNiwyNTkuMyBMMzA0LjYsMjU5LjAgTDMwNS41LDI1OC42IEwzMDYuNCwyNTguMSBMMzA3LjIsMjU3LjQgTDMwNy45LDI1Ni44IEwzMDguNiwyNTYuMCBMMzA5LjIsMjU1LjIgTDMwOS43LDI1NC40IEwzMTAuMSwyNTMuNSBMMzEwLjUsMjUyLjUgTDMxMC43LDI1MS41IEwzMTAuOSwyNTAuNiBMMzEwLjksMjQ5LjYgTDMxMC45LDEzMC4yIEwzMTAuOSwxMjkuMiBMMzEwLjcsMTI4LjIgTDMxMC41LDEyNy4yIEwzMTAuMSwxMjYuMyBMMzA5LjcsMTI1LjQgTDMwOS4xLDEyNC41IEwzMDguNSwxMjMuNyBMMzA3LjksMTIyLjkgTDMwNy4xLDEyMi4zIEwzMDYuMywxMjEuNyBMMzA1LjQsMTIxLjIgTDMwNC41LDEyMC43IEwzMDMuNSwxMjAuNCBMMzAyLjUsMTIwLjIgTDMwMS41LDEyMC4wIEwzMDAuNSwxMjAuMCBMMjk5LjUsMTIwLjEgTDI5OC41LDEyMC4yIEwyOTcuNSwxMjAuNSBMMjk2LjYsMTIwLjkgTDI5NS43LDEyMS4zIEwyOTQuOCwxMjEuOCBMMTI0LjQsMjQxLjIgTDEyMy42LDI0MS44IEwxMjIuOCwyNDIuNSBMMTIyLjIsMjQzLjIgTDEyMS42LDI0NC4wIEwxMjEuMSwyNDQuOSBMMTIwLjcsMjQ1LjggTDEyMC40LDI0Ni43IEwxMjAuMiwyNDcuNyBMMTIwLjAsMjQ4LjcgTDEyMC4wLDI0OS43IEwxMjAuMSwyNTAuNyBMMTIwLjIsMjUxLjcgTDEyMC41LDI1Mi42IEwxMjAuOCwyNTMuNiBMMTIxLjIsMjU0LjQgTDEyMS44LDI1NS4zIEwxMjIuNCwyNTYuMSBMMTIzLjAsMjU2LjggTDEyMy44LDI1Ny41IEwxMjQuNiwyNTguMSBMMTI1LjQsMjU4LjYgTDEyNi4zLDI1OS4wIEwxMjcuMywyNTkuMyBMMTI4LjIsMjU5LjYgTDEyOS4yLDI1OS43IEwxMzAuMiwyNTkuOCBaIE0yOTAuNSw0MDkuOCBMMjkwLjUsNDEwLjggTDI5MC43LDQxMS44IEwyOTAuOSw0MTIuOCBMMjkxLjIsNDEzLjcgTDI5MS43LDQxNC42IEwyOTIuMiw0MTUuNSBMMjkyLjgsNDE2LjMgTDI5My41LDQxNy4xIEwyOTQuMyw0MTcuNyBMMjk1LjEsNDE4LjMgTDI5Ni4wLDQxOC45IEwyOTYuOSw0MTkuMyBMMjk3LjgsNDE5LjYgTDI5OC44LDQxOS44IEwyOTkuOCw0MjAuMCBMMzAwLjgsNDIwLjAgTDMwMS45LDQxOS45IEwzMDIuOSw0MTkuOCBMMzAzLjgsNDE5LjUgTDMwNC44LDQxOS4xIEwzMDUuNyw0MTguNyBMMzA2LjYsNDE4LjEgTDQ3Ny4wLDI5OC44IEw0NzcuOCwyOTguMiBMNDc4LjUsMjk3LjUgTDQ3OS4yLDI5Ni44IEw0NzkuNywyOTYuMCBMNDgwLjIsMjk1LjEgTDQ4MC42LDI5NC4yIEw0ODEuMCwyOTMuMyBMNDgxLjIsMjkyLjMgTDQ4MS4zLDI5MS4zIEw0ODEuNCwyOTAuMyBMNDgxLjMsMjg5LjMgTDQ4MS4xLDI4OC4zIEw0ODAuOSwyODcuNCBMNDgwLjYsMjg2LjQgTDQ4MC4xLDI4NS42IEw0NzkuNiwyODQuNyBMNDc5LjAsMjgzLjkgTDQ3OC4zLDI4My4yIEw0NzcuNiwyODIuNSBMNDc2LjgsMjgxLjkgTDQ3NS45LDI4MS40IEw0NzUuMCwyODEuMCBMNDc0LjEsMjgwLjcgTDQ3My4xLDI4MC40IEw0NzIuMSwyODAuMyBMNDcxLjEsMjgwLjIgTDMwMC43LDI4MC4yIEwyOTkuNywyODAuMyBMMjk4LjcsMjgwLjQgTDI5Ny43LDI4MC43IEwyOTYuOCwyODEuMCBMMjk1LjksMjgxLjQgTDI5NS4wLDI4MS45IEwyOTQuMiwyODIuNiBMMjkzLjQsMjgzLjIgTDI5Mi44LDI4NC4wIEwyOTIuMiwyODQuOCBMMjkxLjcsMjg1LjYgTDI5MS4yLDI4Ni41IEwyOTAuOSwyODcuNSBMMjkwLjYsMjg4LjUgTDI5MC41LDI4OS40IEwyOTAuNSwyOTAuNCBaIiBmaWxsPSIjMDAzRDMzIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNTg3LjMgMzE1LjAgNjAyLjcgMjQzLjFINTc3LjRMNTgxLjMgMjI1LjBINjU0LjhMNjUwLjkgMjQzLjFINjI1LjVMNjEwLjIgMzE1LjBaTTY1My42IDMxNS4wIDY3Mi45IDIyNS4wSDcxNi4wUTcyNi4wIDIyNS4wIDczMS4zIDIyNy4xUTczNi43IDIyOS4yIDczOC45IDIzMy4xUTc0MS4xIDIzNy4wIDc0MS4xIDI0Mi44UTc0MS4xIDI0NC41IDc0MC45IDI0Ni41UTc0MC44IDI0OC41IDc0MC40IDI1MC44UTc0MC4wIDI1My4wIDczOS40IDI1NS4zUTczOC40IDI2MC4xIDczNy4wIDI2NC4wUTczNS42IDI2Ny45IDczMy44IDI3MC45UTczMi4wIDI3My45IDcyOS4xIDI3Ni4yUTcyNi4yIDI3OC41IDcyMS45IDI3OS45TDcyOC4yIDMxNS4wSDcwNS4wTDcwMC42IDI4Mi43SDY4My41TDY3Ni41IDMxNS4wWk02ODYuOSAyNjYuNUg3MDEuMVE3MDUuNiAyNjYuNSA3MDguMiAyNjUuOVE3MTAuOSAyNjUuMyA3MTIuNSAyNjQuMFE3MTQuMSAyNjIuNyA3MTUuMCAyNjAuM1E3MTUuOSAyNTcuOCA3MTYuNyAyNTQuMlE3MTcuMSAyNTIuMSA3MTcuMyAyNTAuNFE3MTcuNiAyNDguNyA3MTcuNiAyNDcuNFE3MTcuNiAyNDUuNCA3MTYuNyAyNDQuMlE3MTUuOCAyNDIuOSA3MTMuMyAyNDIuM1E3MTAuOSAyNDEuNyA3MDYuNiAyNDEuN0g2OTIuMVpNNzQ5LjAgMzE1LjAgNzY4LjIgMjI1LjBIODMyLjZMODI4LjkgMjQyLjFINzg3LjNMNzgzLjMgMjYxLjJIODE4LjVMODE0LjkgMjc4LjBINzc5LjdMNzc1LjQgMjk3LjlIODE3LjBMODEzLjQgMzE1LjBaTTgzNS41IDMxNS4wIDg1NC43IDIyNS4wSDg4NS40TDg5My4zIDI3OC4xSDg5NC4zTDkyNC43IDIyNS4wSDk1NS44TDkzNi42IDMxNS4wSDkxNC43TDkyNy4yIDI1Ni43SDkyNi4xTDg5My4zIDMxNS4wSDg3OC4xTDg3MC4zIDI1Ni43SDg2OS4yTDg1Ni44IDMxNS4wWk0xMDAxLjEgMzE2LjBROTg3LjMgMzE2LjAgOTc5LjUgMzE0LjJROTcxLjYgMzEyLjQgOTY4LjQgMzA3LjlROTY1LjEgMzAzLjUgOTY1LjEgMjk1LjZROTY1LjEgMjkwLjggOTY2LjMgMjg0LjNROTY3LjUgMjc3LjcgOTY5LjIgMjY5LjJROTcxLjUgMjU4LjEgOTczLjUgMjUwLjJROTc1LjQgMjQyLjMgOTc4LjMgMjM3LjJROTgxLjIgMjMyLjEgOTg1LjggMjI5LjFROTkwLjUgMjI2LjIgOTk3LjkgMjI1LjFRMTAwNS4zIDIyNC4wIDEwMTYuMiAyMjQuMFExMDMwLjAgMjI0LjAgMTAzNy43IDIyNS44UTEwNDUuNCAyMjcuNiAxMDQ4LjcgMjMyLjFRMTA1Mi4wIDIzNi41IDEwNTIuMCAyNDQuNVExMDUyLjAgMjQ5LjUgMTA1MC45IDI1NS45UTEwNDkuOSAyNjIuMyAxMDQ4LjAgMjcwLjhRMTA0NS41IDI4Mi4wIDEwNDMuMyAyODkuOVExMDQxLjEgMjk3LjkgMTAzOC4zIDMwMy4wUTEwMzUuNSAzMDguMSAxMDMxLjAgMzEwLjlRMTAyNi40IDMxMy44IDEwMTkuMyAzMTQuOVExMDEyLjEgMzE2LjAgMTAwMS4xIDMxNi4wWk0xMDAyLjQgMjk4LjlRMTAwNy4xIDI5OC45IDEwMTAuMiAyOTguNlExMDEzLjQgMjk4LjMgMTAxNS41IDI5Ni45UTEwMTcuNiAyOTUuNSAxMDE5LjAgMjkyLjRRMTAyMC40IDI4OS40IDEwMjEuOSAyODMuOVExMDIzLjMgMjc4LjUgMTAyNS4xIDI3MC4wUTEwMjYuOCAyNjIuMyAxMDI3LjcgMjU3LjBRMTAyOC41IDI1MS44IDEwMjguNSAyNDguN1ExMDI4LjUgMjQ1LjAgMTAyNy4yIDI0My40UTEwMjUuOCAyNDEuOSAxMDIyLjcgMjQxLjVRMTAxOS42IDI0MS4xIDEwMTQuNyAyNDEuMVExMDA5LjggMjQxLjEgMTAwNi43IDI0MS40UTEwMDMuNiAyNDEuNyAxMDAxLjUgMjQzLjFROTk5LjQgMjQ0LjUgOTk3LjkgMjQ3LjZROTk2LjUgMjUwLjYgOTk1LjEgMjU2LjFROTkzLjcgMjYxLjUgOTkyLjAgMjcwLjBROTkwLjkgMjc1LjIgOTkwLjAgMjc5LjRROTg5LjIgMjgzLjUgOTg4LjggMjg2LjRROTg4LjQgMjg5LjQgOTg4LjQgMjkxLjVROTg4LjQgMjk1LjAgOTg5LjggMjk2LjZROTkxLjEgMjk4LjEgOTk0LjIgMjk4LjVROTk3LjMgMjk4LjkgMTAwMi40IDI5OC45Wk0xMDgwLjIgMzE1LjAgMTA5NS42IDI0My4xSDEwNzAuM0wxMDc0LjIgMjI1LjBIMTE0Ny43TDExNDMuOCAyNDMuMUgxMTE4LjRMMTEwMy4xIDMxNS4wWk0xMTM4LjMgMzE1LjAgMTE4Ny4wIDIyNS4wSDEyMTguMEwxMjI4LjMgMzE1LjBIMTIwNi4xTDEyMDQuMCAyOTcuMkgxMTcwLjlMMTE2MS4yIDMxNS4wWk0xMTc4LjggMjgwLjVIMTIwMi44TDExOTkuMCAyNDQuNkgxMTk4LjFaTTEyNDUuNCAzMTUuMCAxMjY0LjcgMjI1LjBIMTMwNy44UTEzMTcuOCAyMjUuMCAxMzIzLjEgMjI3LjFRMTMyOC41IDIyOS4yIDEzMzAuNyAyMzMuMVExMzMyLjkgMjM3LjAgMTMzMi45IDI0Mi44UTEzMzIuOSAyNDQuNSAxMzMyLjggMjQ2LjVRMTMzMi42IDI0OC41IDEzMzIuMiAyNTAuOFExMzMxLjggMjUzLjAgMTMzMS4yIDI1NS4zUTEzMzAuMiAyNjAuMSAxMzI4LjggMjY0LjBRMTMyNy41IDI2Ny45IDEzMjUuNiAyNzAuOVExMzIzLjggMjczLjkgMTMyMC45IDI3Ni4yUTEzMTguMCAyNzguNSAxMzEzLjcgMjc5LjlMMTMyMC4wIDMxNS4wSDEyOTYuOEwxMjkyLjQgMjgyLjdIMTI3NS4zTDEyNjguMyAzMTUuMFpNMTI3OC43IDI2Ni41SDEyOTIuOVExMjk3LjQgMjY2LjUgMTMwMC4wIDI2NS45UTEzMDIuNyAyNjUuMyAxMzA0LjMgMjY0LjBRMTMwNS45IDI2Mi43IDEzMDYuOCAyNjAuM1ExMzA3LjcgMjU3LjggMTMwOC41IDI1NC4yUTEzMDguOSAyNTIuMSAxMzA5LjEgMjUwLjRRMTMwOS40IDI0OC43IDEzMDkuNCAyNDcuNFExMzA5LjQgMjQ1LjQgMTMwOC41IDI0NC4yUTEzMDcuNiAyNDIuOSAxMzA1LjEgMjQyLjNRMTMwMi43IDI0MS43IDEyOTguNCAyNDEuN0gxMjgzLjlaTTEzNDAuOCAzMTUuMCAxMzYwLjAgMjI1LjBIMTM5MC45UTE0MDQuOSAyMjUuMCAxNDEyLjkgMjI2LjhRMTQyMC45IDIyOC41IDE0MjQuMSAyMzIuOFExNDI3LjQgMjM3LjIgMTQyNy40IDI0NS4xUTE0MjcuNCAyNDkuOSAxNDI2LjQgMjU2LjJRMTQyNS40IDI2Mi41IDE0MjMuNyAyNzAuOFExNDIxLjQgMjgxLjggMTQxOS4zIDI4OS42UTE0MTcuMyAyOTcuMyAxNDE0LjQgMzAyLjNRMTQxMS40IDMwNy4zIDE0MDYuOCAzMTAuMVExNDAyLjEgMzEyLjkgMTM5NC44IDMxNC4wUTEzODcuNSAzMTUuMCAxMzc2LjIgMzE1LjBaTTEzNjcuNCAyOTcuOUgxMzc1LjlRMTM4MS41IDI5Ny45IDEzODUuMSAyOTcuNVExMzg4LjcgMjk3LjIgMTM5MS4wIDI5NS44UTEzOTMuMyAyOTQuNSAxMzk0LjggMjkxLjVRMTM5Ni40IDI4OC42IDEzOTcuOCAyODMuNFExMzk5LjEgMjc4LjIgMTQwMC44IDI3MC4wUTE0MDIuNCAyNjIuOSAxNDAzLjMgMjU4LjFRMTQwNC4xIDI1My4zIDE0MDQuMSAyNTAuMVExNDA0LjEgMjQ3LjIgMTQwMy4zIDI0NS42UTE0MDIuNCAyNDQuMCAxNDAwLjQgMjQzLjJRMTM5OC41IDI0Mi41IDEzOTUuMyAyNDIuM1ExMzkyLjIgMjQyLjEgMTM4Ny42IDI0Mi4xSDEzNzkuM1oiIGZpbGw9IiMwMDNEMzMiLz48L3N2Zz4=" alt="TREMOTARD" />
+    <nav class="flinks" aria-label="Pie de página">
+      <button data-go="explorar">Explorar</button><button data-go="rutas">Rutas</button><button data-go="paises">Países</button><button data-go="noticias">Noticias</button><button data-go="tienda">Tienda</button>
+      <a href="https://www.instagram.com/tremotard/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <p class="copy">© 2026 TREMOTARD</p>
+  </div>
+</footer>
+
+<!-- ================= MENÚ INFERIOR (móvil) ================= -->
+<nav class="tabbar" aria-label="Menú">
+  <button class="tab" data-go="" data-sec="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</button>
+  <button class="tab" data-go="explorar" data-sec="explorar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>Explorar</button>
+  <button class="tab" data-go="rutas" data-sec="rutas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20c0-5 12-4 12-9.5S12 4 9 4"/><circle cx="9" cy="4" r="1.6"/><circle cx="6" cy="20" r="1.6"/></svg>Rutas</button>
+  <button class="tab" data-go="paises" data-sec="paises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>Países</button>
+  <button class="tab" data-go="noticias" data-sec="noticias"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v10a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/></svg>Noticias</button>
+  <button class="tab" data-go="tienda" data-sec="tienda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 3 6l2 4 2-1v12h10V9l2 1 2-4-5-3c-.5 1.7-2 3-4 3S8.5 4.7 8 3z"/></svg>Tienda</button>
+</nav>
+
+<script>
+/* ================= DATOS ================= */
+const MOTOS = [
+{marca:'Honda',modelo:'Africa Twin CRF1100L',year:2024,seg:'Trail',cil:'1084cc',pot:'102 CV',precio:'16.500',a:[9.0,8.3,8.3,7.8,8.5,7.8]},
+{marca:'Honda',modelo:'Africa Twin Adventure Sports',year:2024,seg:'Trail',cil:'1084cc',pot:'102 CV',precio:'18.700',a:[9.0,8.8,8.0,7.6,8.5,7.5]},
+{marca:'Honda',modelo:'XL750 Transalp',year:2024,seg:'Trail',cil:'755cc',pot:'92 CV',precio:'10.700',a:[8.7,8.0,7.3,8.2,7.8,8.5]},
+{marca:'Honda',modelo:'NX500',year:2024,seg:'Trail',cil:'471cc',pot:'47 CV',precio:'6.900',a:[8.7,7.5,6.3,8.6,6.3,8.6]},
+{marca:'BMW',modelo:'R1300 GS',year:2024,seg:'Trail',cil:'1300cc',pot:'145 CV',precio:'19.700',a:[7.8,9.0,7.8,5.8,9.3,6.5]},
+{marca:'BMW',modelo:'R1300 GS Adventure',year:2024,seg:'Trail',cil:'1300cc',pot:'145 CV',precio:'22.400',a:[7.8,9.2,8.0,5.6,9.3,6.3]},
+{marca:'BMW',modelo:'F900 GS Adventure',year:2024,seg:'Trail',cil:'895cc',pot:'105 CV',precio:'14.900',a:[7.6,8.3,7.6,6.3,8.2,7.0]},
+{marca:'BMW',modelo:'G310 GS',year:2024,seg:'Trail',cil:'313cc',pot:'34 CV',precio:'6.750',a:[7.5,7.3,6.0,7.0,5.5,7.3]},
+{marca:'Yamaha',modelo:'Ténéré 700',year:2024,seg:'Trail',cil:'689cc',pot:'72 CV',precio:'10.900',a:[8.8,7.8,8.7,8.3,7.6,8.8]},
+{marca:'Yamaha',modelo:'Ténéré 700 Extreme',year:2024,seg:'Trail',cil:'689cc',pot:'72 CV',precio:'12.700',a:[8.8,7.6,9.0,8.0,7.6,8.3]},
+{marca:'Triumph',modelo:'Tiger 900 GT Pro',year:2024,seg:'Trail',cil:'888cc',pot:'108 CV',precio:'15.400',a:[8.0,8.6,7.0,6.8,8.3,7.3]},
+{marca:'Triumph',modelo:'Tiger 900 Rally Pro',year:2024,seg:'Trail',cil:'888cc',pot:'108 CV',precio:'16.200',a:[8.0,8.4,8.6,6.7,8.3,7.2]},
+{marca:'Triumph',modelo:'Tiger 1200 Rally Pro',year:2024,seg:'Trail',cil:'1160cc',pot:'150 CV',precio:'21.500',a:[7.9,8.8,8.3,5.9,9.2,6.4]},
+{marca:'KTM',modelo:'890 Adventure',year:2024,seg:'Trail',cil:'889cc',pot:'105 CV',precio:'13.700',a:[7.0,7.8,8.5,6.2,8.4,7.6]},
+{marca:'KTM',modelo:'890 Adventure R',year:2024,seg:'Trail',cil:'889cc',pot:'105 CV',precio:'15.300',a:[7.0,7.5,9.2,6.0,8.4,7.3]},
+{marca:'KTM',modelo:'1290 Super Adventure R',year:2024,seg:'Trail',cil:'1301cc',pot:'160 CV',precio:'20.900',a:[6.9,8.2,8.8,5.3,9.4,6.2]},
+{marca:'KTM',modelo:'390 Adventure',year:2024,seg:'Trail',cil:'373cc',pot:'44 CV',precio:'6.800',a:[7.2,7.3,7.3,6.8,6.4,7.8]},
+{marca:'Ducati',modelo:'Multistrada V2',year:2024,seg:'Trail',cil:'890cc',pot:'115 CV',precio:'16.900',a:[7.2,8.2,6.3,5.8,8.3,6.3]},
+{marca:'Ducati',modelo:'Multistrada V4 S',year:2024,seg:'Trail',cil:'1158cc',pot:'170 CV',precio:'26.500',a:[7.3,8.9,6.8,5.3,9.5,5.6]},
+{marca:'Ducati',modelo:'DesertX',year:2024,seg:'Trail',cil:'937cc',pot:'110 CV',precio:'17.100',a:[7.2,7.6,9.0,5.9,8.3,6.6]},
+{marca:'Suzuki',modelo:'V-Strom 800DE',year:2024,seg:'Trail',cil:'776cc',pot:'84 CV',precio:'11.700',a:[8.4,7.8,8.3,7.7,7.6,8.4]},
+{marca:'Suzuki',modelo:'V-Strom 1050',year:2024,seg:'Trail',cil:'1037cc',pot:'107 CV',precio:'15.900',a:[8.4,8.3,7.0,7.0,8.2,7.6]},
+{marca:'Kawasaki',modelo:'Versys 650',year:2024,seg:'Trail',cil:'649cc',pot:'67 CV',precio:'9.900',a:[8.3,7.8,6.3,8.0,6.8,8.3]},
+{marca:'Kawasaki',modelo:'Versys 1000 SE',year:2024,seg:'Trail',cil:'1043cc',pot:'120 CV',precio:'18.400',a:[8.2,8.7,6.5,6.8,8.6,6.9]},
+{marca:'Aprilia',modelo:'Tuareg 660',year:2024,seg:'Trail',cil:'659cc',pot:'80 CV',precio:'13.400',a:[7.2,7.8,8.6,6.4,7.8,7.3]},
+{marca:'Moto Guzzi',modelo:'V85 TT',year:2024,seg:'Trail',cil:'853cc',pot:'80 CV',precio:'12.700',a:[7.5,8.2,7.3,7.0,7.0,7.7]},
+{marca:'Royal Enfield',modelo:'Himalayan 452',year:2024,seg:'Trail',cil:'452cc',pot:'40 CV',precio:'6.200',a:[7.0,7.3,7.8,7.8,6.0,8.6]},
+{marca:'Voge',modelo:'900 DSX',year:2024,seg:'Trail',cil:'895cc',pot:'95 CV',precio:'11.490',a:[7.0,8.0,7.6,7.3,8.3,9.0]},
+{marca:'Voge',modelo:'DS 525X',year:2024,seg:'Trail',cil:'493cc',pot:'47 CV',precio:'7.200',a:[6.9,7.5,7.0,7.4,6.4,8.5]},
+{marca:'Voge',modelo:'DS800 Rally',year:2024,seg:'Trail',cil:'798cc',pot:'94 CV',precio:'7.888',a:[6.9,7.6,8.8,7.4,7.9,9.4]},
+{marca:'CFMoto',modelo:'800MT',year:2024,seg:'Trail',cil:'799cc',pot:'95 CV',precio:'10.500',a:[6.9,7.8,7.3,7.4,8.0,8.7]},
+{marca:'CFMoto',modelo:'450MT',year:2024,seg:'Trail',cil:'449cc',pot:'44 CV',precio:'6.700',a:[6.9,7.4,7.0,7.5,6.3,8.4]},
+{marca:'Yamaha',modelo:'MT-07',year:2024,seg:'Naked',cil:'689cc',pot:'73 CV',precio:'8.100',a:[8.7,7.3,8.3,8.5,8.0,9.0]},
+{marca:'Yamaha',modelo:'MT-09',year:2024,seg:'Naked',cil:'890cc',pot:'119 CV',precio:'10.700',a:[8.6,7.3,8.8,7.8,8.7,8.5]},
+{marca:'Yamaha',modelo:'MT-03',year:2024,seg:'Naked',cil:'321cc',pot:'42 CV',precio:'6.100',a:[8.6,7.0,7.5,8.3,6.0,8.3]},
+{marca:'Honda',modelo:'CB650R',year:2024,seg:'Naked',cil:'649cc',pot:'95 CV',precio:'9.200',a:[9.0,7.3,8.0,8.0,8.0,8.3]},
+{marca:'Honda',modelo:'CB1000 Hornet',year:2024,seg:'Naked',cil:'1000cc',pot:'156 CV',precio:'12.400',a:[8.9,7.5,9.0,7.4,9.0,8.4]},
+{marca:'Honda',modelo:'CB500F Hornet',year:2024,seg:'Naked',cil:'471cc',pot:'47 CV',precio:'6.900',a:[9.0,7.2,7.0,8.6,6.3,8.5]},
+{marca:'Kawasaki',modelo:'Z900',year:2024,seg:'Naked',cil:'948cc',pot:'125 CV',precio:'10.400',a:[8.3,7.2,8.2,7.6,8.8,8.4]},
+{marca:'Kawasaki',modelo:'Z650',year:2024,seg:'Naked',cil:'649cc',pot:'68 CV',precio:'7.900',a:[8.4,7.2,7.6,8.1,7.3,8.3]},
+{marca:'Kawasaki',modelo:'Z400',year:2024,seg:'Naked',cil:'399cc',pot:'45 CV',precio:'6.400',a:[8.4,7.0,7.5,8.0,6.5,8.1]},
+{marca:'Suzuki',modelo:'GSX-8S',year:2024,seg:'Naked',cil:'776cc',pot:'83 CV',precio:'9.000',a:[8.5,7.4,8.1,7.9,8.0,8.7]},
+{marca:'Suzuki',modelo:'GSX-S1000',year:2024,seg:'Naked',cil:'999cc',pot:'152 CV',precio:'13.400',a:[8.4,7.3,8.9,7.2,9.1,8.0]},
+{marca:'KTM',modelo:'390 Duke',year:2024,seg:'Naked',cil:'399cc',pot:'45 CV',precio:'6.300',a:[7.0,6.8,8.2,6.9,6.8,8.4]},
+{marca:'KTM',modelo:'890 Duke',year:2024,seg:'Naked',cil:'889cc',pot:'115 CV',precio:'11.700',a:[7.0,7.0,9.0,6.3,8.7,7.9]},
+{marca:'KTM',modelo:'1290 Super Duke R',year:2024,seg:'Naked',cil:'1301cc',pot:'180 CV',precio:'19.800',a:[6.9,6.8,9.3,5.4,9.6,6.9]},
+{marca:'Triumph',modelo:'Trident 660',year:2024,seg:'Naked',cil:'660cc',pot:'81 CV',precio:'8.800',a:[8.1,7.5,7.9,7.5,7.8,8.6]},
+{marca:'Triumph',modelo:'Street Triple 765 R',year:2024,seg:'Naked',cil:'765cc',pot:'118 CV',precio:'12.400',a:[8.1,7.0,9.1,6.9,8.8,7.7]},
+{marca:'Triumph',modelo:'Speed Triple 1200 RS',year:2024,seg:'Naked',cil:'1160cc',pot:'180 CV',precio:'20.400',a:[8.0,6.9,9.3,5.8,9.5,6.6]},
+{marca:'Ducati',modelo:'Monster',year:2024,seg:'Naked',cil:'937cc',pot:'111 CV',precio:'12.400',a:[7.3,7.0,8.7,5.9,8.5,7.4]},
+{marca:'Ducati',modelo:'Streetfighter V4',year:2024,seg:'Naked',cil:'1103cc',pot:'208 CV',precio:'24.900',a:[7.1,6.5,9.6,5.0,9.7,6.0]},
+{marca:'BMW',modelo:'F900R',year:2024,seg:'Naked',cil:'895cc',pot:'105 CV',precio:'11.400',a:[7.7,7.4,8.4,6.5,8.3,7.6]},
+{marca:'BMW',modelo:'S1000R',year:2024,seg:'Naked',cil:'999cc',pot:'165 CV',precio:'16.900',a:[7.7,7.2,9.2,5.7,9.3,6.9]},
+{marca:'Aprilia',modelo:'Tuono 660',year:2024,seg:'Naked',cil:'659cc',pot:'95 CV',precio:'10.200',a:[7.2,7.0,8.7,6.6,8.0,7.9]},
+{marca:'Aprilia',modelo:'Tuono V4 Factory',year:2024,seg:'Naked',cil:'1077cc',pot:'175 CV',precio:'22.400',a:[7.1,6.6,9.4,5.2,9.4,6.2]},
+{marca:'Husqvarna',modelo:'Vitpilen 401',year:2024,seg:'Naked',cil:'373cc',pot:'44 CV',precio:'6.400',a:[6.9,6.8,7.8,6.9,6.5,7.6]},
+{marca:'CFMoto',modelo:'700CL-X',year:2024,seg:'Naked',cil:'693cc',pot:'74 CV',precio:'7.700',a:[6.9,7.4,7.6,7.6,7.6,8.9]},
+{marca:'Yamaha',modelo:'YZF-R1',year:2024,seg:'Deportiva',cil:'998cc',pot:'200 CV',precio:'21.700',a:[8.2,5.2,9.6,5.6,9.6,7.2]},
+{marca:'Yamaha',modelo:'YZF-R7',year:2024,seg:'Deportiva',cil:'689cc',pot:'73 CV',precio:'9.700',a:[8.6,6.2,8.0,7.9,7.6,8.6]},
+{marca:'Honda',modelo:'CBR1000RR-R Fireblade',year:2024,seg:'Deportiva',cil:'999cc',pot:'217 CV',precio:'24.900',a:[8.4,5.0,9.6,5.4,9.7,6.7]},
+{marca:'Honda',modelo:'CBR650R',year:2024,seg:'Deportiva',cil:'649cc',pot:'95 CV',precio:'9.700',a:[9.0,6.3,8.1,7.8,8.0,8.3]},
+{marca:'Kawasaki',modelo:'Ninja ZX-10R',year:2024,seg:'Deportiva',cil:'998cc',pot:'203 CV',precio:'19.900',a:[8.1,5.1,9.5,5.6,9.6,7.4]},
+{marca:'Kawasaki',modelo:'Ninja ZX-6R',year:2024,seg:'Deportiva',cil:'636cc',pot:'129 CV',precio:'15.400',a:[8.1,5.6,8.9,6.5,8.7,7.3]},
+{marca:'Kawasaki',modelo:'Ninja 650',year:2024,seg:'Deportiva',cil:'649cc',pot:'68 CV',precio:'8.400',a:[8.4,6.8,7.6,8.0,7.2,8.5]},
+{marca:'Kawasaki',modelo:'Ninja 400',year:2024,seg:'Deportiva',cil:'399cc',pot:'45 CV',precio:'6.500',a:[8.4,6.6,7.5,8.0,6.4,8.3]},
+{marca:'Suzuki',modelo:'GSX-R1000',year:2024,seg:'Deportiva',cil:'999cc',pot:'202 CV',precio:'18.900',a:[8.3,5.2,9.3,5.7,9.5,7.6]},
+{marca:'KTM',modelo:'RC 390',year:2024,seg:'Deportiva',cil:'373cc',pot:'44 CV',precio:'6.800',a:[6.9,5.8,7.6,6.8,6.5,7.8]},
+{marca:'Ducati',modelo:'Panigale V2',year:2024,seg:'Deportiva',cil:'955cc',pot:'155 CV',precio:'18.400',a:[7.1,5.3,9.2,5.4,9.0,6.6]},
+{marca:'Ducati',modelo:'Panigale V4',year:2024,seg:'Deportiva',cil:'1103cc',pot:'216 CV',precio:'27.900',a:[7.0,4.9,9.7,4.8,9.8,5.7]},
+{marca:'BMW',modelo:'S1000RR',year:2024,seg:'Deportiva',cil:'999cc',pot:'210 CV',precio:'19.900',a:[7.8,5.3,9.5,5.5,9.7,7.1]},
+{marca:'Aprilia',modelo:'RS 660',year:2024,seg:'Deportiva',cil:'659cc',pot:'100 CV',precio:'11.700',a:[7.3,6.4,8.4,6.7,8.0,7.9]},
+{marca:'Aprilia',modelo:'RSV4 Factory',year:2024,seg:'Deportiva',cil:'1099cc',pot:'217 CV',precio:'26.000',a:[7.2,5.0,9.6,4.9,9.8,5.9]},
+{marca:'Harley-Davidson',modelo:'Sportster S',year:2024,seg:'Custom',cil:'1252cc',pot:'121 CV',precio:'17.400',a:[7.4,7.3,7.8,6.2,8.6,6.5]},
+{marca:'Harley-Davidson',modelo:'Street Bob 114',year:2024,seg:'Custom',cil:'1868cc',pot:'93 CV',precio:'19.800',a:[7.5,7.0,6.8,6.0,7.5,6.2]},
+{marca:'Harley-Davidson',modelo:'Road King',year:2024,seg:'Custom',cil:'1868cc',pot:'93 CV',precio:'26.900',a:[7.5,8.3,6.6,5.8,7.6,5.7]},
+{marca:'Harley-Davidson',modelo:'Fat Boy',year:2024,seg:'Custom',cil:'1868cc',pot:'93 CV',precio:'23.400',a:[7.5,7.4,6.9,5.9,7.6,5.9]},
+{marca:'Indian',modelo:'Scout',year:2024,seg:'Custom',cil:'1133cc',pot:'78 CV',precio:'13.900',a:[7.3,7.5,7.4,6.6,7.4,7.4]},
+{marca:'Indian',modelo:'Chief',year:2024,seg:'Custom',cil:'1917cc',pot:'111 CV',precio:'18.900',a:[7.3,7.8,7.2,6.1,7.9,6.6]},
+{marca:'Royal Enfield',modelo:'Meteor 350',year:2024,seg:'Custom',cil:'349cc',pot:'20 CV',precio:'4.700',a:[7.0,7.6,6.0,8.2,4.2,8.9]},
+{marca:'Royal Enfield',modelo:'Classic 350',year:2024,seg:'Custom',cil:'349cc',pot:'20 CV',precio:'4.900',a:[7.0,7.3,6.0,8.2,4.2,8.8]},
+{marca:'Royal Enfield',modelo:'Interceptor 650',year:2024,seg:'Custom',cil:'648cc',pot:'47 CV',precio:'6.700',a:[7.2,7.5,6.8,7.9,6.2,8.7]},
+{marca:'Royal Enfield',modelo:'Continental GT 650',year:2024,seg:'Custom',cil:'648cc',pot:'47 CV',precio:'6.900',a:[7.2,6.9,7.0,7.8,6.2,8.5]},
+{marca:'Honda',modelo:'Rebel 500',year:2024,seg:'Custom',cil:'471cc',pot:'46 CV',precio:'6.700',a:[9.0,7.2,6.5,8.4,6.0,8.2]},
+{marca:'Honda',modelo:'Rebel 1100',year:2024,seg:'Custom',cil:'1084cc',pot:'87 CV',precio:'11.900',a:[8.9,7.8,7.2,7.3,7.6,7.7]},
+{marca:'Kawasaki',modelo:'Vulcan S',year:2024,seg:'Custom',cil:'649cc',pot:'61 CV',precio:'8.400',a:[8.3,7.6,6.7,7.8,6.6,7.9]},
+{marca:'Moto Guzzi',modelo:'V7',year:2024,seg:'Custom',cil:'853cc',pot:'65 CV',precio:'9.400',a:[7.5,7.4,6.6,7.1,6.4,7.8]},
+{marca:'Triumph',modelo:'Bonneville T120',year:2024,seg:'Custom',cil:'1200cc',pot:'80 CV',precio:'13.700',a:[8.0,7.6,6.9,6.9,7.2,7.2]},
+{marca:'Triumph',modelo:'Speed Twin 1200',year:2024,seg:'Custom',cil:'1160cc',pot:'103 CV',precio:'14.700',a:[8.0,7.3,7.6,6.8,7.9,7.1]},
+{marca:'Triumph',modelo:'Scrambler 900',year:2024,seg:'Custom',cil:'900cc',pot:'65 CV',precio:'11.400',a:[8.0,7.4,7.0,7.2,6.6,7.4]},
+{marca:'Honda',modelo:'Gold Wing',year:2024,seg:'Touring',cil:'1833cc',pot:'125 CV',precio:'29.900',a:[8.7,9.6,7.0,5.7,8.5,6.0]},
+{marca:'BMW',modelo:'K1600 GT',year:2024,seg:'Touring',cil:'1649cc',pot:'160 CV',precio:'27.400',a:[7.9,9.4,7.3,5.4,9.0,5.8]},
+{marca:'Honda',modelo:'NT1100',year:2024,seg:'Touring',cil:'1084cc',pot:'102 CV',precio:'13.700',a:[8.9,8.6,6.8,7.3,8.0,8.0]},
+{marca:'Yamaha',modelo:'Tracer 9 GT+',year:2024,seg:'Touring',cil:'890cc',pot:'119 CV',precio:'14.900',a:[8.6,8.5,7.6,7.4,8.7,8.1]},
+{marca:'Yamaha',modelo:'Tracer 7',year:2024,seg:'Touring',cil:'689cc',pot:'73 CV',precio:'9.700',a:[8.6,8.0,7.0,8.0,7.6,8.6]},
+{marca:'Kawasaki',modelo:'Ninja 1000SX',year:2024,seg:'Touring',cil:'1043cc',pot:'142 CV',precio:'14.900',a:[8.2,7.8,8.0,7.0,8.7,7.8]},
+{marca:'BMW',modelo:'R1250 RT',year:2024,seg:'Touring',cil:'1254cc',pot:'136 CV',precio:'21.900',a:[7.8,9.2,6.9,5.9,8.6,6.3]},
+{marca:'Triumph',modelo:'Tiger Sport 660',year:2024,seg:'Touring',cil:'660cc',pot:'81 CV',precio:'9.900',a:[8.1,8.0,6.6,7.7,7.5,8.5]},
+{marca:'Yamaha',modelo:'NMAX 125',year:2024,seg:'Scooter',cil:'125cc',pot:'12 CV',precio:'3.700',a:[8.6,7.8,8.7,8.8,4.0,8.6]},
+{marca:'Honda',modelo:'PCX 125',year:2024,seg:'Scooter',cil:'125cc',pot:'12 CV',precio:'3.700',a:[9.0,7.8,8.6,8.9,4.0,8.5]},
+{marca:'Zontes',modelo:'368G',year:2024,seg:'Scooter',cil:'368cc',pot:'34 CV',precio:'6.700',a:[6.9,8.1,7.0,7.3,5.8,8.6]},
+{marca:'Sym',modelo:'Symphony 125',year:2024,seg:'Scooter',cil:'125cc',pot:'12 CV',precio:'3.100',a:[7.8,7.4,8.3,8.9,3.6,8.8]},
+{marca:'Honda',modelo:'Forza 125',year:2024,seg:'Scooter',cil:'125cc',pot:'12 CV',precio:'4.600',a:[8.9,8.1,8.0,8.3,4.0,8.0]},
+{marca:'Honda',modelo:'SH125i Scoopy',year:2024,seg:'Scooter',cil:'125cc',pot:'11 CV',precio:'3.400',a:[9.0,7.6,8.4,8.8,3.8,8.5]},
+{marca:'Honda',modelo:'ADV350',year:2024,seg:'Scooter',cil:'330cc',pot:'29 CV',precio:'7.400',a:[8.7,8.2,7.3,7.7,5.5,8.2]},
+{marca:'Yamaha',modelo:'X-Max 125',year:2024,seg:'Scooter',cil:'125cc',pot:'11 CV',precio:'4.900',a:[8.5,8.0,7.9,8.0,4.0,7.8]},
+{marca:'Kymco',modelo:'Agility S 125',year:2024,seg:'Scooter',cil:'125cc',pot:'9 CV',precio:'2.400',a:[8.0,7.2,8.5,9.0,3.5,8.9]},
+{marca:'Honda',modelo:'SH150i',year:2024,seg:'Scooter',cil:'153cc',pot:'14 CV',precio:'4.100',a:[9.0,7.9,8.2,8.6,4.2,8.2]},
+{marca:'Honda',modelo:'Forza 350',year:2024,seg:'Scooter',cil:'330cc',pot:'29 CV',precio:'7.900',a:[8.9,8.4,7.6,7.5,5.5,7.7]},
+{marca:'Yamaha',modelo:'X-Max 300',year:2024,seg:'Scooter',cil:'292cc',pot:'27 CV',precio:'6.900',a:[8.5,8.2,8.0,7.6,5.3,7.9]},
+{marca:'Vespa',modelo:'Primavera 125',year:2024,seg:'Scooter',cil:'125cc',pot:'11 CV',precio:'4.700',a:[7.8,7.3,7.8,7.6,3.8,7.0]},
+{marca:'Vespa',modelo:'GTS 300',year:2024,seg:'Scooter',cil:'278cc',pot:'24 CV',precio:'8.100',a:[7.8,8.0,7.3,7.2,5.0,6.8]},
+{marca:'Piaggio',modelo:'Beverly 300',year:2024,seg:'Scooter',cil:'278cc',pot:'27 CV',precio:'6.800',a:[7.8,8.3,7.2,7.4,5.3,7.8]},
+{marca:'Kymco',modelo:'AK550',year:2024,seg:'Scooter',cil:'550cc',pot:'53 CV',precio:'11.900',a:[7.9,8.3,7.6,6.8,6.8,7.3]},
+{marca:'Yamaha',modelo:'TMAX 560',year:2024,seg:'Scooter',cil:'562cc',pot:'47 CV',precio:'15.700',a:[8.4,8.4,7.6,6.5,6.5,6.9]},
+{marca:'Peugeot',modelo:'Django 125',year:2024,seg:'Scooter',cil:'125cc',pot:'11 CV',precio:'4.200',a:[7.5,7.5,7.6,7.6,3.8,7.4]},
+{marca:'Kawasaki',modelo:'KLR650',year:2024,seg:'Trail',cil:'652cc',pot:'41 CV',precio:'8.400',a:[8.2,7.0,8.2,8.3,5.5,7.9]},
+{marca:'Honda',modelo:'CRF300L Rally',year:2024,seg:'Trail',cil:'286cc',pot:'27 CV',precio:'7.400',a:[8.7,6.8,8.3,8.5,5.0,7.8]},
+{marca:'Yamaha',modelo:'Ténéré 700 World Raid',year:2024,seg:'Trail',cil:'689cc',pot:'72 CV',precio:'13.900',a:[8.8,7.7,9.2,7.9,7.6,8.0]},
+{marca:'Suzuki',modelo:'V-Strom 650',year:2024,seg:'Trail',cil:'645cc',pot:'71 CV',precio:'9.600',a:[8.5,7.7,7.0,8.1,7.0,8.3]},
+{marca:'BMW',modelo:'F800 GS',year:2023,seg:'Trail',cil:'798cc',pot:'94 CV',precio:'13.400',a:[7.6,8.0,7.8,6.4,7.8,7.1]},
+{marca:'Ducati',modelo:'DesertX Discovery',year:2024,seg:'Trail',cil:'937cc',pot:'110 CV',precio:'15.900',a:[7.2,7.5,8.8,6.0,8.2,7.1]},
+{marca:'Yamaha',modelo:'XSR900',year:2024,seg:'Naked',cil:'890cc',pot:'119 CV',precio:'11.600',a:[8.6,7.2,8.7,7.7,8.7,8.1]},
+{marca:'Kawasaki',modelo:'Z650RS',year:2024,seg:'Naked',cil:'649cc',pot:'68 CV',precio:'8.900',a:[8.4,7.4,7.5,8.0,7.3,8.2]},
+{marca:'Honda',modelo:'CB300R',year:2024,seg:'Naked',cil:'286cc',pot:'31 CV',precio:'5.400',a:[8.9,6.8,7.2,8.6,5.2,8.1]},
+{marca:'KTM',modelo:'125 Duke',year:2024,seg:'Naked',cil:'125cc',pot:'15 CV',precio:'4.700',a:[7.0,6.6,7.5,7.6,3.0,8.0]},
+{marca:'Yamaha',modelo:'MT-125',year:2024,seg:'Naked',cil:'125cc',pot:'15 CV',precio:'4.900',a:[8.6,6.8,7.4,8.4,3.0,8.2]},
+{marca:'Kawasaki',modelo:'Z900RS',year:2024,seg:'Naked',cil:'948cc',pot:'111 CV',precio:'13.400',a:[8.3,7.6,7.8,7.2,8.0,7.3]},
+{marca:'BMW',modelo:'R nineT',year:2024,seg:'Naked',cil:'1170cc',pot:'109 CV',precio:'17.900',a:[7.6,7.2,7.6,6.0,7.9,6.2]},
+{marca:'Suzuki',modelo:'GSX-R750',year:2023,seg:'Deportiva',cil:'750cc',pot:'148 CV',precio:'13.900',a:[8.2,5.8,8.8,6.8,8.6,7.6]},
+{marca:'Kawasaki',modelo:'Ninja ZX-4RR',year:2024,seg:'Deportiva',cil:'399cc',pot:'77 CV',precio:'10.900',a:[8.0,6.0,8.6,6.8,7.6,7.4]},
+{marca:'Honda',modelo:'CBR500R',year:2024,seg:'Deportiva',cil:'471cc',pot:'47 CV',precio:'7.400',a:[9.0,6.6,7.0,8.3,6.0,8.2]},
+{marca:'Harley-Davidson',modelo:'Low Rider S',year:2024,seg:'Custom',cil:'1868cc',pot:'105 CV',precio:'24.700',a:[7.5,7.2,7.4,5.9,7.9,6.0]},
+{marca:'Indian',modelo:'Sport Scout',year:2024,seg:'Custom',cil:'1250cc',pot:'105 CV',precio:'16.900',a:[7.3,7.4,7.6,6.4,7.7,7.1]},
+{marca:'Kawasaki',modelo:'Eliminator 450',year:2024,seg:'Custom',cil:'451cc',pot:'45 CV',precio:'6.700',a:[8.3,7.0,7.4,8.0,6.5,8.4]},
+{marca:'Royal Enfield',modelo:'Shotgun 650',year:2024,seg:'Custom',cil:'648cc',pot:'47 CV',precio:'7.400',a:[7.2,7.4,7.0,7.8,6.2,8.3]},
+{marca:'Kawasaki',modelo:'Versys 650 Grand Tourer',year:2024,seg:'Touring',cil:'649cc',pot:'67 CV',precio:'10.900',a:[8.3,8.2,6.5,7.9,6.8,8.0]},
+{marca:'Honda',modelo:'Gold Wing Tour',year:2024,seg:'Touring',cil:'1833cc',pot:'125 CV',precio:'33.500',a:[8.7,9.7,7.0,5.5,8.5,5.6]},
+{marca:'Vespa',modelo:'Elettrica',year:2024,seg:'Scooter',cil:'Eléctrico',pot:'7 CV',precio:'7.400',a:[7.6,7.5,7.8,7.8,4.0,5.8]},
+{marca:'SEAT',modelo:'MÓ 125',year:2024,seg:'Scooter',cil:'Eléctrico',pot:'9 CV',precio:'5.500',a:[7.2,7.6,7.9,8.0,4.0,6.6]},
+{marca:'Honda',modelo:'EM1 e:',year:2024,seg:'Scooter',cil:'Eléctrico',pot:'4 CV',precio:'2.700',a:[7.5,7.0,7.6,8.8,2.5,7.2]},
+{marca:'Piaggio',modelo:'MP3 300',year:2024,seg:'Scooter',cil:'Scooter',pot:'27 CV',precio:'9.700',a:[7.8,8.4,7.0,6.9,5.3,6.8]},
+{marca:'Kymco',modelo:'People S 125',year:2024,seg:'Scooter',cil:'125cc',pot:'12 CV',precio:'3.400',a:[7.9,7.6,7.8,8.6,3.8,8.2]},
+{marca:'BMW',modelo:'R1200 GS (2004-2012)',year:2008,seg:'Trail',cil:'1170cc',pot:'105 CV',precio:'7.500',a:[8.2,8.7,7.0,6.3,7.8,8.2]},
+{marca:'BMW',modelo:'R1150 GS',year:2001,seg:'Trail',cil:'1130cc',pot:'85 CV',precio:'5.200',a:[7.6,8.3,6.8,6.5,7.0,8.0]},
+{marca:'Honda',modelo:'Africa Twin XRV750',year:1996,seg:'Trail',cil:'742cc',pot:'61 CV',precio:'5.500',a:[9.2,7.8,8.3,8.0,6.8,8.7]},
+{marca:'Yamaha',modelo:'Super Ténéré XTZ750',year:1991,seg:'Trail',cil:'749cc',pot:'70 CV',precio:'6.200',a:[8.5,7.6,8.2,7.6,6.9,8.0]},
+{marca:'Triumph',modelo:'Tiger 900/955i clásica',year:1999,seg:'Trail',cil:'885cc',pot:'88 CV',precio:'3.800',a:[7.3,7.8,6.0,6.8,7.5,7.8]},
+{marca:'BMW',modelo:'R100 GS',year:1990,seg:'Trail',cil:'980cc',pot:'60 CV',precio:'6.800',a:[8.0,7.3,7.6,7.2,5.8,7.6]},
+{marca:'Honda',modelo:'Africa Twin CRF1000L',year:2017,seg:'Trail',cil:'998cc',pot:'95 CV',precio:'9.200',a:[8.9,8.0,8.0,7.5,8.2,8.0]},
+{marca:'Cagiva',modelo:'Elefant 900',year:1993,seg:'Trail',cil:'904cc',pot:'75 CV',precio:'7.200',a:[6.8,7.0,8.4,6.0,7.2,7.0]},
+{marca:'Honda',modelo:'Varadero XL1000V',year:2005,seg:'Trail',cil:'996cc',pot:'95 CV',precio:'4.200',a:[8.6,8.2,6.2,7.6,7.4,8.4]},
+{marca:'Yamaha',modelo:'XT660Z Ténéré',year:2011,seg:'Trail',cil:'660cc',pot:'48 CV',precio:'4.800',a:[8.3,7.2,7.8,8.0,5.8,8.3]},
+{marca:'BMW',modelo:'F800 GS (2008-2018)',year:2014,seg:'Trail',cil:'798cc',pot:'85 CV',precio:'6.900',a:[7.5,7.6,7.6,6.6,7.4,7.6]},
+{marca:'Suzuki',modelo:'V-Strom 1000 (2014-2019)',year:2016,seg:'Trail',cil:'1037cc',pot:'100 CV',precio:'6.400',a:[8.4,7.9,6.5,7.2,7.8,8.2]},
+{marca:'Honda',modelo:'Hornet 600 (2002-2006)',year:2004,seg:'Naked',cil:'599cc',pot:'95 CV',precio:'3.400',a:[8.6,6.8,7.8,8.2,7.4,8.7]},
+{marca:'Suzuki',modelo:'Bandit 600',year:2003,seg:'Naked',cil:'599cc',pot:'78 CV',precio:'2.900',a:[8.3,7.0,7.2,8.4,6.8,8.6]},
+{marca:'Suzuki',modelo:'Bandit 1200',year:2000,seg:'Naked',cil:'1157cc',pot:'98 CV',precio:'3.600',a:[8.2,7.2,7.8,7.8,8.0,8.3]},
+{marca:'Kawasaki',modelo:'Z750 (2004-2012)',year:2007,seg:'Naked',cil:'748cc',pot:'110 CV',precio:'3.300',a:[7.9,6.9,8.0,7.6,8.0,8.4]},
+{marca:'Yamaha',modelo:'Fazer 600/FZ6',year:2005,seg:'Naked',cil:'600cc',pot:'98 CV',precio:'3.200',a:[8.3,7.2,7.9,7.9,7.6,8.5]},
+{marca:'Yamaha',modelo:'FZ1 Fazer',year:2008,seg:'Naked',cil:'998cc',pot:'150 CV',precio:'4.400',a:[8.2,7.0,8.6,7.2,8.8,8.2]},
+{marca:'Triumph',modelo:'Speed Triple 955i',year:2001,seg:'Naked',cil:'955cc',pot:'118 CV',precio:'4.600',a:[7.2,6.6,8.8,6.2,8.6,7.6]},
+{marca:'Ducati',modelo:'Monster 696',year:2010,seg:'Naked',cil:'696cc',pot:'80 CV',precio:'4.200',a:[7.0,6.8,8.0,6.0,7.2,7.3]},
+{marca:'Ducati',modelo:'Monster 796',year:2012,seg:'Naked',cil:'803cc',pot:'87 CV',precio:'4.900',a:[7.1,6.9,8.2,6.1,7.6,7.4]},
+{marca:'Suzuki',modelo:'SV650 (clásica)',year:2005,seg:'Naked',cil:'645cc',pot:'72 CV',precio:'3.100',a:[8.4,7.0,8.0,8.2,7.2,8.8]},
+{marca:'Honda',modelo:'CB500 (pre-2019)',year:2015,seg:'Naked',cil:'471cc',pot:'47 CV',precio:'3.400',a:[8.9,7.0,6.8,8.5,6.0,8.4]},
+{marca:'Honda',modelo:'CBR600RR (2003-2006)',year:2005,seg:'Deportiva',cil:'599cc',pot:'118 CV',precio:'5.400',a:[8.0,5.4,9.0,6.4,8.8,7.9]},
+{marca:'Kawasaki',modelo:'Ninja ZX-9R',year:1998,seg:'Deportiva',cil:'899cc',pot:'143 CV',precio:'4.800',a:[7.6,5.2,9.0,6.0,9.0,7.8]},
+{marca:'Suzuki',modelo:'SV1000',year:2004,seg:'Deportiva',cil:'996cc',pot:'120 CV',precio:'4.100',a:[7.8,6.0,8.4,6.8,8.2,8.0]},
+{marca:'Yamaha',modelo:'YZF-R125',year:2024,seg:'Deportiva',cil:'125cc',pot:'15 CV',precio:'5.200',a:[8.6,6.4,7.4,8.4,3.2,7.9]},
+{marca:'Aprilia',modelo:'RS 125 (clásica)',year:2005,seg:'Deportiva',cil:'125cc',pot:'22 CV',precio:'3.200',a:[6.5,5.6,7.8,6.5,4.5,7.6]},
+{marca:'Derbi',modelo:'GPR 125',year:2010,seg:'Deportiva',cil:'125cc',pot:'15 CV',precio:'2.600',a:[6.8,5.8,7.2,7.2,3.2,7.9]},
+{marca:'Honda',modelo:'CBR125R',year:2012,seg:'Deportiva',cil:'125cc',pot:'13 CV',precio:'2.900',a:[8.5,6.2,6.6,8.4,2.8,7.8]},
+{marca:'Yamaha',modelo:'Virago 535',year:1995,seg:'Custom',cil:'535cc',pot:'46 CV',precio:'2.800',a:[7.8,7.6,6.2,7.6,4.8,7.6]},
+{marca:'Suzuki',modelo:'Intruder 1400',year:1998,seg:'Custom',cil:'1360cc',pot:'70 CV',precio:'3.600',a:[7.6,7.8,6.6,7.0,6.6,7.7]},
+{marca:'Honda',modelo:'Shadow 600',year:1999,seg:'Custom',cil:'583cc',pot:'38 CV',precio:'2.900',a:[8.6,7.4,6.2,8.0,4.8,7.8]},
+{marca:'Kawasaki',modelo:'Vulcan 900 Classic',year:2013,seg:'Custom',cil:'903cc',pot:'50 CV',precio:'5.400',a:[8.0,7.8,6.6,7.2,6.0,7.5]},
+{marca:'Yamaha',modelo:'XVS950 Bolt',year:2015,seg:'Custom',cil:'942cc',pot:'52 CV',precio:'6.900',a:[8.1,7.3,6.8,7.0,6.4,7.4]},
+{marca:'Honda',modelo:'ST1300 Pan European',year:2006,seg:'Touring',cil:'1261cc',pot:'125 CV',precio:'5.900',a:[8.7,9.0,6.6,6.8,8.2,8.0]},
+{marca:'Yamaha',modelo:'FJR1300',year:2010,seg:'Touring',cil:'1298cc',pot:'145 CV',precio:'6.800',a:[8.4,8.8,7.0,6.6,8.6,7.9]},
+{marca:'BMW',modelo:'K1200GT',year:2007,seg:'Touring',cil:'1157cc',pot:'152 CV',precio:'6.200',a:[7.6,8.9,6.8,5.9,8.6,7.2]},
+{marca:'Kawasaki',modelo:'GTR1400 Concours',year:2012,seg:'Touring',cil:'1352cc',pot:'155 CV',precio:'6.900',a:[8.0,8.6,6.9,6.4,8.7,7.6]},
+{marca:'Yamaha',modelo:'T-MAX 500 (clásico)',year:2008,seg:'Scooter',cil:'499cc',pot:'40 CV',precio:'4.400',a:[8.2,8.0,7.2,7.0,6.0,7.8]},
+{marca:'Honda',modelo:'Silver Wing 600',year:2009,seg:'Scooter',cil:'582cc',pot:'41 CV',precio:'3.900',a:[8.3,8.4,6.6,6.8,5.8,7.3]},
+{marca:'Gilera',modelo:'Runner 125 (clásico)',year:2005,seg:'Scooter',cil:'125cc',pot:'15 CV',precio:'1.900',a:[6.8,6.6,8.0,7.4,3.5,8.2]},
+{marca:'Aprilia',modelo:'SR 50 (clásico)',year:2004,seg:'Scooter',cil:'50cc',pot:'4 CV',precio:'1.400',a:[6.6,6.0,7.8,7.6,1.8,7.8]},
+{marca:'Peugeot',modelo:'Speedfight (clásico)',year:2006,seg:'Scooter',cil:'50cc',pot:'4 CV',precio:'1.300',a:[6.4,6.0,7.6,7.5,1.8,7.6]},
+{marca:'Derbi',modelo:'Variant Start',year:2008,seg:'Scooter',cil:'49cc',pot:'3.5 CV',precio:'1.200',a:[6.8,6.2,7.4,7.8,1.6,7.9]},
+{marca:'Piaggio',modelo:'X9 250',year:2005,seg:'Scooter',cil:'250cc',pot:'22 CV',precio:'3.400',a:[7.4,8.0,6.8,7.0,5.0,7.4]}
+];
+
+
+const SEGMENTOS = ['Trail','Naked','Deportiva','Custom','Touring','Scooter'];
+const ASPECT_BASE = ['Fiabilidad','Comodidad','Comportamiento','Mantenimiento','Prestaciones','Calidad-precio'];
+const DYNAMIC_LABEL = {Trail:'Off-road',Naked:'Agilidad',Deportiva:'Circuito',Custom:'Estabilidad',Touring:'Autopista',Scooter:'Ciudad'};
+function aspectLabel(seg,i){ return i===2 ? (DYNAMIC_LABEL[seg]||'Comportamiento') : ASPECT_BASE[i]; }
+
+const ASPECT_ICONS = [
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>',
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h1l1.5-4.5h11L19 17h1"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/><path d="M6 12.5 8 7h8l2 5.5"/></svg>',
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14a4 4 0 1 0-4-4"/><path d="M12 14 16 9"/><path d="M5 19a9 9 0 1 1 14 0"/></svg>',
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 1 1-5.4 5.4l-5 5V19h2.3l5-5a4 4 0 0 1 5.4-5.4Z"/><path d="m17 5 2 2"/></svg>',
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>',
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>',
+];
+
+
+MOTOS.forEach((m,i)=>m.id=i);
+const RUTAS = [{"zona": "España", "nombre": "Picos de Europa", "region": "Asturias · Cantabria · León", "km": "≈250 km (circular)", "epoca": "Mayo – octubre", "texto": "La gran vuelta del norte: Cangas de Onís, el Desfiladero de la Hermida siguiendo el río Deva, Potes, el puerto de San Glorio y Riaño. Curvas, montaña y pueblos de piedra en un solo día largo.", "datos": ["Desfiladero de la Hermida: 21 km", "San Glorio: 1.609 m"], "fuente": ["RACC", "https://www.racc.es/blog/moto/picos-de-europa-ruta-en-moto/"]}, {"zona": "España", "nombre": "Pueblos Blancos", "region": "Cádiz · Málaga", "km": "≈300 km en 2 días", "epoca": "Primavera y otoño", "texto": "Arcos de la Frontera, Grazalema, Zahara de la Sierra, Setenil, Olvera y Ronda. El plato fuerte es el Puerto de las Palomas, con pendientes fuertes y vistas al embalse de Zahara.", "datos": ["Puerto de las Palomas: 1.189 m", "Ojo: en Grazalema llueve mucho"], "fuente": ["Box Repsol", "https://www.boxrepsol.com/es/vive-tu-moto/ruta-en-moto-por-los-pueblos-blancos-cadiz/"]}, {"zona": "España", "nombre": "Transpirenaica", "region": "Del Cap de Creus a Hondarribia", "km": "De mar a mar · 4 días", "epoca": "Junio – septiembre", "texto": "Cruzar los Pirineos del Mediterráneo al Cantábrico, entrando y saliendo de Andorra y Francia. Puertos míticos uno detrás de otro.", "datos": ["Port d'Envalira: 2.409 m", "Tourmalet: 2.115 m", "Aubisque: 1.709 m"], "fuente": ["RACC", "https://www.racc.es/blog/moto/ruta-en-moto-por-los-pirineos-la-transpirenaica/"]}, {"zona": "España", "nombre": "Sa Calobra", "region": "Serra de Tramuntana · Mallorca", "km": "13 km · Ma-2141", "epoca": "Todo el año (mejor fuera de verano)", "texto": "Baja unos 700 metros hasta el mar a base de horquillas. En el Nus de sa Corbata la carretera pasa por encima de sí misma. La diseñó el ingeniero Antonio Parietti entre 1928 y 1935.", "datos": ["Desnivel: ≈700 m", "Nus de sa Corbata: km 3,3"], "fuente": ["Click Mallorca", "https://www.click-mallorca.com/blog/actividades/paisaje/carretera-la-calobra/"]}, {"zona": "España", "nombre": "Alto de Velefique", "region": "Sierra de los Filabres · Almería", "km": "26 km · AL-3102", "epoca": "Todo el año", "texto": "Le llaman el «Stelvio español»: una pared de curvas de herradura que sube hasta los 1.820 metros. Exigente pero sin necesitar ser piloto.", "datos": ["Cota máxima: 1.820 m"], "fuente": ["80 km/h", "https://80kmh.es/alto-de-velefique/"]}, {"zona": "España", "nombre": "Subida al Teide", "region": "Tenerife", "km": "TF-21 · La Orotava → Granadilla", "epoca": "Todo el año", "texto": "Del verde del valle a un paisaje lunar. Hacia el kilómetro 31 entras en el Parque Nacional del Teide a unos 2.000 metros, con el volcán delante.", "datos": ["Entrada al Parque: ≈2.000 m"], "fuente": ["Wikipedia", "https://es.wikipedia.org/wiki/TF-21"]}, {"zona": "Europa", "nombre": "Paso del Stelvio", "region": "Italia · Alpes", "km": "48 horquillas (vertiente norte)", "epoca": "Mayo – noviembre (según nieve)", "texto": "El puerto más famoso de los Alpes. Por la vertiente norte, 28 km con 48 curvas cerradas numeradas en piedras. Arriba, 2.757 metros.", "datos": ["Altitud: 2.757 m", "Vertiente norte: 28 km"], "fuente": ["Wikipedia", "https://en.wikipedia.org/wiki/Stelvio_Pass"]}, {"zona": "Europa", "nombre": "Grossglockner", "region": "Austria", "km": "48 km · 36 curvas", "epoca": "Principios de mayo – principios de noviembre", "texto": "Carretera alpina de peaje con vistas a la montaña más alta de Austria (3.798 m). Su punto más alto es el Hochtor.", "datos": ["Hochtor: 2.504 m", "Edelweiss-Spitze: 2.571 m"], "fuente": ["Grossglockner.at", "https://www.grossglockner.at/en"]}, {"zona": "Europa", "nombre": "Route des Grandes Alpes", "region": "Francia", "km": "720 km · 18 puertos", "epoca": "Junio – octubre", "texto": "De Thonon-les-Bains, junto al lago Lemán, hasta la Costa Azul cruzando los Alpes franceses de norte a sur. La carretera de la Bonette es de las más altas de Europa.", "datos": ["Bonette: 2.802 m"], "fuente": ["Wikipedia", "https://en.wikipedia.org/wiki/Route_des_Grandes_Alpes"]}, {"zona": "Europa", "nombre": "Transfăgărășan", "region": "Rumanía · Cárpatos", "km": "151 km (≈91 de montaña)", "epoca": "Tramo alto: finales de junio – 1 de noviembre", "texto": "La carretera de las películas: lazos imposibles subiendo hasta el lago Bâlea. Solo abre en verano por la nieve.", "datos": ["Cota máxima: 2.042 m"], "fuente": ["Munții Făgăraș", "https://muntii-fagaras.ro/en/transfagarasan"]}, {"zona": "Europa", "nombre": "N-222 del Duero", "region": "Portugal", "km": "27 km · 93 curvas", "epoca": "Primavera y otoño (vendimia)", "texto": "De Peso da Régua a Pinhão entre viñedos. En 2015 un estudio de Avis la eligió la mejor carretera del mundo para conducir.", "datos": ["93 curvas en 27 km"], "fuente": ["The Portugal News", "https://www.theportugalnews.com/news/portugal-home-to-worlds-best-road/34635"]}, {"zona": "Europa", "nombre": "Atlantic Ocean Road", "region": "Noruega", "km": "8,3 km · 8 puentes", "epoca": "Junio – agosto", "texto": "Corta pero única: salta de isla en isla sobre el Atlántico en Møre og Romsdal. Inaugurada en 1989.", "datos": ["Storseisundet: 260 m de puente"], "fuente": ["Wikipedia", "https://en.wikipedia.org/wiki/Atlantic_Ocean_Road"]}];
+const PAISES = [{"pais": "España", "porque": "Tenemos de todo: Pirineos, Picos de Europa, las curvas andaluzas y las islas, y un clima que deja rodar casi todo el año. Además, aquí se corren varios Grandes Premios de MotoGP.", "top": "Picos de Europa · Pueblos Blancos · Sa Calobra", "epoca": "Todo el año (el norte, de mayo a octubre)"}, {"pais": "Italia", "porque": "Los Alpes y los Dolomitas tienen los puertos más famosos del mundo, y entre curva y curva se come como en ningún sitio.", "top": "Stelvio (2.757 m) · Dolomitas", "epoca": "Junio – septiembre"}, {"pais": "Francia", "porque": "La Route des Grandes Alpes cruza el país de norte a sur por 18 puertos, y en el sur tienes los Pirineos franceses del Tour.", "top": "Route des Grandes Alpes · Tourmalet", "epoca": "Junio – septiembre"}, {"pais": "Portugal", "porque": "Al lado de casa y con carreteras de libro: la N-222 del Duero y la EN2, que cruza el país entero de Chaves a Faro (739 km).", "top": "N-222 · EN2, la «Ruta 66» portuguesa", "epoca": "Todo el año (mejor primavera y otoño)"}, {"pais": "Austria", "porque": "Carreteras alpinas perfectamente cuidadas y la Grossglockner, una de las grandes rutas de Europa.", "top": "Grossglockner (48 km, 36 curvas)", "epoca": "Mayo – octubre"}, {"pais": "Suiza", "porque": "Puedes encadenar varios puertos alpinos en un solo día, como Furka, Grimsel y Susten, con paisajes de postal.", "top": "Furka · Grimsel · Susten", "epoca": "Junio – septiembre"}, {"pais": "Noruega", "porque": "Fiordos, carreteras junto al mar y días de verano casi sin noche. Viaje de los que se cuentan.", "top": "Atlantic Ocean Road · Trollstigen", "epoca": "Junio – agosto"}, {"pais": "Rumanía", "porque": "Dos carreteras de leyenda en los Cárpatos: la Transfăgărășan y la Transalpina, que llega a 2.145 m y es la más alta del país.", "top": "Transfăgărășan · Transalpina", "epoca": "Julio – septiembre"}, {"pais": "Escocia", "porque": "La North Coast 500: 830 km de costa salvaje saliendo y volviendo a Inverness, con el puerto de Bealach na Bà.", "top": "North Coast 500", "epoca": "Mayo – septiembre"}];
+const NOTICIAS = [
+{"fecha":"29 nov 2026","cat":"MotoGP","titulo":"Márquez, campeón tras remontar 102 puntos","cifras":[["102","puntos remontados"],["+40","ventaja final"],["Aprilia","campeona de marcas"]],"texto":"Remontada récord. Bezzecchi, subcampeón; Martín, tercero. Márquez cierra en Valencia con un podio y se despide de MotoGP.","fuentes":[["MotoGP.com","https://www.motogp.com/es/news/2026/11/22/new-to-motogp-meet-marc-marquez-the-2026-world-champion/1184718"],["Crash.net","https://www.crash.net/motogp/results/1111302/1/valencia-final-2026-motogp-world-championship-standings"]]},
+{"fecha":"29 nov 2026","cat":"MotoGP","titulo":"Raúl Fernández cierra el año ganando en Cheste","texto":"Victoria en Valencia por delante de Márquez.","fuentes":[["MCNews","https://www.mcnews.com.au/2026-valencia-motogp-race-results/"]]},
+{"fecha":"1 dic 2026","cat":"Mercado moto","titulo":"La moto sube un 9 %: once meses seguidos al alza","texto":"22.678 matriculaciones en noviembre. El scooter tira del carro: +19,7 %.","fuentes":[["Panorama Motor","https://panoramamotor.com/las-matriculaciones-de-motos-y-vehiculos-ligeros-crecen-un-9-en-noviembre-segun-anesdor"]]},
+{"fecha":"nov 2026","cat":"Motos chinas","titulo":"China ya vende 7 de cada 10 motos en España","texto":"Siete de las diez más vendidas son chinas. Zontes llegó a adelantar a Honda en septiembre.","fuentes":[["Motorpasión Moto","https://www.motorpasionmoto.com/industria/oficial-china-se-ha-hecho-mercado-espanol-vende-7-cada-10-motos-han-pasado-a-honda"]]},
+{"fecha":"nov 2026","cat":"Motocross","titulo":"Herlings, campeón de MXGP en su primer año con Honda","texto":"Sexto título mundial, cerrado con dos carreras de margen.","fuentes":[["Speedweek","https://www.speedweek.com/en/a/motocross-wc-mxgp/afyon-jeffrey-herlings-honda-is-the-2026-mxgp-world-champion-ahead-of-schedule"]]},
+{"fecha":"nov 2026","cat":"Motocross","titulo":"Guillem Farrés, campeón del mundo de MX2","texto":"Primer título mundial para el piloto español.","fuentes":[["Wikipedia","https://en.wikipedia.org/wiki/2026_FIM_Motocross_World_Championship"]]},
+{"fecha":"1 dic 2026","cat":"Coches","titulo":"El coche crece un 9,9 % y el MG ZS es el más vendido","texto":"103.489 turismos en noviembre. MG, quinta marca con un +77,6 %.","fuentes":[["Coches y Concesionarios","https://www.cochesyconcesionarios.com/novedades/noticias_v2/12-2026-57031.html"]]},
+{"fecha":"1 dic 2026","cat":"Coches chinos","titulo":"BYD se dispara: +59 % y sexta marca de España","texto":"4.667 coches en noviembre.","fuentes":[["Press Digital","https://www.pressdigital.es/articulo/economia/2026-12-01/6116982-byd-vende-4667-coches-noviembre-duplica-matriculaciones-acumulado-ano"]]},
+{"fecha":"1 dic 2026","cat":"Eléctricos","titulo":"Récord de enchufables: casi uno de cada tres coches","texto":"31,8 % del mercado en noviembre, un 54 % más que hace un año.","fuentes":[["El Periódico de la Energía","https://elperiodicodelaenergia.com/ventas-coches-electricos-espana-noviembre-2026"]]},
+{"fecha":"nov 2026","cat":"Dakar","titulo":"El Dakar 2027 deja Arabia: sale de Portugal","texto":"Del Algarve a Marrakech, del 9 al 23 de enero.","fuentes":[["Actualidad Motor","https://www.actualidadmotor.com/dakar-2027-recorrido/"]]},
+{"fecha":"nov 2026","cat":"EICMA","titulo":"Africa Twin 1150, Himalayan 750 y la ofensiva china","texto":"Lo más visto en Milán: trail de media y gran cilindrada.","fuentes":[["Moto1Pro","https://www.moto1pro.com/actualidad/novedades-todas-las-motos-nuevas-del-salon-de-milan-eicma-2026"]]}
+];
+const AGENDA = [["9 ene", "Dakar 2027 · Prólogo en Loulé (Portugal)"], ["10 ene", "Dakar 2027 · Primera etapa"], ["23 ene", "Dakar 2027 · Llegada a Marrakech"]];
+const AGENDA_FUENTES = [["Actualidad Motor", "https://www.actualidadmotor.com/dakar-2027-recorrido/"]];
+
+/* ================= UTILIDADES ================= */
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = window.matchMedia('(hover:hover) and (pointer:fine)');
+const avg = a => a.reduce((x,y)=>x+y,0)/a.length;
+const fmt = n => (Math.round(n*10)/10).toFixed(1).replace('.',',');
+const priceNum = m => parseInt(String(m.precio).replace(/\./g,''),10) || 0;
+const powerNum = m => parseFloat(String(m.pot).replace(',','.')) || 0;
+const fullName = m => m.marca+' '+m.modelo;
+const colorFor = s => s>=8 ? 'var(--s-a)' : s>=7 ? 'var(--s-b)' : s>=5 ? 'var(--s-c)' : 'var(--s-d)';
+const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const BACK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>';
+const link = f => `<a href="${f[1]}" target="_blank" rel="noopener">${f[0]}</a>`;
+MOTOS.forEach(m=>{ m.score = avg(m.a); });
+function normalize(s){ return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''); }
+function match(m,q){ q=normalize(q.trim()); if(!q) return false; const hay=normalize(m.marca+' '+m.modelo+' '+m.seg); return q.split(/\s+/).every(t=>hay.includes(t)); }
+
+/* ================= RUTAS DE LA WEB (con historial: el botón atrás funciona) ================= */
+const PAGES = ['home','explorar','moto','rutas','paises','noticias','tienda'];
+const TITLES = {home:'TREMOTARD — toda moto tiene su nota', explorar:'Explorar motos · TREMOTARD', rutas:'Rutas en moto · TREMOTARD', paises:'Mejores países para ir en moto · TREMOTARD', noticias:'Noticias · TREMOTARD', tienda:'Tienda · TREMOTARD'};
+function parse(h){
+  h = decodeURIComponent((h||'').replace(/^#/,''));
+  const [p,arg] = h.split('/');
+  if(p==='moto' && MOTOS[+arg]) return {page:'moto', arg:+arg};
+  if(p==='explorar') return {page:'explorar', arg: SEGMENTOS.includes(arg) ? arg : 'Todas'};
+  if(['rutas','paises','noticias','tienda'].includes(p)) return {page:p};
+  return {page:'home'};
+}
+const toHash = r => r.page==='home' ? '' : r.page==='moto' ? 'moto/'+r.arg : r.page==='explorar' && r.arg && r.arg!=='Todas' ? 'explorar/'+r.arg : r.page;
+let current = null;
+/* historial seguro: en vistas previas o al abrir el archivo en local el navegador puede bloquear el historial */
+function hist(method, state, url){
+  try { url === undefined ? history[method](state, '') : history[method](state, '', url); return true; }
+  catch(e){ try { history[method](state, ''); } catch(e2){} return false; }
+}
+
+function go(hash, opts={}){
+  const r = parse(hash);
+  const h = toHash(r);
+  if(current && toHash(current)===h && !opts.force) { window.scrollTo({top:0,behavior:REDUCED?'auto':'smooth'}); return; }
+  hist('replaceState', {...(history.state||{}), y: window.scrollY});
+  hist('pushState', {y:0, h}, h ? '#'+h : location.pathname + location.search);
+  transition(()=>{ render(r); window.scrollTo(0,0); });
+}
+function transition(fn){
+  if(document.startViewTransition && !REDUCED){ document.startViewTransition(fn); }
+  else fn();
+}
+window.addEventListener('popstate', e=>{
+  const fromState = e.state && typeof e.state.h === 'string';
+  const r = parse(fromState ? e.state.h : location.hash);
+  const y = (e.state && e.state.y) || 0;
+  const canon = toHash(r);
+  if(decodeURIComponent(location.hash.replace(/^#/,'')) !== canon) hist('replaceState', {y, h:canon}, canon ? '#'+canon : location.pathname + location.search);
+  transition(()=>{ render(r); window.scrollTo(0,y); });
+});
+
+function render(r){
+  current = r;
+  closeAllSuggest();
+  PAGES.forEach(p=>$('#'+p).classList.toggle('on', p===r.page));
+  document.body.classList.toggle('is-home', r.page==='home');
+  const sec = r.page==='moto' ? 'explorar' : r.page;
+  $$('[data-sec]').forEach(b=>{ if(b.dataset.sec===sec) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); });
+  moveIndicator();
+  $('#themeColor').setAttribute('content', (r.page==='home' || r.page==='moto') ? '#00302A' : '#FFFFFF');
+  if(r.page==='explorar') renderExplorar(r.arg);
+  if(r.page==='moto') renderMoto(r.arg);
+  if(r.page==='rutas') renderRutas();
+  if(r.page==='paises') renderPaises();
+  if(r.page==='noticias') renderNoticias();
+  if(r.page==='tienda') renderTienda();
+  document.title = r.page==='moto' ? fullName(MOTOS[r.arg])+' · Nota TREMOTARD' : TITLES[r.page];
+  onScroll();
+}
+function moveIndicator(){
+  const ind = $('.nav .ind'); const b = $('.nav button[aria-current="page"]');
+  if(!b){ ind.style.opacity = 0; return; }
+  ind.style.width = (b.offsetWidth - 24) + 'px';
+  ind.style.transform = `translateX(${b.offsetLeft + 12}px)`;
+  ind.style.opacity = 1;
+}
+window.addEventListener('resize', moveIndicator);
+document.addEventListener('click', e=>{
+  const t = e.target.closest('[data-go]');
+  if(t){ e.preventDefault(); go(t.dataset.go); }
+});
+function onScroll(){ document.body.classList.toggle('scrolled', window.scrollY > 30); }
+window.addEventListener('scroll', onScroll, {passive:true});
+
+/* ================= BUSCADOR (portada y barra superior) ================= */
+const searches = [];
+function makeSearch(input, list){
+  let sel = -1, items = [];
+  function close(){ list.hidden = true; list.innerHTML=''; sel=-1; input.setAttribute('aria-expanded','false'); }
+  function paint(){
+    $$('#'+list.id+' .s-item').forEach((el,i)=>el.setAttribute('aria-selected', i===sel ? 'true':'false'));
+    const el = list.children[sel]; if(el && el.scrollIntoView) el.scrollIntoView({block:'nearest'});
+  }
+  function update(){
+    const v = input.value;
+    if(!v.trim()){ close(); return; }
+    items = MOTOS.filter(m=>match(m,v)).sort((a,b)=>b.score-a.score).slice(0,8);
+    sel = -1;
+    list.innerHTML = items.length ? items.map(m=>`
+      <button class="s-item" role="option" aria-selected="false" data-id="${m.id}">
+        <span><span class="s-name">${fullName(m)}</span><br><span class="s-seg">${m.seg} · ${m.year}</span></span>
+        <span class="s-score" style="color:${colorFor(m.score)}">${fmt(m.score)}</span>
+      </button>`).join('') : `<div class="s-empty">Todavía no tenemos «${v.replace(/[<>]/g,'')}». Prueba con otra marca o modelo.</div>`;
+    list.hidden = false; input.setAttribute('aria-expanded','true');
+  }
+  function pick(id){ input.value=''; close(); input.blur(); go('moto/'+id); }
+  input.addEventListener('input', update);
+  input.addEventListener('focus', ()=>{ if(input.value.trim()) update(); });
+  input.addEventListener('keydown', e=>{
+    if(e.key==='ArrowDown' && items.length){ e.preventDefault(); sel = (sel+1) % items.length; paint(); }
+    else if(e.key==='ArrowUp' && items.length){ e.preventDefault(); sel = (sel-1+items.length) % items.length; paint(); }
+    else if(e.key==='Enter'){ e.preventDefault(); if(items.length) pick(items[sel>=0?sel:0].id); }
+    else if(e.key==='Escape'){ close(); input.blur(); }
+  });
+  list.addEventListener('pointerdown', e=>e.preventDefault());
+  list.addEventListener('click', e=>{ const b = e.target.closest('.s-item'); if(b) pick(+b.dataset.id); });
+  input.addEventListener('blur', ()=>setTimeout(close,120));
+  searches.push({close});
+}
+function closeAllSuggest(){ searches.forEach(s=>s.close()); }
+makeSearch($('#q'), $('#s1'));
+makeSearch($('#q2'), $('#s2'));
+$$('.hints button').forEach(b=>b.addEventListener('click',()=>{ const q=$('#q'); q.value=b.dataset.try; q.dispatchEvent(new Event('input')); q.focus(); }));
+
+/* ================= PORTADA ================= */
+$('#hchips').innerHTML = SEGMENTOS.map(s=>`<button class="hchip" data-go="explorar/${s}">${s}</button>`).join('');
+$('#stMotos').textContent = MOTOS.length; $('#stRutas').textContent = RUTAS.length; $('#stPaises').textContent = PAISES.length;
+
+/* ================= EXPLORAR ================= */
+let sortBy = 'nota';
+function mcard(m,i){
+  const c = colorFor(m.score);
+  return `<button class="mcard reveal" style="--i:${Math.min(i,14)}" data-go="moto/${m.id}">
+    <span class="eyebrow">${m.seg} · ${m.year}</span>
+    <span class="mc-name">${fullName(m)}</span>
+    <span class="mc-foot"><span class="mc-price">desde ${m.precio} €</span><span class="mc-score" style="color:${c}">${fmt(m.score)}</span></span>
+    <span class="mc-bar"><i style="width:${m.score*10}%;background:${c}"></i></span>
+  </button>`;
+}
+function renderExplorar(seg){
+  seg = seg || 'Todas';
+  $('#segChips').innerHTML = ['Todas',...SEGMENTOS].map(s=>`<button class="fchip" aria-pressed="${s===seg}" data-seg="${s}">${s}</button>`).join('');
+  $('#sortSel').value = sortBy;
+  let list = seg==='Todas' ? MOTOS.slice() : MOTOS.filter(m=>m.seg===seg);
+  const sorters = {nota:(a,b)=>b.score-a.score, 'precio-asc':(a,b)=>priceNum(a)-priceNum(b), 'precio-desc':(a,b)=>priceNum(b)-priceNum(a), potencia:(a,b)=>powerNum(b)-powerNum(a)};
+  list.sort(sorters[sortBy]);
+  $('#mCount').textContent = `${list.length} moto${list.length===1?'':'s'}${seg==='Todas'?' analizadas':' en '+seg.toLowerCase()}`;
+  $('#mGrid').innerHTML = list.map(mcard).join('');
+}
+$('#segChips').addEventListener('click', e=>{
+  const b = e.target.closest('.fchip'); if(!b) return;
+  const seg = b.dataset.seg; const h = seg==='Todas' ? 'explorar' : 'explorar/'+seg;
+  hist('replaceState', {y:0, h}, '#'+h); current = {page:'explorar', arg:seg};
+  renderExplorar(seg);
+});
+$('#sortSel').addEventListener('change', e=>{ sortBy = e.target.value; renderExplorar(current && current.arg); });
+
+/* ================= FICHA DE MOTO ================= */
+function renderMoto(id){
+  const m = MOTOS[id], score = m.score, col = colorFor(score);
+  let bi=0, wi=0; m.a.forEach((v,i)=>{ if(v>m.a[bi]) bi=i; if(v<m.a[wi]) wi=i; });
+  const R=76, C=2*Math.PI*R;
+  $('#mHead').innerHTML = `<div class="wrap">
+    <button class="back" id="backBtn">${BACK}Volver</button>
+    <div class="mh-grid">
+      <div class="reveal">
+        <div class="eyebrow">${m.seg} · ${m.year}</div>
+        <h2 class="mh-name">${fullName(m)}</h2>
+        <p class="mh-meta">Nota TREMOTARD basada en 6 aspectos adaptados a su categoría</p>
+        <div class="verdict">
+          <span class="pill"><i style="background:var(--s-a)"></i>Brilla en ${aspectLabel(m.seg,bi).toLowerCase()}</span>
+          <span class="pill"><i style="background:var(--s-d)"></i>Flojea en ${aspectLabel(m.seg,wi).toLowerCase()}</span>
+        </div>
+      </div>
+      <div class="reveal" style="--i:2">
+        <div class="ring">
+          <svg width="176" height="176" viewBox="0 0 176 176" aria-hidden="true">
+            <circle cx="88" cy="88" r="${R}" fill="none" style="stroke:var(--track)" stroke-width="12"/>
+            <circle id="ringFill" cx="88" cy="88" r="${R}" fill="none" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}"
+              style="stroke:${col};transition:stroke-dashoffset 1.3s cubic-bezier(.2,.8,.2,1) .15s"/>
+          </svg>
+          <div class="ring-c"><div class="ring-num" style="color:${col}" id="ringNum">0,0</div><div class="ring-max">/ 10</div></div>
+        </div>
+        <div class="ring-lab">Nota media</div>
+      </div>
+    </div></div>`;
+  const aspects = ASPECT_BASE.map((_,i)=>{ const v=m.a[i], c=colorFor(v); return `
+    <div class="asp"><div class="asp-l"><span style="color:${c}">${ASPECT_ICONS[i]}</span>${aspectLabel(m.seg,i)}</div>
+    <div class="track"><div class="fill" data-w="${v*10}" style="background:${c}"></div></div>
+    <div class="asp-s" style="color:${c}">${fmt(v)}</div></div>`; }).join('');
+  const specs = [['Cilindrada',m.cil],['Potencia',m.pot],['Categoría',m.seg],['Desde',m.precio+' €']]
+    .map(([k,v],i)=>`<div class="spec reveal" style="--i:${i+3}"><div class="spec-k">${k}</div><div class="spec-v">${v}</div></div>`).join('');
+  const sim = MOTOS.filter(x=>x.seg===m.seg && x.id!==m.id).sort((a,b)=>Math.abs(a.score-score)-Math.abs(b.score-score)).slice(0,4);
+  $('#mBody').innerHTML = `
+    <h3 class="block-title reveal">Cómo puntúa</h3>
+    <div class="aspects reveal" style="--i:1">${aspects}</div>
+    <div class="specs">${specs}</div>
+    ${sim.length ? `<div class="similar"><h3 class="block-title reveal">Motos parecidas</h3><div class="mgrid">${sim.map(mcard).join('')}</div></div>` : ''}
+    <p class="note">Nota calculada sobre ficha técnica real y reputación de fiabilidad y mantenimiento documentada por marca y modelo. Iremos afinando con datos de la comunidad y de uso real.</p>`;
+  $('#backBtn').addEventListener('click', ()=>{ if(window.__navCount>0) history.back(); else go('explorar/'+m.seg); });
+  const off = C*(1-score/10);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    const rf=$('#ringFill'); if(rf) rf.style.strokeDashoffset = off;
+    $$('#mBody .fill').forEach(f=>{ f.style.width = f.dataset.w+'%'; });
+    countUp($('#ringNum'), score);
+  }));
+}
+function countUp(el, to){
+  if(REDUCED){ el.textContent = fmt(to); return; }
+  const t0 = performance.now(), d = 1100;
+  (function step(t){ const k=Math.min(1,(t-t0)/d), e=1-Math.pow(1-k,3); el.textContent = fmt(to*e); if(k<1) requestAnimationFrame(step); })(t0);
+}
+
+/* ================= RUTAS ================= */
+let rutaZona = 'Todas';
+function roadSVG(seed){
+  let s = seed*7919 + 17; const rnd = ()=>{ s = (s*9301 + 49297) % 233280; return s/233280; };
+  const W=320, H=84, n=6, pts=[];
+  for(let i=0;i<=n;i++) pts.push([16 + i*(W-32)/n, H/2 + (rnd()-.5)*(H-28)]);
+  let d = `M${pts[0][0]},${pts[0][1].toFixed(1)}`;
+  for(let i=0;i<n;i++){
+    const p0=pts[i-1]||pts[i], p1=pts[i], p2=pts[i+1], p3=pts[i+2]||p2;
+    const c1=[p1[0]+(p2[0]-p0[0])/6, p1[1]+(p2[1]-p0[1])/6], c2=[p2[0]-(p3[0]-p1[0])/6, p2[1]-(p3[1]-p1[1])/6];
+    d += ` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
+  }
+  const a=pts[0], b=pts[n];
+  return `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path class="base" d="${d}"/><path class="draw" pathLength="1" d="${d}"/><circle class="dot" cx="${a[0]}" cy="${a[1].toFixed(1)}" r="5"/><circle class="dot2" cx="${b[0]}" cy="${b[1].toFixed(1)}" r="5"/></svg>`;
+}
+function renderRutas(){
+  $('#rChips').innerHTML = ['Todas','España','Europa'].map(z=>`<button class="fchip" aria-pressed="${z===rutaZona}" data-z="${z}">${z}</button>`).join('');
+  const list = rutaZona==='Todas' ? RUTAS : RUTAS.filter(r=>r.zona===rutaZona);
+  const sorted = list.map(r=>({r, o:RUTA_OP[r.nombre]})).filter(x=>x.o).map(x=>({...x, n:rutaNota(x.o)})).sort((a,b)=>b.n-a.n);
+  $('#rGrid').innerHTML = sorted.map(({r,o,n},i)=>`
+    <article class="card rcard reveal" style="--i:${i}">
+      <div class="rc-top">
+        <div class="rc-id"><div class="eyebrow">${r.zona} · ${r.region}</div><h3 class="card-t">${r.nombre}</h3></div>
+        <div class="rc-score" style="--c:${colorFor(n)}"><b>${fmt(n)}</b><small>/10</small></div>
+      </div>
+      <p class="rc-verdict">${o.v}</p>
+      <div class="rc-bars">${RUTA_ASP.map(([k,l])=>`<div class="rc-bar"><span>${l}</span><div class="track"><div class="fill" data-w="${o[k]*10}" style="background:${colorFor(o[k])}"></div></div><b>${o[k]}</b></div>`).join('')}</div>
+      <ul class="rc-pc"><li class="pro">${o.pro}</li><li class="con">${o.con}</li></ul>
+      <p class="rc-meta">${r.km} · ${r.epoca}</p>
+      <p class="src">Opiniones: ${o.src}</p>
+    </article>`).join('');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>$$('#rGrid .fill').forEach(f=>{ f.style.width=f.dataset.w+'%'; })));
+}
+/* Nota de cada ruta: resumen de opiniones de moteros (foros, Best Biking Roads, MotorcycleRoads, Komoot y prensa de motos).
+   Curvas 35 % · Paisaje 30 % · Tranquilidad (poco tráfico) 20 % · Asfalto 15 % */
+const RUTA_ASP = [['cu','Curvas'],['pa','Paisaje'],['tr','Tranquilidad'],['as','Asfalto']];
+const rutaNota = o => Math.round((o.cu*.35 + o.pa*.30 + o.tr*.20 + o.as*.15)*10)/10;
+const RUTA_OP = {
+  'Transpirenaica':{cu:9,pa:10,tr:7,as:7,v:'La mejor para varios días: de mar a mar enlazando puertos.',pro:'Decenas de puertos seguidos y paisaje cambiante.',con:'Algunos tramos secundarios rotos: mejor con trail.',src:'guías y foros de rutas por Pirineos'},
+  'Picos de Europa':{cu:9,pa:10,tr:6,as:8,v:'Curvas y montaña de primera en un solo día.',pro:'La Hermida, San Glorio y Riaño: no sobra un kilómetro.',con:'La N-621 por La Hermida es estrecha y pegada al río: sin prisa.',src:'MyRoute, Motorrad y guías de la zona'},
+  'Grossglockner':{cu:8,pa:10,tr:6,as:10,v:'De las pocas famosas que cumplen lo que promete.',pro:'Asfalto impecable y pensado para motos.',con:'Peaje caro y lleno en verano: abre a las 5:00, madruga.',src:'Best Biking Roads, TripAdvisor y web oficial'},
+  'Route des Grandes Alpes':{cu:9,pa:9,tr:6,as:8,v:'El viaje alpino por excelencia: 3–4 días de puertos.',pro:'Iseran, Galibier y Bonette, uno detrás de otro.',con:'Entre los puertos top hay tramos normales; agosto, lleno.',src:'Bennetts, Best Biking Roads y diarios de ruta'},
+  'Alto de Velefique':{cu:9,pa:8,tr:10,as:6,v:'Horquillas de Alpes, casi sin nadie.',pro:'Carretera tranquila y curvas que enganchan.',con:'Estrecha, firme rugoso, sin servicios y fría arriba.',src:'Komoot, Wanderlog y blogs moteros'},
+  'Pueblos Blancos':{cu:8,pa:8,tr:8,as:7,v:'Puertos de sierra tranquilos y pueblos para parar.',pro:'Puerto de las Palomas y Ronda: curvas con vistas.',con:'Grazalema: mucha lluvia y firme húmedo.',src:'Box Repsol y foros de moteros'},
+  'Subida al Teide':{cu:7,pa:10,tr:6,as:9,v:'Paisaje lunar y buen asfalto todo el año.',pro:'Subir de la costa a 2.000 m en una mañana.',con:'Curvas más abiertas que técnicas; coches de turistas.',src:'guías y opiniones de viajeros'},
+  'Sa Calobra':{cu:10,pa:10,tr:3,as:8,v:'Espectacular, pero solo si la pillas vacía.',pro:'El Nus de sa Corbata es único en Europa.',con:'Autobuses, coches de alquiler y ciclistas: atascos en temporada.',src:'Última Hora, Majorca Daily Bulletin y guías'},
+  'Transfăgărășan':{cu:9,pa:10,tr:4,as:6,v:'Brutal de ver; mejor entre semana.',pro:'Zigzag final hacia la cima muy divertido.',con:'Firme malo al sur y atascos en finde. La Transalpina, más tranquila.',src:'Horizons Unlimited y Best Biking Roads'},
+  'N-222 del Duero':{cu:7,pa:9,tr:7,as:8,v:'Bonita, pero su fama viene de un anuncio.',pro:'Viñedos del Duero en cada curva.',con:'Para curvear, hay carreteras cercanas mejores.',src:'Best Biking Roads y prensa de motos'},
+  'Paso del Stelvio':{cu:7,pa:10,tr:3,as:7,v:'Mítico, pero muchos lo ven sobrevalorado.',pro:'Las vistas de las 48 horquillas no tienen rival.',con:'Horquillas muy cerradas y tráfico: sube al amanecer.',src:'Carole Nash, Rider Magazine y foros'},
+  'Atlantic Ocean Road':{cu:3,pa:9,tr:5,as:9,v:'Para verla, no para tumbar.',pro:'Puentes sobre el mar: foto de las que no se olvidan.',con:'Solo 8 km y casi sin curvas.',src:'Adventure Bike Rider y Pirelli'}
+};
+$('#rChips').addEventListener('click', e=>{ const b=e.target.closest('.fchip'); if(!b) return; rutaZona=b.dataset.z; renderRutas(); });
+
+/* ================= PAÍSES ================= */
+function renderPaises(){
+  $('#pGrid').innerHTML = PAISES.map((p,i)=>`
+    <article class="card pcard reveal ${i===0?'first':''}" style="--i:${i}">
+      <div class="rank">${String(i+1).padStart(2,'0')}</div>
+      <h3 class="pname">${p.pais}</h3>
+      <div><p class="card-p">${p.porque}</p>
+      <dl class="meta" style="margin-top:12px"><dt>Imprescindible</dt><dd>${p.top}</dd><dt>Cuándo ir</dt><dd>${p.epoca}</dd></dl></div>
+    </article>`).join('');
+}
+
+/* ================= NOTICIAS ================= */
+function renderNoticias(){
+  const [lead, ...rest] = NOTICIAS;
+  const src = n => n.fuentes.map(link).join(' · ');
+  $('#nLead').innerHTML = `
+    <div class="kicker"><span>${lead.cat}</span><time>${lead.fecha}</time></div>
+    <h2>${lead.titulo}</h2>
+    <p class="dek">${lead.texto}</p>
+    ${lead.cifras ? `<div class="figs">${lead.cifras.map(c=>`<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join('')}</div>` : ''}
+    <p class="by">Fuentes: ${src(lead)}</p>`;
+  $('#nSide').innerHTML = rest.map((n,i)=>`
+    <article class="story reveal" style="--i:${i+3}">
+      <div class="kicker"><span>${n.cat}</span><time>${n.fecha}</time></div>
+      <h3>${n.titulo}</h3><p>${n.texto}</p><p class="by">Fuente: ${src(n)}</p>
+    </article>`).join('');
+  const heads = NOTICIAS.map(n=>`<span>${n.titulo}</span>`).join('');
+  $('#tk').innerHTML = heads + heads;
+  $('#ag').innerHTML = AGENDA.map(a=>`<div><b>${a[0]}</b><span>${a[1]}</span></div>`).join('');
+  $('#agSrc').innerHTML = 'Fuentes: ' + AGENDA_FUENTES.map(link).join(' · ');
+}
+
+/* ================= TIENDA =================
+   Para añadir o quitar productos, edita esta lista. Las fotos van en tienda/img/.
+   Las camisas se añaden igual, con tipo:'camisa'. */
+const PEDIDOS_IG = 'https://ig.me/m/tremotard';
+const TALLAS = ['S','M','L','XL','XXL'];
+const PRODUCTOS = [
+  {id:'F02', tipo:'camiseta', nombre:'Pecho derecho', desc:'Símbolo pequeño en verde, en el pecho derecho. Se ve menos y por eso llama más.', precio:29, foto:'tienda/img/F02.jpg'},
+  {id:'F05', tipo:'camiseta', nombre:'Símbolo y firma', desc:'Símbolo en el pecho con TREMOTARD en pequeño debajo, en verde.', precio:29, foto:'tienda/img/F05.jpg'},
+  {id:'F12', tipo:'camiseta', nombre:'Manga', desc:'Símbolo en el pecho y TRMD en la manga. El detalle de las buenas marcas.', precio:29, foto:'tienda/img/F12.jpg'},
+  {id:'F15', tipo:'camiseta', nombre:'Racing line', desc:'Frase fina encima y logo completo debajo, como un dorsal de carreras.', precio:29, foto:'tienda/img/F15.jpg'},
+  {id:'F20', tipo:'camiseta', nombre:'Firma en el bajo', desc:'Logo completo, símbolo y TREMOTARD, junto al dobladillo. Discreta y con clase.', precio:29, foto:'tienda/img/F20.jpg'},
+  {id:'F21', tipo:'camiseta', nombre:'Bajo que sube', desc:'Símbolo en el bajo y TREMOTARD subiendo en vertical desde ahí.', precio:29, foto:'tienda/img/F21.jpg'},
+];
+const GRUPOS = [
+  {tipo:'camiseta', titulo:'Camisetas', intro:'Algodón, corte regular. Diseños limpios, con el símbolo como protagonista.'},
+  {tipo:'camisa', titulo:'Camisas', intro:'Para bajarte de la moto y seguir con la ruta.'},
+];
+const tallaSel = {};
+function renderTienda(){
+  const card = (p,i)=>{
+    const t = tallaSel[p.id];
+    return `<article class="card reveal" style="--i:${Math.min(i,8)}">
+      <img class="pimg" src="${p.foto}" alt="${p.nombre}" loading="lazy" />
+      <div class="card-b">
+        <h4 class="card-t">${p.nombre}</h4>
+        <p class="card-p">${p.desc}</p>
+        <div class="price">${p.precio} €</div>
+        <div class="sizes" role="group" aria-label="Talla de ${p.nombre}">${TALLAS.map(s=>`<button type="button" data-p="${p.id}" data-t="${s}" aria-pressed="${t===s}">${s}</button>`).join('')}</div>
+        <a class="buy" href="${PEDIDOS_IG}" target="_blank" rel="noopener">${t?`Pedir talla ${t} por Instagram`:'Pedir por Instagram'}</a>
+      </div></article>`;
+  };
+  $('#tBody').innerHTML = GRUPOS.map(g=>{
+    const items = PRODUCTOS.filter(p=>p.tipo===g.tipo);
+    return `<section class="tgroup"><h3>${g.titulo}</h3><p>${g.intro}</p>${items.length
+      ? `<div class="tgrid">${items.map(card).join('')}</div>`
+      : `<div class="soon"><b>Muy pronto</b>Estamos terminando las ${g.titulo.toLowerCase()}. Síguenos en <a href="https://www.instagram.com/tremotard/" target="_blank" rel="noopener">Instagram</a> para enterarte el primero.</div>`}</section>`;
+  }).join('') + `<div class="thow">
+    <div><b>1 · Elige</b><span>Escoge el diseño y tu talla.</span></div>
+    <div><b>2 · Escríbenos</b><span>El botón abre nuestro chat de Instagram: dinos el nombre del diseño y tu talla.</span></div>
+    <div><b>3 · Paga y listo</b><span>Te confirmamos precio final, pago y envío por mensaje.</span></div></div>
+    <p class="note">Las fotos son montajes digitales del diseño; la prenda real puede variar ligeramente.</p>`;
+}
+document.addEventListener('click', e=>{
+  const b = e.target.closest('.sizes button');
+  if(!b) return;
+  tallaSel[b.dataset.p] = tallaSel[b.dataset.p]===b.dataset.t ? undefined : b.dataset.t;
+  const y = window.scrollY; renderTienda(); window.scrollTo(0,y);
+});
+
+/* ================= ARRANQUE ================= */
+window.__navCount = 0;
+const _push = history.pushState.bind(history);
+history.pushState = function(){ const r = _push.apply(history, arguments); window.__navCount++; return r; };
+window.addEventListener('popstate', ()=>{ window.__navCount = Math.max(0, window.__navCount-1); });
+try { if('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch(e){}
+const first = parse(location.hash), canon = toHash(first);
+hist('replaceState', {y:0, h:canon}, canon ? '#'+canon : location.pathname + location.search);
+render(first);
+</script>
+</body>
+</html>
