@@ -387,13 +387,13 @@ body.is-home .foot{display:none}
 .nav .nav-shop{color:#fff;background:var(--metal);box-shadow:var(--metal-sheen);font-weight:600;margin-right:8px}
 .nav .nav-shop[aria-current="page"]{color:#fff}
 @media(hover:hover) and (pointer:fine){ .nav .nav-shop:hover{filter:brightness(1.12)} }
-.drop{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px;width:100%;max-width:760px;margin:0 auto 34px;padding:26px 24px 26px 30px;text-align:left;overflow:hidden;
-  background:radial-gradient(500px 260px at 100% 0,rgba(158,214,193,.18),transparent 70%),linear-gradient(135deg,rgba(255,255,255,.13),rgba(255,255,255,.03));
-  border:1px solid rgba(255,255,255,.2);border-radius:26px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 30px 70px -30px rgba(0,0,0,.65);transition:transform .45s var(--ease),border-color .45s}
-.drop::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.10) 45%,transparent 60%);transform:translateX(-100%);animation:sheen 6s var(--ease) 1.2s infinite;pointer-events:none}
+.drop{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px;width:100%;max-width:760px;margin:0 auto 28px;padding:8px 0;text-align:left;overflow:hidden;
+  background:none;
+  border:0;border-radius:0;
+  box-shadow:none;overflow:visible;transition:transform .45s var(--ease)}
+.drop::before{display:none;content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.10) 45%,transparent 60%);transform:translateX(-100%);animation:sheen 6s var(--ease) 1.2s infinite;pointer-events:none}
 @keyframes sheen{0%{transform:translateX(-100%)}35%,100%{transform:translateX(100%)}}
-@media(hover:hover) and (pointer:fine){ .drop:hover{transform:translateY(-4px);border-color:rgba(170,220,200,.55)} .drop:hover .drop-cta svg{transform:translateX(5px)}
+@media(hover:hover) and (pointer:fine){ .drop:hover{transform:none} .drop:hover .drop-cta svg{transform:translateX(5px)}
   .drop:hover .d1{transform:rotate(-10deg) translate(-10px,6px)} .drop:hover .d3{transform:rotate(10deg) translate(10px,6px)} .drop:hover .d2{transform:translateY(-6px)} }
 .drop-txt{position:relative;display:flex;flex-direction:column;gap:8px}
 .drop-k{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
@@ -405,7 +405,7 @@ body.is-home .foot{display:none}
 .drop-cta{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:8px;padding:12px 18px;border-radius:14px;background:var(--paper);color:var(--green);font-weight:700;font-size:15px;box-shadow:0 10px 24px -12px rgba(0,0,0,.6)}
 .drop-cta svg{width:18px;height:18px;transition:transform .35s var(--ease)}
 .drop-img{position:relative;height:230px}
-.drop-img img{position:absolute;top:50%;left:50%;width:38%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;background:#eee;border:3px solid rgba(252,251,248,.95);box-shadow:0 18px 40px -16px rgba(0,0,0,.7);transition:transform .5s var(--ease)}
+.drop-img img{position:absolute;top:50%;left:50%;width:38%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;background:#eee;border:0;box-shadow:0 22px 44px -18px rgba(0,0,0,.75);transition:transform .5s var(--ease)}
 .drop-img .d1{margin:-22% 0 0 -50%;transform:rotate(-7deg)}
 .drop-img .d3{margin:-22% 0 0 12%;transform:rotate(7deg)}
 .drop-img .d2{z-index:2;width:50%;margin:-27% 0 0 -25%}
@@ -484,7 +484,6 @@ body.is-home .topbar::after{opacity:0}
       <span class="drop-txt">
         <span class="drop-k"><i></i>Primer drop</span>
         <b>Línea <em>TREMOTARD</em></b>
-        <span class="drop-s">Camisetas de algodón con el símbolo como protagonista. Diseñadas para los que viven en moto.</span>
         <span class="drop-cta">Descubrir la línea <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </span>
       <span class="drop-img"><img class="d1" src="tienda/img/F20.jpg" alt="" /><img class="d2" src="tienda/img/F05.jpg" alt="" /><img class="d3" src="tienda/img/F12.jpg" alt="" /></span>
@@ -493,7 +492,7 @@ body.is-home .topbar::after{opacity:0}
       <label class="field">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <span class="sr">Buscar una moto</span>
-        <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Find your baby" aria-controls="s1" />
+        <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="¿Qué moto tienes? Búscala" aria-controls="s1" />
       </label>
       <div class="suggest" id="s1" role="listbox" hidden></div>
     </div>
