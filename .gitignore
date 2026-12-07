@@ -1,5 +1,5 @@
 # Solo se publica lo que necesita la web. Todo lo demás (manual de marca, PDFs,
-# zips, logos en alta, "Claude outputs", configuración local) se queda en tu ordenador.
+# zips, logos en alta, configuración local) se queda en tu ordenador.
 /*
 !/.gitignore
 !/.nojekyll
@@ -7,11 +7,8 @@
 !/404.html
 !/manifest.webmanifest
 !/robots.txt
+!/LICENSE
 !/CNAME
 !/icon-192.png
 !/icon-512.png
-!/icon-maskable-512.png
-!/tienda/
-/tienda/*
-!/tienda/img/
-!/fonts/
+!/img/
