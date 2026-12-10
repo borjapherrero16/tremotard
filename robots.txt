@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://borjapherrero16.github.io/tremotard/sitemap.xml
