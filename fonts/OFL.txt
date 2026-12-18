@@ -1,3 +1,5 @@
+Versión modificada (cifra 0 sin barra) de Hubot Sans, renombrada como TRMD Sans según la licencia.
+
 Copyright (c) 2022, GitHub https://github.com/github/hubot-sans
 with Reserved Font Name "Hubot Sans"
 
@@ -91,5 +93,3 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
-
-Cifras (0-9): Copyright 2020 The Saira Project Authors (https://github.com/Omnibus-Type/Saira), SIL Open Font License 1.1.
